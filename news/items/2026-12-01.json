@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "sources": [
+        {
+          "name": "AP (via WTOP)",
+          "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        }
+      ],
+      "zh": {
+        "title": "美股11月最後交易日收高 道指+0.1%、標普500+0.6%、納指+1.4%",
+        "summary": "11月30日科技股反彈帶動美股收高：標普500收於7,344.73點（+0.6%），道指收於50,823.73點（+0.1%），納斯達克綜合指數收於24,479.21點（+1.4%）。不過標普500與納指11月的表現仍是2008年金融危機以來最差的一個月。"
+      },
+      "ja": {
+        "title": "米株、11月最終取引日は反発 ダウ+0.1%、S&P500+0.6%、ナスダック+1.4%",
+        "summary": "11月30日の米株式市場では、ハイテク株の買い戻しで主要指数が上昇しました。S&P500は7,344.73（+0.6%）、ダウ平均は50,823.73（+0.1%）、ナスダック総合は24,479.21（+1.4%）で引けました。ただ、S&P500とナスダックの11月の下落率は2008年の金融危機以来最悪でした。"
+      },
+      "en": {
+        "title": "US stocks rise on the last day of November; Dow +0.1%, S&P 500 +0.6%, Nasdaq +1.4%",
+        "summary": "Tech-led gains lifted US stocks on November 30, with the S&P 500 closing at 7,344.73 (+0.6%), the Dow at 50,823.73 (+0.1%) and the Nasdaq Composite at 24,479.21 (+1.4%). Even so, the S&P 500 and Nasdaq posted their worst November since the 2008 financial crisis."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        }
+      ],
+      "zh": {
+        "title": "AI股反彈：Alphabet漲逾7%、Palo Alto漲10%，美光升6.7%",
+        "summary": "路透報導，AI相關股重新獲得買盤，推動納指上漲1.4%。Alphabet股價上漲7.35%，Palo Alto Networks上漲10.14%，希捷與西部數據各升約10%，美光科技上漲6.73%。"
+      },
+      "ja": {
+        "title": "AI関連株が反発 アルファベット+7.35%、パロアルトネットワークス+10%超",
+        "summary": "ロイターによると、AI関連株への買い直しでナスダックは1.4%上昇しました。アルファベットは7.35%高、パロアルトネットワークスは10.14%高、シーゲートとウエスタンデジタルはそれぞれ約10%高、マイクロンは6.73%高でした。"
+      },
+      "en": {
+        "title": "AI stocks rebound: Alphabet +7%, Palo Alto Networks +10%",
+        "summary": "Renewed buying in AI-related shares lifted the Nasdaq 1.4%, Reuters reported. Alphabet rose 7.35%, Palo Alto Networks gained 10.14%, Seagate and Western Digital each rose about 10%, and Micron climbed 6.73%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        }
+      ],
+      "zh": {
+        "title": "Summit Therapeutics 股價大漲92%，癌症藥療效優於競品三期試驗",
+        "summary": "Summit Therapeutics當日股價上漲92%，原因是其癌症療法的表現優於一項競爭對手的三期臨床試驗治療。"
+      },
+      "ja": {
+        "title": "サミット・セラピューティクス株、一日で92%急騰 がん治療薬が競合の第3相試験を上回る",
+        "summary": "同社のがん治療薬が、競合する第3相試験の治療法を上回る結果を示したことを受け、株価は92%上昇しました。"
+      },
+      "en": {
+        "title": "Summit Therapeutics surges 92% after cancer drug outperforms rival Phase 3 treatment",
+        "summary": "Shares of Summit Therapeutics jumped 92% on November 30 after its cancer therapy outperformed a rival Phase 3 treatment."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        }
+      ],
+      "zh": {
+        "title": "美元指數升至約19個月高點，地區製造業數據強勁、加息預期升溫",
+        "summary": "路透報導，美國地區製造業數據意外強勁，美元指數上漲0.4%，升至2025年3月以來的最高水平。市場對聯儲局仍將加息的預期因此維持。"
+      },
+      "ja": {
+        "title": "ドル指数が約19カ月ぶり高値 米製造業指標の好調で利上げ観測が続く",
+        "summary": "ロイターによると、米地域製造業の指標が予想を上回ったことで、ドル指数は0.4%上昇し、2025年3月以来の高水準となりました。FRBが利上げを続けるとの観測も維持されています。"
+      },
+      "en": {
+        "title": "Dollar index hits 19-month high on strong US factory data and Fed hike bets",
+        "summary": "The dollar index rose 0.4% to its highest since March 2025 after surprisingly strong regional US manufacturing data kept alive expectations that the Fed will raise rates, Reuters reported."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "日本経済新聞 (Nikkei)",
+          "url": "https://www.nikkei.com/article/DGXZQOUB292GFTZ21C26A1000000/"
+        }
+      ],
+      "zh": {
+        "title": "日經225收報6萬0070.75點，升2.32%，重返6萬點",
+        "summary": "東京股市11月30日日經平均收於60,070.75點，上升2.32%，連續第三日上漲，並為11月13日以來最高收盤。TOPIX上升1.66%至3,878.66點。"
+      },
+      "ja": {
+        "title": "日経平均、終値6万円を回復 2.32%高、11月13日以来の高値",
+        "summary": "東京株式市場で日経平均株価は3日続伸し、終値は60,070.75円（2.32%高）でした。6万円台の回復は13日以来です。TOPIXは1.66%高の3,878.66で引けました。"
+      },
+      "en": {
+        "title": "Nikkei 225 closes back above 60,000, up 2.32%, highest close since November 13",
+        "summary": "The Nikkei 225 rose for a third straight session to close at 60,070.75 (+2.32%) on November 30, its highest close since November 13. The TOPIX gained 1.66% to 3,878.66."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "日本経済新聞 (Nikkei)",
+          "url": "https://www.nikkei.com/article/DGXZQOUB292GFTZ21C26A1000000/"
+        }
+      ],
+      "zh": {
+        "title": "半導體股領漲：Advantest、東京電子各升6%，鎧俠升12%；優衣庫拖累大盤",
+        "summary": "半導體股推動日經平均上漲：Advantest與東京電子各升6%，Kioxia（鎧俠）上漲12.38%。迅銷（優衣庫）下跌0.5%，是指數的主要拖累。報導指出，市場對AI概念股仍然偏謹慎。"
+      },
+      "ja": {
+        "title": "半導体株が牽引 アドバンテスト・東京エレクトロンは各6%高、キオクシアは12%高",
+        "summary": "アドバンテストと東京エレクトロンはそれぞれ6%上昇し、キオクシアホールディングスは12.38%上昇しました。ファーストリテイリングは0.5%安で、日経平均の最大の下押し要因となりました。市場では、AI関連株への慎重論が依然として優勢だと報じられています。"
+      },
+      "en": {
+        "title": "Chip stocks lead Tokyo rally: Advantest and Tokyo Electron +6%, Kioxia +12%",
+        "summary": "Advantest and Tokyo Electron each rose 6% and Kioxia Holdings jumped 12.38%, while Fast Retailing's 0.5% decline was the biggest drag on the Nikkei. Nikkei reported that market participants remain cautious about AI-related stocks."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "日本経済新聞 (Nikkei)",
+          "url": "https://www.nikkei.com/article/DGXZQOUB292GFTZ21C26A1000000/"
+        }
+      ],
+      "zh": {
+        "title": "日經225預期市盈率回落至15倍台，低於過去3年平均16.9倍",
+        "summary": "日本經濟新聞根據日經平均計算的預期本益比已降至15倍台，低於過去三年平均的16.9倍。日經評論欄（大和證券執行董事壁谷洋和）指出，市場對AI與半導體股的過度樂觀已有所修正，但AI業務成長性與日美貨幣政策的不確定性仍然存在。"
+      },
+      "ja": {
+        "title": "日経平均の予想PERは15倍台に低下、過去3年平均16.9倍を下回る",
+        "summary": "日本経済新聞社が算出する日経平均ベースの予想PERは15倍台まで低下し、過去3年平均の16.9倍を下回りました。日経の寄稿で大和証券の壁谷洋和執行役員は、AI・半導体株への過度な期待がある程度修正されたとみています。"
+      },
+      "en": {
+        "title": "Nikkei 225 forward P/E falls to 15x, below its three-year average of 16.9x",
+        "summary": "The Nikkei 225's forward P/E has dropped to the mid-15x range, below its three-year average of 16.9x. In a Nikkei column, Daiwa Securities executive Masatsugu Kabeya said overheated expectations for AI and chip stocks have been partly corrected, while uncertainty remains."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Japan Times (Bloomberg)",
+          "url": "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/"
+        }
+      ],
+      "zh": {
+        "title": "植田總裁：日銀每次會合均會決定利率，包括12月會合；加息機率升至約86%",
+        "summary": "日本銀行總裁植田和男11月30日在名古屋演講時表示，日銀將在每次貨幣政策會議上根據經濟、物價與金融情勢決定政策，包括下次12月17至18日的會議。隔夜指數掉期（OIS）顯示，市場估計12月加息的機率約86%，高於前一週的不到80%。"
+      },
+      "ja": {
+        "title": "植田総裁「次回会合を含め、各会合で判断」 12月利上げ観測が強まる",
+        "summary": "日銀の植田和男総裁は11月30日、名古屋での講演で、12月17〜18日の次回会合を含め、各回の金融政策決定会合で経済・物価・金融情勢を踏まえて判断していく考えを示しました。OIS市場では12月の利上げ確率が約86%と織り込まれ、前週の80%弱から上昇しています。"
+      },
+      "en": {
+        "title": "Ueda says BOJ will decide at every meeting including December; hike odds rise to about 86%",
+        "summary": "BOJ Governor Kazuo Ueda said in a Nagoya speech on November 30 that the bank will make policy decisions at each meeting, including the December 17–18 gathering. Overnight index swaps imply about an 86% chance of a rate increase, up from below 80% a week earlier."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "InvestmentNews",
+          "url": "https://www.investmentnews.com/equities/pce-inflation-gauge-still-running-hot-as-december-rate-hike-looms/269173"
+        }
+      ],
+      "zh": {
+        "title": "美國10月核心PCE同比升3.3%，12月加息幾成定局",
+        "summary": "美國10月PCE物價指數同比上升3.8%，核心PCE同比上升3.3%，高於9月的3.1%。CME FedWatch顯示，市場估計聯儲局12月加息的機率約為97.8%。"
+      },
+      "ja": {
+        "title": "10月の米コアPCE、前年比3.3%に上昇 12月利上げ観測が強まる",
+        "summary": "10月のPCE物価指数は前年比3.8%、コアPCEは前年比3.3%（9月は3.1%）でした。CMEのFedWatchによると、12月の利上げ確率は約97.8%とされています。"
+      },
+      "en": {
+        "title": "Core PCE rises to 3.3% y/y in October, all but locking in a December Fed hike",
+        "summary": "The Fed's preferred inflation gauge rose 3.8% year on year in October, and core PCE rose 3.3%, up from 3.1% in September. CME FedWatch put the odds of a December rate hike at about 97.8%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "InvestmentNews",
+          "url": "https://www.investmentnews.com/equities/pce-inflation-gauge-still-running-hot-as-december-rate-hike-looms/269173"
+        }
+      ],
+      "zh": {
+        "title": "美國第三季GDP上修至年率4.3%，高於市場預期的3.6%",
+        "summary": "美國經濟分析局將第三季GDP增速上修至年率4.3%，市場預期為3.6%。Northlight Asset Management的Chris Zaccarelli表示，經濟強勁，但通脹仍過高，不太可能讓聯儲局暫停加息。"
+      },
+      "ja": {
+        "title": "米7〜9月期GDP改定値、年率4.3%に上方修正 市場予想を上回る",
+        "summary": "米経済分析局は7〜9月期のGDP改定値を年率4.3%に上方修正し、市場予想の3.6%を上回りました。Northlight Asset Managementのクリス・ザッカレリ氏は、景気は好調だが物価が高く、FRBが利上げを見送る可能性は低いとの見方を示しました。"
+      },
+      "en": {
+        "title": "US Q3 GDP revised up to 4.3% annualized, above the 3.6% forecast",
+        "summary": "The Bureau of Economic Analysis revised third-quarter GDP growth up to 4.3% annualized, versus 3.6% expected. Northlight's Chris Zaccarelli said the economy is booming but inflation is too high to keep the Fed on hold."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "InvestmentNews",
+          "url": "https://www.investmentnews.com/equities/pce-inflation-gauge-still-running-hot-as-december-rate-hike-looms/269173"
+        }
+      ],
+      "zh": {
+        "title": "特朗普政府提議對14個貿易夥伴加徵新關稅",
+        "summary": "美國政府於11月25日宣布對14個貿易夥伴的新關稅提案。一位分析師指出，關稅可能令股市承壓，讓聯儲局有空間在12月暫停加息，但他仍預期將加息25個基點。"
+      },
+      "ja": {
+        "title": "米政権、14の貿易相手国に対する新たな関税案を提示",
+        "summary": "トランプ政権は11月25日、14の貿易相手国に対する新たな関税案を発表しました。Northlight Asset Managementのザッカレリ氏は、関税が株式市場に圧力をかけ、FRBが12月の会合を見送る余地を生む可能性を指摘しました。ただ同氏は、12月に25ベーシスポイントの利上げがあるとみています。"
+      },
+      "en": {
+        "title": "Trump administration proposes new tariffs on 14 trading partners",
+        "summary": "The Trump administration announced a proposal for new tariffs on 14 US trading partners on November 25. One strategist said the tariffs could pressure stocks and give the Fed room to skip its December meeting, though he still expects a 25-basis-point hike."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "RTÉ (AFP/Reuters)",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/"
+        }
+      ],
+      "zh": {
+        "title": "西班牙大選：人民黨勝出，桑切斯辭任社會黨黨魁，人民黨或與Vox組閣",
+        "summary": "按99.9%選票統計，人民黨獲134席，Vox獲52席，社會黨獲116席，未達176席的過半門檻。桑切斯宣布辭去社會黨黨魁及議員職務。人民黨與極右翼Vox若組成聯合政府，將是極右勢力自佛朗哥獨裁時代以來首次入閣。"
+      },
+      "ja": {
+        "title": "スペイン総選挙：国民党が勝利、サンチェス首相は社会党党首を辞任 国民党とVoxが連立へ",
+        "summary": "開票率99.9%時点で、国民党（PP）は134議席、極右のVoxは52議席、社会労働党（PSOE）は116議席でした。過半数の176議席には届いていません。サンチェス首相は社会党党首と議員を辞任すると表明しました。PPとVoxが連立を組めば、フランコ独裁以来初めて極右が政権に加わることになります。"
+      },
+      "en": {
+        "title": "Spain's Sánchez steps down as Socialist leader; conservatives eye coalition with Vox",
+        "summary": "With 99.9% of votes counted, the conservative People's Party won 134 seats, Vox 52 and the Socialists 116, short of the 176 needed for a majority. Sánchez said he is stepping down as Socialist leader and as an MP, and a PP–Vox coalition would give the far right its first government role since Franco."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html"
+        }
+      ],
+      "zh": {
+        "title": "中國11月官方製造業PMI為49.4，連續第二個月收縮",
+        "summary": "國家統計局數據顯示，11月製造業PMI為49.4，高於10月的49.3，但仍低於50的擴張臨界值；非製造業PMI為49.7，也連續第二個月收縮。報導指出，中東戰爭推高成本，國內消費疲弱，令廠商難以轉嫁成本。"
+      },
+      "ja": {
+        "title": "中国11月の製造業PMI 49.4、2カ月連続の縮小",
+        "summary": "国家統計局が発表した11月の製造業PMIは49.4で、10月の49.3から上昇したものの、景気の拡大・縮小の境目である50を下回りました。非製造業PMIは49.7で、こちらも2カ月連続の縮小です。中東情勢によるコスト高と国内消費の弱さが背景とされています。"
+      },
+      "en": {
+        "title": "China's official manufacturing PMI at 49.4 in November, a second month of contraction",
+        "summary": "The official manufacturing PMI came in at 49.4 in November, up from 49.3 in October but still below the 50 expansion threshold; the non-manufacturing PMI was 49.7. CNBC reported that Middle East-related cost pressures and weak domestic demand are weighing on factories."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        }
+      ],
+      "zh": {
+        "title": "11月大宗商品：原油月跌18%至20%，銅價錄得15年來最差月份，金價連續第三月下跌",
+        "summary": "路透報導，原油11月下跌約18%至20%；銅價本月表現為15年來最差；黃金當日下跌0.7%，為連續第三個月下跌。"
+      },
+      "ja": {
+        "title": "11月の商品市場：原油は18〜20%安、銅は過去15年で最悪の月、金は3カ月連続安",
+        "summary": "ロイターによると、原油は11月に18〜20%下落しました。銅は過去15年で最悪の月となり、金は当日0.7%安で、3カ月連続の月間下落となりました。"
+      },
+      "en": {
+        "title": "November commodities: oil down 18–20%, copper's worst month in 15 years, gold falls a third month",
+        "summary": "Oil ended November down 18–20%, copper had its worst month in 15 years, and gold fell 0.7% on the day to post a third straight monthly decline, according to Reuters."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        }
+      ],
+      "zh": {
+        "title": "比特幣11月下跌約24%，當日跌至約5.8萬美元",
+        "summary": "路透報導，比特幣在11月30日跌至約5.8萬美元，全月跌幅約24%。"
+      },
+      "ja": {
+        "title": "ビットコイン、11月は約24%下落 当日は5万8000ドル付近に",
+        "summary": "ロイターによると、ビットコインは11月30日に約5万8000ドルまで下落し、月間では約24%安で終えました。"
+      },
+      "en": {
+        "title": "Bitcoin falls to about $58,000, ending November down roughly 24%",
+        "summary": "Bitcoin slid to about $58,000 on November 30 and finished the month down roughly 24%, according to Reuters."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        }
+      ],
+      "zh": {
+        "title": "全球增長數據優於預期：加拿大、印度超預期，拉加德稱歐元區今年增長或超預期",
+        "summary": "路透報導，加拿大第三季經濟按年率增長2.2%，快於預期；印度增長7.9%，也超出預期。歐洲央行行長拉加德表示，歐元區今年增長可能超出預期。同日中國製造業活動再度收縮。"
+      },
+      "ja": {
+        "title": "カナダ・インドの成長率が予想上回る ラガルドECB総裁「ユーロ圏は今年、予想を上回る可能性」",
+        "summary": "ロイターによると、カナダの7〜9月期成長率は年率2.2%で予想を上回り、インドの成長率7.9%も予想を超えました。ECBのラガルド総裁は、今年のユーロ圏の成長は予想を上回る可能性が高いと述べました。一方、中国の製造業活動は再び縮小しました。"
+      },
+      "en": {
+        "title": "Growth data beat forecasts in Canada and India; Lagarde sees euro zone growth topping expectations",
+        "summary": "Canada's Q3 growth came in at an annualized 2.2%, faster than expected, and India's 7.9% growth also beat forecasts, Reuters reported. ECB President Christine Lagarde said euro zone growth this year will probably exceed forecasts, while China's factory activity shrank again in November."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        }
+      ],
+      "zh": {
+        "title": "黃仁勳本週接受國會質詢，涉對華晶片出口與中國間諜疑雲",
+        "summary": "路透報導，黃仁勳已於11月12日卸任英偉達首席執行官，將於週二接受國會議員非公開質詢，預計週四在參議院作證。質詢重點包括其與一名被指為中國間諜的女子之間的關係，以及英偉達先進AI晶片對中國的出口。"
+      },
+      "ja": {
+        "title": "ジェンスン・フアン氏、今週議会へ 対中AIチップ輸出と「スパイ」疑惑を巡り",
+        "summary": "ロイターによると、エヌビディアのジェンスン・フアン氏（11月12日にCEOを退任）は火曜日に議会で非公開の聴取を受け、木曜日に上院で証言する見通しです。中国のスパイとされる女性との関係や、中国向け先進AIチップの輸出について質問される見込みです。"
+      },
+      "en": {
+        "title": "Nvidia's Jensen Huang faces Congress this week over China chip exports and spy allegations",
+        "summary": "Huang, who stepped down as Nvidia CEO on November 12, is due in closed-door congressional interviews on Tuesday and likely to testify before the Senate on Thursday, Reuters reported. Questions are expected on his ties to a woman accused of being a Chinese spy and on Nvidia's advanced AI chip exports to China."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        }
+      ],
+      "zh": {
+        "title": "本週關注：美國ISM製造業與JOLTS職位空缺（12/1）、11月非農就業報告（12/4）",
+        "summary": "Motley Fool指出，美國ISM製造業報告與10月JOLTS職位空缺數據定於週二公布，11月非農就業報告將於12月4日（週五）公布。市場焦點將轉向聯儲局12月加息的幅度，以及高利率在2027年的持續時間。"
+      },
+      "ja": {
+        "title": "今週の注目：12/1に米ISM製造業景況指数とJOLTS求人件数、12/4に11月の雇用統計",
+        "summary": "Motley Foolによると、12月1日（火）に米ISM製造業景況指数と10月のJOLTS求人件数が発表され、11月の雇用統計は12月4日（金）に発表されます。市場の関心は、FRBの12月利上げ幅と、2027年にかけての金融引き締めの長期化に移る見通しです。"
+      },
+      "en": {
+        "title": "Week ahead: US ISM manufacturing and JOLTS on Dec 1, November payrolls on Dec 4",
+        "summary": "The Motley Fool reported that the ISM manufacturing report and October JOLTS job openings are due Tuesday, with the November employment report on Friday, December 4. Attention is expected to turn to how much the Fed raises rates in December and how long restrictive policy lasts into 2027."
+      }
+    }
+  ]
+}
