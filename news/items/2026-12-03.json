@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "sources": [{"name": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/wall-street-mixed-nvidia-weighs-on-nasdaq-ce7851dcd189ff26"}],
+      "zh": {"title": "美股12月2日收盤：道指上漲0.63%，標普500與那斯達克小幅下跌", "summary": "道瓊斯工業指數上漲0.63%，收於51,257.32點；標普500指數下跌0.04%，收於7,401.26點；那斯達克綜合指數下跌0.45%，收於24,689.01點。輝達與其他AI相關股走弱，拖累科技股表現。"},
+      "ja": {"title": "米株12月2日終値：ダウは0.63%高、S&P500とナスダックは小安", "summary": "ダウ工業株30種平均は0.63%高の51,257.32ポイント、S&P500は0.04%安の7,401.26ポイント、ナスダック総合は0.45%安の24,689.01ポイントで引けました。エヌビディアなどAI関連株が重荷となりました。"},
+      "en": {"title": "US stocks close mixed on Dec 2: Dow up 0.63%, Nasdaq down 0.45%", "summary": "The Dow Jones Industrial Average rose 0.63% to 51,257.32, the S&P 500 fell 0.04% to 7,401.26, and the Nasdaq Composite slipped 0.45% to 24,689.01. Nvidia and other AI-linked stocks weighed on the tech-heavy index."}
+    },
+    {
+      "sources": [{"name": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/wall-street-mixed-nvidia-weighs-on-nasdaq-ce7851dcd189ff26"}],
+      "zh": {"title": "輝達股價下跌3%，黃仁勳將於週四出席參議院聽證", "summary": "輝達股價下跌約3%，執行長黃仁勳定於週四在參議院銀行委員會作證。議員對他就其與涉嫌中國間諜案之間關係所作的解釋仍有疑慮。"},
+      "ja": {"title": "エヌビディア3%安、フアン氏は木曜に上院銀行委員会で証言へ", "summary": "エヌビディアは3%下落しました。ジェンスン・フアンCEOは木曜に上院銀行委員会で証言する予定で、議員らは中国のスパイ疑惑との関係についての同氏の説明に疑問を呈しています。"},
+      "en": {"title": "Nvidia falls 3% ahead of Jensen Huang's Senate testimony", "summary": "Nvidia dropped about 3% before CEO Jensen Huang's Senate Banking Committee testimony on Thursday. Lawmakers have voiced doubts about his explanations of his ties to an alleged Chinese spy."}
+    },
+    {
+      "sources": [
+        {"name": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/wall-street-mixed-nvidia-weighs-on-nasdaq-ce7851dcd189ff26"},
+        {"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"}
+      ],
+      "zh": {"title": "醫療股上漲，半導體股下跌2.51%", "summary": "標普500醫療保健板塊上漲1.7%，安進（Amgen）因富國銀行上調評級而上漲3.4%。半導體ETF SMH收盤下跌2.51%，AI股反彈出現疲態。"},
+      "ja": {"title": "ヘルスケア株が上昇、半導体株は2.51%安", "summary": "S&P500の医療セクターは1.7%上昇し、アムジェンはウェルズ・ファーゴによる格上げを受けて3.4%高となりました。半導体ETFのSMHは2.51%安で引けました。"},
+      "en": {"title": "Healthcare gains while chip stocks slide 2.51%", "summary": "The S&P 500 healthcare sector rose 1.7%, with Amgen up 3.4% after a Wells Fargo upgrade. The semiconductor ETF SMH closed down 2.51% as the AI rebound showed signs of fatigue."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"}],
+      "zh": {"title": "個股大幅波動：MongoDB下跌19.38%，argenx上漲16.10%", "summary": "MongoDB收盤下跌19.38%，Astera Labs下跌8.30%；argenx上漲16.10%，GitLab上漲12.91%。多數個股大幅波動與財報公布後的反應有關。"},
+      "ja": {"title": "個別株：MongoDBは19.38%安、argenxは16.10%高", "summary": "MongoDBは19.38%安、アストラ・ラブスは8.30%安で引けました。一方、argenxは16.10%高、GitLabは12.91%高となりました。個別株の大きな値動きは決算発表への反応が中心でした。"},
+      "en": {"title": "MongoDB sinks 19%, argenx jumps 16% on earnings-driven moves", "summary": "MongoDB fell 19.38% and Astera Labs dropped 8.30%, while argenx rose 16.10% and GitLab gained 12.91%. Earnings reactions drove many of the single-stock moves."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"}],
+      "zh": {"title": "ADP：11月民間就業增加7.6萬人，10月數據下修", "summary": "ADP報告顯示，11月民間部門新增就業76,000人，10月數據由86,000人下修為67,000人。留任員工的薪資年增3.0%，轉職員工的薪資年增4.8%。"},
+      "ja": {"title": "ADP：11月の民間雇用は7.6万人増、10月分は下方修正", "summary": "ADPによると、11月の民間部門の雇用は76,000人増加し、10月分は86,000人から67,000人に下方修正されました。勤続者の賃金は3.0%増、転職者の賃金は4.8%増でした。"},
+      "en": {"title": "ADP: private payrolls up 76,000 in November; October revised lower", "summary": "ADP reported 76,000 private-sector jobs added in November, with October revised down to 67,000 from 86,000. Pay rose 3.0% for job stayers and 4.8% for job changers."}
+    },
+    {
+      "sources": [{"name": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/wall-street-mixed-nvidia-weighs-on-nasdaq-ce7851dcd189ff26"}],
+      "zh": {"title": "10年期美債殖利率升至5%以上，市場幾乎全數計入下週聯準會升息", "summary": "10年期美國國債殖利率升至5%上方。交易員幾乎完全預期聯準會將於12月8日至9日的會議上升息25個基點。"},
+      "ja": {"title": "米10年債利回りが5%超え、来週FOMCでの利上げをほぼ織り込み", "summary": "10年物米国債利回りは5%を上回りました。トレーダーは12月8〜9日のFOMCで0.25%の利上げをほぼ完全に織り込んでいます。"},
+      "en": {"title": "10-year Treasury yield tops 5% as markets nearly fully price a Fed hike", "summary": "The 10-year Treasury yield rose above 5%, and traders were nearly fully pricing a 25-basis-point Fed rate hike at the December 8–9 FOMC meeting."}
+    },
+    {
+      "sources": [
+        {"name": "Urgent.news", "url": "https://urgent.news/2026/12/02/tokyo-stocks-extend-winning-streak-to-5-as-ai-valuation-concerns-ease"},
+        {"name": "MarketScreener", "url": "https://www.marketscreener.com/news/japan-s-nikkei-ekes-out-gain-even-after-traders-book-profit-from-ai-chip-stock-moves-ce7851dcdb89f127"}
+      ],
+      "zh": {"title": "日經225指數12月2日上漲0.46%，連續5個交易日收漲", "summary": "日經225指數收於60,632.73點，上漲276.88點（0.46%）；TOPIX收於3,917.10點，上漲0.31%。盤中一度大漲逾2%，但獲利了結賣壓使漲幅收窄。AI估值疑慮緩解，股市已連續五個交易日上漲。"},
+      "ja": {"title": "日経平均12月2日終値は0.46%高、5営業日続伸", "summary": "日経平均は276.88ポイント（0.46%）高の60,632.73ポイントで引けました。TOPIXは0.31%高の3,917.10ポイント。一時2%超上昇したものの、利益確定売りに押され上げ幅を縮めました。5営業日続伸です。"},
+      "en": {"title": "Nikkei 225 ends up 0.46% on Dec 2 for a fifth straight gain", "summary": "The Nikkei 225 closed at 60,632.73, up 276.88 points (0.46%), and TOPIX rose 0.31% to 3,917.10. The index briefly rose more than 2% intraday before profit-taking trimmed gains, extending a five-session winning streak."}
+    },
+    {
+      "sources": [{"name": "The Library Estate (Closing Report)", "url": "https://thelibraryestate.com/japan-markets-closing-report-chip-rally-and-yen-weakness-extend-nikkeis-five-session-advance-dec-2-2026/"}],
+      "zh": {"title": "東京半導體股大漲：Kioxia上漲8.44%，東京威力科爾上漲7.51%", "summary": "Kioxia上漲8.44%，東京威力科爾（Tokyo Electron）上漲7.51%，Advantest上漲7.31%。費城半導體指數前一交易日上漲4.7%，是帶動日本晶片股反彈的主要因素。"},
+      "ja": {"title": "半導体株が急伸、キオクシア8.44%高・東京エレクトロン7.51%高", "summary": "キオクシアは8.44%高、東京エレクトロンは7.51%高、アドバンテストは7.31%高となりました。前日の米フィラデルフィア半導体株指数が4.7%上昇したことが背景です。"},
+      "en": {"title": "Japanese chip stocks rally: Kioxia +8.44%, Tokyo Electron +7.51%", "summary": "Kioxia rose 8.44%, Tokyo Electron gained 7.51% and Advantest added 7.31%, following a 4.7% overnight jump in the Philadelphia Semiconductor Index. Sekisui House, Shionogi and Tokio Marine fell 3.2% to 3.7%."}
+    },
+    {
+      "sources": [
+        {"name": "Urgent.news", "url": "https://urgent.news/2026/12/02/tokyo-stocks-extend-winning-streak-to-5-as-ai-valuation-concerns-ease"},
+        {"name": "The Library Estate (Closing Report)", "url": "https://thelibraryestate.com/japan-markets-closing-report-chip-rally-and-yen-weakness-extend-nikkeis-five-session-advance-dec-2-2026/"}
+      ],
+      "zh": {"title": "日圓在每美元160日圓附近走弱，市場警戒匯率干預", "summary": "美元兌日圓多在160日圓上方區間震盪，接近逾18個月來的最強水準，市場同時關注聯準會可能加快升息的預期。投資人對日本當局可能的外匯干預保持警惕。"},
+      "ja": {"title": "円相場は1ドル160円台、市場は為替介入を警戒", "summary": "ドル円は160円台で推移し、18か月超ぶりの高値水準に近づきました。FRBの利上げペース加速観測も背景に、市場は日本当局による為替介入の可能性を警戒しています。"},
+      "en": {"title": "Yen weakens near 160 per dollar; intervention risk in focus", "summary": "The dollar traded mostly in the upper 160-yen range, near its strongest level in more than 18 months, as speculation grew that the Fed could accelerate rate hikes. Traders remained alert to possible intervention by Japanese authorities."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"}],
+      "zh": {"title": "美國11月非農就業報告週五公布，市場預期新增9萬人、失業率4.1%", "summary": "市場預期，美國11月非農就業報告（週五，12月4日公布）將顯示新增約90,000個職位，失業率為4.1%。"},
+      "ja": {"title": "米11月雇用統計は金曜発表、予想は9万人増・失業率4.1%", "summary": "12月4日（金）発表予定の米11月雇用統計では、9万人の雇用増と4.1%の失業率が見込まれています。"},
+      "en": {"title": "November US jobs report due Friday; 90,000 jobs and 4.1% unemployment expected", "summary": "The November jobs report, due Friday, December 4, is expected to show about 90,000 jobs added and unemployment at 4.1%."}
+    }
+  ]
+}
