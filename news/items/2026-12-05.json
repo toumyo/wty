@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "sources": [
+        {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+      ],
+      "zh": {"title": "美股週五全面下跌，那斯達克100指數跌2.6%", "summary": "12月4日（週五）收盤時，以ETF計算，那斯達克100指數下跌2.64%，標普500下跌1.49%，道瓊斯工業指數下跌0.81%。晶片與AI相關股票是拖累大盤的主要原因。"},
+      "ja": {"title": "米株は全面安、ナスダック100は2.6%安で終了", "summary": "12月4日（金）の取引終了時点（ETF基準）で、ナスダック100は2.64%安、S&P500は1.49%安、ダウは0.81%安でした。半導体・AI関連株の売りが相場を押し下げました。"},
+      "en": {"title": "US stocks fall broadly on Friday; Nasdaq-100 down 2.6%", "summary": "At the close on Friday, December 4, the Nasdaq-100 fell 2.64%, the S&P 500 dropped 1.49% and the Dow slid 0.81%, based on ETF proxies. Chip and AI-related shares led the decline."}
+    },
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"},
+        {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"}
+      ],
+      "zh": {"title": "輝達大跌7.8%，OpenAI營收報導引發AI股拋售", "summary": "華爾街日報報導，OpenAI 11月年化營收約為500億美元，兩個月持平，較內部目標低約20%，引發對AI前景的擔憂。另有報導稱輝達將再次延後季報申報，晶片股承壓，輝達當日收跌7.81%。"},
+      "ja": {"title": "エヌビディア7.8%安、OpenAIの売上報道でAI株売り", "summary": "ウォール・ストリート・ジャーナルは、OpenAIの11月の年率換算売上高が約500億ドルで2カ月横ばい、社内目標を約20%下回ったと報じました。セマフォの報道によるエヌビディアの四半期報告書提出遅延も重荷となり、同社株は7.81%安で終えました。"},
+      "en": {"title": "Nvidia sinks 7.8% as OpenAI revenue report revives AI worries", "summary": "A Wall Street Journal report said OpenAI ended November at roughly $50 billion in annualized revenue, flat over two months and about 20% below its internal target. A Semafor report that Nvidia would again delay its 10-Q filing added pressure, and Nvidia closed down 7.81%."}
+    },
+    {
+      "sources": [
+        {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+      ],
+      "zh": {"title": "11月非農就業減少6,000人，失業率降至4.0%", "summary": "美國11月非農就業人數減少6,000人，市場原預期增加約8.6萬至9萬人。失業率為4.0%，低於預期的4.1%；平均時薪月增0.2%。9月與10月的就業數據合計下修7.8萬人。"},
+      "ja": {"title": "11月の米雇用統計、非農業部門は6,000人減", "summary": "11月の非農業部門雇用者数は6,000人減となり、市場予想（8.6万〜9万人増）を大きく下回りました。失業率は予想の4.1%を下回る4.0%、平均時給は前月比0.2%上昇でした。9月と10月の雇用者数は合計7.8万人下方修正されました。"},
+      "en": {"title": "US payrolls fall by 6,000 in November; unemployment at 4.0%", "summary": "Nonfarm payrolls fell by 6,000 in November, well below expectations of gains of roughly 86,000 to 90,000. The unemployment rate dropped to 4.0% against an expected 4.1%, and average hourly earnings rose 0.2%. September and October were revised down by a combined 78,000 jobs."}
+    },
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html"}
+      ],
+      "zh": {"title": "聯準會12月8至9日會議預期加息0.25個百分點", "summary": "市場預期聯準會將於12月8至9日會議加息25個基點，聯邦基金目標區間將升至4.00%至4.25%。聯準會所關注的通膨指標10月為3.8%，核心通膨為3.3%。"},
+      "ja": {"title": "FRB、12月8〜9日の会合で0.25%の利上げが見込まれる", "summary": "12月8〜9日のFOMCでは0.25ポイントの利上げが見込まれ、政策金利の目標レンジは4.00〜4.25%になるとの見方です。FRBが重視する物価指標は10月に3.8%、コア指数は3.3%でした。"},
+      "en": {"title": "Fed expected to raise rates a quarter point at Dec. 8–9 meeting", "summary": "Markets expect a quarter-point hike at the December 8–9 FOMC meeting, which would lift the target range to 4.00%–4.25%. The Fed's targeted inflation measure was 3.8% in October, with core inflation at 3.3%."}
+    },
+    {
+      "sources": [
+        {"name": "NewsOnJapan", "url": "https://newsonjapan.com/article/151626.php"},
+        {"name": "Nikkei CNBC", "url": "https://online.nikkei-cnbc.co.jp/vod/69462"}
+      ],
+      "zh": {"title": "日經平均收跌1,665日圓，收於59,944.73點", "summary": "12月4日（週五）日經225指數收盤下跌1,665.17點（-2.70%），收於59,944.73點，一週來首次跌破6萬點。市場擔憂AI業務的獲利能力，半導體與科技股遭大量拋售，軟銀集團也大幅下挫。"},
+      "ja": {"title": "日経平均は1,665円安の59,944円73銭、一週間ぶりに6万円割れ", "summary": "12月4日の日経225種平均は1,665.17円安（2.70%安）の59,944.73円で取引を終えました。AI事業の収益性への懸念が再燃し、OpenAIが売上目標を下回るとの報道も加わって、半導体・テック株が売られました。ソフトバンクグループも大きく下げました。"},
+      "en": {"title": "Nikkei 225 falls 2.7% to 59,944.73 on AI profitability worries", "summary": "The Nikkei 225 closed down 1,665.17 points (-2.70%) at 59,944.73 on Friday, dropping below 60,000 for the first time in a week. Renewed doubts about AI profitability and reports of OpenAI missing revenue targets drove heavy selling in chip and tech shares, while SoftBank Group fell sharply."}
+    },
+    {
+      "sources": [
+        {"name": "NewsOnJapan", "url": "https://newsonjapan.com/article/151626.php"},
+        {"name": "Nikkei CNBC", "url": "https://online.nikkei-cnbc.co.jp/vod/69462"}
+      ],
+      "zh": {"title": "東證指數跌1.7%，網路安全概念股逆勢走強", "summary": "12月4日TOPIX收跌69.08點（-1.73%），報3,916.37點。AI相關股遭拋售，但網路安全概念股表現強勁，市場認為AI技術進步可能提高對資安服務的需求。"},
+      "ja": {"title": "TOPIXは1.7%安、AI株売りの中でサイバーセキュリティ関連は堅調", "summary": "12月4日のTOPIXは69.08ポイント安（1.73%安）の3,916.37で終えました。AI関連株が売られる一方、サイバーセキュリティ関連株は堅調で、AIの進歩が情報セキュリティ需要を高めるとの見方が出ました。"},
+      "en": {"title": "TOPIX falls 1.7% as AI-linked stocks sell off; cybersecurity holds up", "summary": "TOPIX closed down 69.08 points (-1.73%) at 3,916.37 on December 4. While AI-related shares were sold, cybersecurity stocks were strong, as investors saw AI advances as a potential driver of demand for security services."}
+    },
+    {
+      "sources": [
+        {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"}
+      ],
+      "zh": {"title": "Freedom Holding股價重挫25%，遭SEC指控詐欺", "summary": "美國證券交易委員會（SEC）指控Freedom Holding及執行長Timur Turlov誤導投資人，涉及其海外券商業務。公司表示指控「缺乏依據」，12月4日股價下跌25.40%。"},
+      "ja": {"title": "Freedom Holding株が25%急落、SECが詐欺容疑で提訴", "summary": "米証券取引委員会（SEC）は、Freedom Holdingとティムール・トゥルロフCEOが海外証券業務について投資家を誤導したとして提訴しました。同社は申し立てに「根拠がない」と反論しており、株価は25.40%下落しました。"},
+      "en": {"title": "Freedom Holding shares plunge 25% after SEC fraud charges", "summary": "The SEC charged Freedom Holding and CEO Timur Turlov with misleading investors about its overseas brokerage business. The company said the allegations “lack merit,” and its shares fell 25.40%."}
+    },
+    {
+      "sources": [
+        {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"}
+      ],
+      "zh": {"title": "SentinelOne、DocuSign大漲，上調業績指引；Alvotech獲FDA批准", "summary": "SentinelOne上調全年展望後，股價盤中上漲近20%；DocuSign公布第三季業績並上調2027財年營收、ARR成長與營業利益率指引，股價上漲15.07%。Alvotech三項生物相似藥獲FDA批准，股價上漲19.26%。"},
+      "ja": {"title": "SentinelOne・DocuSignが急伸、業績見通しを引き上げ。Alvotechは承認受けて上昇", "summary": "SentinelOneは通期見通しを引き上げ、取引時間中に株価は約20%高となりました。DocuSignは第3四半期決算と2027会計年度のガイダンスを上方修正し、15.07%高で終えました。Alvotechは3つのバイオシミラーがFDAの承認を得て、19.26%高となりました。"},
+      "en": {"title": "SentinelOne and DocuSign jump on raised outlooks; Alvotech rallies on FDA nods", "summary": "SentinelOne rose nearly 20% intraday after raising its full-year outlook, and DocuSign gained 15.07% after lifting fiscal 2027 revenue, ARR growth and operating margin guidance. Alvotech rose 19.26% after the FDA approved three of its biosimilars that day."}
+    },
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+      ],
+      "zh": {"title": "比特幣跌破5萬美元，報約49,400美元", "summary": "比特幣12月4日跌破5萬美元，約報49,422美元，跌幅約3.6%。加密資產下跌被視為拖累美股情緒的因素之一。"},
+      "ja": {"title": "ビットコインが5万ドルを割り込む", "summary": "ビットコインは12月4日に5万ドルを下回り、約49,422ドル（3.6%安）となりました。暗号資産の下落は、株式市場のセンチメントを圧迫した要因の一つとされました。"},
+      "en": {"title": "Bitcoin falls below $50,000", "summary": "Bitcoin dropped below $50,000 on December 4, trading at about $49,422, down roughly 3.6%. The decline was cited as one factor weighing on market sentiment."}
+    },
+    {
+      "sources": [
+        {"name": "EnergyNow", "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"}
+      ],
+      "zh": {"title": "原油下跌，WTI收於83.15美元", "summary": "12月4日WTI原油收盤下跌1.21美元，至每桶83.15美元；布蘭特原油收於每桶91.63美元。報導指出，美國就業數據疲弱與庫存上升引發供應過剩的擔憂，是油價下跌的背景。"},
+      "ja": {"title": "原油は下落、WTIは83.15ドル", "summary": "12月4日、WTI原油は1.21ドル安の83.15ドル、ブレント原油は91.63ドルで取引を終えました。米国の雇用減少と在庫増加による供給過剰への懸念が背景とされています。"},
+      "en": {"title": "Oil falls Friday; WTI settles at $83.15, Brent at $91.63", "summary": "WTI closed at $83.15 on December 4, down $1.21, while Brent closed at $91.63. Oil fell on concerns about oversupply, which reports linked to US job losses and rising inventories."}
+    },
+    {
+      "sources": [
+        {"name": "NBC News", "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"},
+        {"name": "Philadelphia Inquirer", "url": "https://www.inquirer.com/news/nation-world/nvidia-jensen-huang-senate-testimony-20261203.html"}
+      ],
+      "zh": {"title": "黃仁勳遭參議員質詢約3小時，AI晶片流向中國成焦點", "summary": "12月3日，輝達執行長黃仁勳在參議院聽證會上接受約3小時質詢，議員就涉嫌將AI晶片轉往中國的問題提出批評。輝達股價次日（12月4日）下跌7.81%。"},
+      "ja": {"title": "フアンCEO、上院で約3時間の質問攻め　中国へのAIチップ流出が焦点", "summary": "12月3日、エヌビディアのジェンスン・フアンCEOが上院の委員会で約3時間にわたり質問を受けました。議員らは中国へのAIチップ迂回疑惑を追及しました。同社株は翌12月4日に7.81%下落しました。"},
+      "en": {"title": "Nvidia CEO Jensen Huang grilled by senators for three hours over China chip diversion", "summary": "On December 3, Nvidia CEO Jensen Huang faced about three hours of questioning from senators over alleged diversion of AI chips to China. Nvidia shares fell 7.81% the following day."}
+    },
+    {
+      "sources": [
+        {"name": "Business Standard", "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"}
+      ],
+      "zh": {"title": "印度央行加息50個基點至6.0%", "summary": "印度儲備銀行（RBI）12月4日貨幣政策委員會一致決定，將回購利率由5.5%上調50個基點至6.0%，並維持「審慎緊縮」立場。零售通膨已超過RBI設定的6%容忍上限，RBI預測2026/27財年CPI通膨率為5.3%。"},
+      "ja": {"title": "インド準備銀行、政策金利を50ベーシスポイント引き上げ6.0%に", "summary": "インド準備銀行（RBI）は12月4日、金融政策委員会の全会一致で政策レポ金利を5.5%から6.0%へ50ベーシスポイント引き上げました。小売インフレ率が許容上限の6%を超える中、「慎重な引き締め」姿勢を維持しています。RBIは2026年度のCPIインフレ率を5.3%と予測しています。"},
+      "en": {"title": "RBI raises repo rate 50bp to 6.0% as inflation tops its band", "summary": "The Reserve Bank of India unanimously raised its repo rate by 50 basis points, from 5.5% to 6.0%, on December 4, and kept its “calibrated tightening” stance. Retail inflation has risen above the RBI's 6% upper tolerance band, and the central bank projects FY27 CPI inflation at 5.3%."}
+    },
+    {
+      "sources": [
+        {"name": "Briefs", "url": "https://www.briefs.co/news/pboc-lines-up-800-billion-yuan-in-three-month-repos-to-ease/"}
+      ],
+      "zh": {"title": "人民銀行投放8,000億元人民幣三個月期逆回購", "summary": "中國人民銀行12月4日以三個月期買斷式逆回購投放8,000億元人民幣（約1,200億美元）。報導稱，此舉旨在緩解年末資金緊張並支撐市場，因經濟增速放緩。"},
+      "ja": {"title": "中国人民銀行、8,000億元の3カ月物逆レポを実施", "summary": "中国人民銀行は12月4日、3カ月物の買い切り型逆レポで8,000億元（約1,200億ドル）を供給しました。報道では、年末の資金繰りを緩和し、経済減速の中で市場を下支えすることが狙いとされています。"},
+      "en": {"title": "PBOC injects 800 billion yuan via three-month reverse repos", "summary": "On December 4 the People's Bank of China injected 800 billion yuan (about $120 billion) through three-month outright reverse repos. Reports say the move aims to ease year-end cash strains and support markets amid slowing growth."}
+    },
+    {
+      "sources": [
+        {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"}
+      ],
+      "zh": {"title": "密大12月初值：一年期通膨預期降至3.5%", "summary": "密歇根大學12月初步調查顯示，消費者一年期通膨預期由前值3.7%降至3.5%。"},
+      "ja": {"title": "ミシガン大学12月速報、1年先のインフレ期待は3.5%に低下", "summary": "ミシガン大学の12月速報値によると、消費者の1年先インフレ期待は前回の3.7%から3.5%に低下しました。"},
+      "en": {"title": "Michigan preliminary December: year-ahead inflation expectations ease to 3.5%", "summary": "The University of Michigan's preliminary December reading showed consumers' year-ahead inflation expectations easing to 3.5% from 3.7%."}
+    }
+  ]
+}
