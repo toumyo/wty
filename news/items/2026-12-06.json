@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "sources": [
+        {"name": "The Weekend Spread", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"},
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "美股週五全面下跌，那斯達克重挫2.37%", "summary": "週五（12月4日）標普500指數下跌1.47%至7,297.07點，道瓊指數下跌0.77%至50,760.79點，那斯達克綜合指數下跌2.37%至24,186.78點。費城半導體指數大跌6.40%，VIX恐慌指數升至21.77。主因是AI與半導體族群遭到拋售。"},
+      "ja": {"title": "米株式、ハイテク株安で下落　ナスダックは2.37%安", "summary": "12月4日（金）の米株式市場では、S&P500種指数が1.47%安の7,297.07、ダウ平均が0.77%安の50,760.79、ナスダック総合指数が2.37%安の24,186.78で引けました。フィラデルフィア半導体株指数は6.40%下落し、VIXは21.77に上昇しました。AI関連株とチップ株が売られました。"},
+      "en": {"title": "US stocks fall, Nasdaq drops 2.37% on chip sell-off", "summary": "On Friday, December 4, the S&P 500 fell 1.47% to 7,297.07, the Dow lost 0.77% to 50,760.79, and the Nasdaq Composite dropped 2.37% to 24,186.78. The Philadelphia Semiconductor index fell 6.40%, and the VIX rose to 21.77 from 18.40. AI-linked and chip stocks led the decline."}
+    },
+    {
+      "sources": [
+        {"name": "CFO Dive", "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"},
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "輝達宣布延遲提交10-Q季報，股價大跌約8%", "summary": "輝達表示將錯過向美國證券交易委員會（SEC）提交季報的期限，並已申請延期，原因與董事會正在進行的獨立調查及內部控制的重大缺陷有關。12月1日，其財務長曾表示季報已接近完成。路透社此前報導SEC正在調查輝達可能存在的會計問題。"},
+      "ja": {"title": "エヌビディア、四半期報告書の提出遅延を発表　株価は約8%安", "summary": "エヌビディアは、SECへの四半期報告書（10-Q）の提出期限に間に合わないとして延長を申請したと発表しました。同社は取締役会による独立調査の継続と、内部統制における重大な不備に言及しました。12月1日には財務責任者が報告書はほぼ完成していると述べていました。"},
+      "en": {"title": "Nvidia to miss SEC filing deadline; shares fall about 8%", "summary": "Nvidia said it will miss the deadline to file its quarterly 10-Q report and has requested an extension, citing an ongoing board investigation and material weaknesses in internal controls. Its shares fell about 8% on December 4, after its CFO said on December 1 that the filing was nearly complete. Reuters had earlier reported an SEC inquiry into possible accounting issues."}
+    },
+    {
+      "sources": [
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "OpenAI營收未達內部第四季目標，甲骨文股價跌約9%", "summary": "《華爾街日報》報導，OpenAI 11月底的年化營收約為500億美元，與兩個月前大致持平，比其內部第四季目標低近20%。OpenAI是甲骨文最大的雲端客戶之一，甲骨文盤中跌幅約9%。"},
+      "ja": {"title": "オープンAIの売上が社内の第4四半期目標を下回る　オラクルは約9%安", "summary": "ウォール・ストリート・ジャーナルは、オープンAIの11月末の年換算売上高が約500億ドルで、2か月前とほぼ変わらず、社内の第4四半期目標を約20%下回ったと報じました。オラクルは最大のクラウド顧客の一つであるオープンAIの報道を受け、取引中に約9%下落しました。"},
+      "en": {"title": "OpenAI reportedly trails Q4 revenue target; Oracle falls about 9%", "summary": "A Wall Street Journal report said OpenAI ended November with about $50 billion in annualized revenue, roughly unchanged from two months earlier and nearly 20% below its internal fourth-quarter target. Oracle, its largest cloud customer, fell about 9% in afternoon trading."}
+    },
+    {
+      "sources": [
+        {"name": "The Weekend Spread", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"},
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "11月非農就業減少6,000人，為7月以來首次負增長", "summary": "美國11月非農就業人數減少6,000人，遠低於市場預期的約8.6萬至9萬人增長；10月數據也下修至增加14.4萬人。失業率由4.1%降至4.0%，但因勞動力減少所致。平均時薪月增0.2%，低於預期的0.3%。"},
+      "ja": {"title": "11月の米雇用統計、非農業部門は6,000人減　7月以来初のマイナス", "summary": "11月の米非農業部門雇用者数は6,000人減少し、市場予想の約8.6万〜9万人増を大きく下回りました。10月分は16.5万人増から14.4万人増に下方修正されました。失業率は4.1%から4.0%に低下しましたが、労働人口の減少によるものです。平均時給は前月比0.2%増でした。"},
+      "en": {"title": "November payrolls fall by 6,000, first decline since July", "summary": "US nonfarm payrolls fell by 6,000 in November, far below consensus of roughly +86,000 to +90,000, and October was revised down to +144,000. The unemployment rate fell to 4.0% from 4.1%, largely because the labor force shrank. Average hourly earnings rose 0.2% month on month, below the 0.3% expected."}
+    },
+    {
+      "sources": [
+        {"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"},
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "市場仍預期聯準會12月會議加息25個基點", "summary": "市場預計聯準會將於12月8日至9日的會議上加息25個基點，相關定價在12月4日就業數據公布後仍然全部計入。1月加息的機率由70%降至65%。市場認為就業數據疲弱可能降低後續緊縮的預期。"},
+      "ja": {"title": "FRB、12月会合での0.25%利上げ織り込みは維持", "summary": "市場では、12月8〜9日のFOMCで政策金利を0.25%ポイント引き上げる見方が続いています。12月4日の雇用統計発表後も、12月の利上げは完全に織り込まれたままでした。1月の利上げ確率は70%から65%に低下しました。"},
+      "en": {"title": "Markets still fully price a 25bp Fed hike at December 8–9 meeting", "summary": "Markets continued to expect a 25-basis-point rate hike at the December 8–9 FOMC meeting, which remained fully priced after the jobs report on December 4. Odds of a January hike eased to 65% from 70%. Kitco noted that a soft jobs print could reduce expectations of further tightening."}
+    },
+    {
+      "sources": [
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"},
+        {"name": "The Weekend Spread", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"}
+      ],
+      "zh": {"title": "美國10年期公債殖利率降至約5.02%", "summary": "12月4日，美國10年期公債殖利率下跌6個基點至5.02%，2年期殖利率下跌7.5個基點至4.788%。美元指數下跌0.22%至104.86。債券市場在就業數據疲弱後明顯回落。"},
+      "ja": {"title": "米10年債利回り、約5.02%に低下", "summary": "12月4日、米10年債利回りは6ベーシスポイント低下の5.02%、2年債利回りは7.5ベーシスポイント低下の4.788%となりました。ドル指数は0.22%安の104.86でした。雇用統計の弱さを受けて債券利回りが低下しました。"},
+      "en": {"title": "US 10-year yield falls to about 5.02% after weak jobs data", "summary": "On December 4 the 10-year Treasury yield fell 6 basis points to 5.02%, and the 2-year yield fell 7.5 basis points to 4.788%. The dollar index dropped 0.22% to 104.86 after the weak November payrolls report."}
+    },
+    {
+      "sources": [
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"},
+        {"name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains"}
+      ],
+      "zh": {"title": "原油價格回落，WTI跌至每桶83.15美元", "summary": "12月4日，WTI原油下跌1.43%至每桶83.15美元，布蘭特原油下跌1.4%至每桶91.63美元，主要受庫存增加及供應前景影響。布蘭特原油在12月2日曾突破每桶96美元，之後回落。"},
+      "ja": {"title": "原油価格が下落、WTIは1バレル83.15ドル", "summary": "12月4日、WTI原油先物は1.43%安の1バレル83.15ドル、ブレント原油は1.4%安の91.63ドルとなりました。在庫の積み上がりや供給見通しが売り材料となりました。ブレントは12月2日に一時1バレル96ドルを超えていました。"},
+      "en": {"title": "Oil slips on December 4; WTI at $83.15, Brent at $91.63", "summary": "WTI fell 1.43% to $83.15 a barrel and Brent fell 1.4% to $91.63 on December 4, weighed by an inventory build and the supply outlook. Brent had risen above $96 on December 2 before easing."}
+    },
+    {
+      "sources": [
+        {"name": "Al-Monitor", "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains"}
+      ],
+      "zh": {"title": "荷莫茲海峽油輪遇襲，航運風險升高", "summary": "伊朗伊斯蘭革命衛隊表示，週二（12月1日）有五艘油輪觸雷。英國海事貿易行動中心（UKMTO）則報告一艘液化天然氣（LNG）油輪遭不明飛行物擊中。當地局勢被描述為「脆弱的現狀」，但海灣地區的原油出口正在回升。"},
+      "ja": {"title": "ホルムズ海峡で タンカー被弾相次ぐ　海運リスクが上昇", "summary": "イラン革命防衛隊は、火曜日（12月1日）に5隻のタンカーが機雷に接触したと発表しました。英国海上貿易作戦センター（UKMTO）は、LNGタンカーが不明な飛翔体に被弾したと報告しています。湾岸地域の原油輸出は回復しつつありますが、情勢は不安定です。"},
+      "en": {"title": "Tankers hit in Strait of Hormuz, raising shipping risk", "summary": "Iran's Revolutionary Guard said five tankers struck sea mines on Tuesday, December 1, and the UK Maritime Trade Operations Center reported an LNG tanker was hit by an unidentified projectile. The article describes a fragile status quo, even as Gulf crude exports recover."}
+    },
+    {
+      "sources": [
+        {"name": "The Weekend Spread", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"},
+        {"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth"}
+      ],
+      "zh": {"title": "黃金反彈，12月3日現貨金價上漲約2%", "summary": "12月3日，現貨黃金上漲1.99%至每盎司約3,732.70美元，為11月27日以來最大單日漲幅，主要受投資需求與中東航運風險支撐。12月4日，2月交割的黃金期貨收於每盎司3,783.30美元，上漲0.3%。"},
+      "ja": {"title": "金反発、12月3日の現物は約2%高", "summary": "12月3日、現物金は1.99%高の1オンス約3,732.70ドルとなり、11月27日以来の大幅上昇となりました。投資需要と中東の海運リスクが支えとなりました。12月4日には2月限の金先物が0.3%高の1オンス3,783.30ドルで引けました。"},
+      "en": {"title": "Gold rebounds; spot up about 2% on December 3", "summary": "Spot gold rose 1.99% to about $3,732.70 an ounce on December 3, its biggest one-day gain since November 27, on investment demand and Middle East shipping risks. February gold futures closed at $3,783.30 on December 4, up 0.3%."}
+    },
+    {
+      "sources": [
+        {"name": "The Weekend Spread", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"},
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "比特幣12月4日下跌約8%，跌至約48,000美元", "summary": "比特幣12月4日下跌約8%，至約48,260美元。市場受到一則有關密碼學的疑慮影響，但報導指出，目前沒有公開證據顯示相關密碼學已被破解。"},
+      "ja": {"title": "ビットコイン約8%安、4.8万ドル台に", "summary": "12月4日、ビットコインは約8%下落し、約48,260ドルとなりました。暗号技術に対する懸念が売り材料となりましたが、暗号が破られたことを示す公的な証拠はないと報じられています。"},
+      "en": {"title": "Bitcoin falls about 8% to near $48,000", "summary": "Bitcoin dropped about 8% to roughly $48,260 on December 4, amid a cryptography scare. The report notes there is no public evidence that the underlying cryptography has been broken."}
+    },
+    {
+      "sources": [
+        {"name": "The Weekend Spread", "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"},
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "DocuSign股價大漲15%，SentinelOne盤後上漲約13%", "summary": "DocuSign於12月4日上漲15.07%至每股88.28美元，因其財報優於預期並上調全年營收預測。SentinelOne盤後上漲約13%，因其上調業績指引並宣布3億美元回購計畫。Ulta Beauty也上調了全年盈利預測。"},
+      "ja": {"title": "ドキュサイン株15%高　セントワンなど決算好感", "summary": "ドキュサインは12月4日、決算が予想を上回り通期売上高見通しを引き上げたことで15.07%高の88.28ドルとなりました。セントワンは時間外取引で約13%上昇し、業績見通しの引き上げと3億ドルの自社株買いを発表しました。アルタ・ビューティーも通期利益見通しを上方修正しました。"},
+      "en": {"title": "DocuSign jumps 15% on earnings beat and raised outlook", "summary": "DocuSign rose 15.07% to $88.28 on December 4 after beating estimates and raising its full-year revenue forecast. SentinelOne gained about 13% after hours on a guidance raise and a $300 million buyback, and Ulta Beauty also raised its full-year earnings forecast."}
+    },
+    {
+      "sources": [
+        {"name": "The Star", "url": "https://www.thestar.com.my/business/business-news/2026/12/02/japan039s-nikkei-climbs-to-near-3-week-high-as-ai-stocks-gain"}
+      ],
+      "zh": {"title": "日經平均指數12月2日盤中上漲2.1%，AI與半導體股反彈", "summary": "12月2日午間交易中，日經225指數上漲2.12%至61,632.78點，TOPIX上漲0.88%至3,939.04點，為連續第五個交易日上漲，並接近三週高點。東京電子與Advantest分別上漲約7.5%，Ibiden因宣布1,715億日圓投資計畫而大漲12.3%，日產汽車則下跌5.23%。"},
+      "ja": {"title": "日経平均、12月2日は昼に2.1%高　AI・半導体株が反発", "summary": "12月2日の前場では、日経平均が2.12%高の61,632.78円、TOPIXが0.88%高の3,939.04となり、5営業日連続の上昇で3週間ぶりの高値圏に近づきました。東京エレクトロンとアドバンテストは約7.5%高、イビデンは1,715億円の投資計画を受けて12.3%高となりました。日産自動車は5.23%安でした。"},
+      "en": {"title": "Nikkei rises 2.1% at midday on AI and chip rebound", "summary": "In midday trading on December 2, the Nikkei 225 rose 2.12% to 61,632.78 and TOPIX gained 0.88% to 3,939.04, extending gains to a fifth straight session near a three-week high. Tokyo Electron and Advantest each rose about 7.5%, Ibiden jumped 12.3% on a plan to invest ¥171.5 billion, and Nissan fell 5.23%."}
+    },
+    {
+      "sources": [
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "日經225指數12月4日下跌2.7%至59,944點", "summary": "亞洲交易時段中，日經225指數12月4日下跌2.70%至59,944.73點。同日香港恆生指數下跌1.2%，上海綜合指數下跌1.24%。"},
+      "ja": {"title": "日経平均、12月4日は2.7%安の59,944円", "summary": "12月4日のアジア市場で、日経225は2.70%安の59,944.73円となりました。同日、香港のハンセン指数は1.2%安、上海総合指数は1.24%安でした。"},
+      "en": {"title": "Nikkei 225 falls 2.7% to 59,944 on December 4", "summary": "The Nikkei 225 fell 2.70% to 59,944.73 in Asian trading on December 4, while Hong Kong's Hang Seng dropped 1.2% and the Shanghai Composite fell 1.24%."}
+    },
+    {
+      "sources": [
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "歐洲股市12月4日基本持平，DAX與富時100小幅上漲", "summary": "12月4日，歐洲Stoxx 600指數大致持平於656.60點，富時100指數上漲0.46%至10,976.26點，德國DAX指數上漲0.40%至25,917.05點。"},
+      "ja": {"title": "欧州株は概ね横ばい　DAXとFTSE100は小幅高", "summary": "12月4日、STOXX600指数はほぼ横ばいの656.60で、FTSE100は0.46%高の10,976.26、DAXは0.40%高の25,917.05となりました。"},
+      "en": {"title": "European stocks flat to slightly higher on December 4", "summary": "The Stoxx 600 was roughly flat at 656.60 on December 4. The FTSE 100 rose 0.46% to 10,976.26 and the DAX gained 0.40% to 25,917.05."}
+    },
+    {
+      "sources": [
+        {"name": "Financial Frontier", "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04"}
+      ],
+      "zh": {"title": "日圓兌美元接近160關卡，美元兌日圓收於約160.64", "summary": "12月4日，美元兌日圓下跌0.14%至160.64，日圓仍接近160大關的弱勢區間。同日歐元兌美元上漲0.16%至1.0834。"},
+      "ja": {"title": "円相場、1ドル160円台で推移", "summary": "12月4日、ドル円は0.14%安の160.64円となり、160円台の円安水準が続きました。ユーロドルは0.16%高の1.0834でした。"},
+      "en": {"title": "Yen holds near 160 per dollar; dollar/yen at 160.64", "summary": "USD/JPY fell 0.14% to 160.64 on December 4, keeping the yen near the 160 level. EUR/USD rose 0.16% to 1.0834."}
+    }
+  ]
+}
