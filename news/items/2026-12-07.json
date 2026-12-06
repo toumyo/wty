@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "sources": [
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
+        },
+        {
+          "name": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+        }
+      ],
+      "zh": {
+        "title": "美股12月4日收跌，那斯達克重挫2.37%",
+        "summary": "週五（12月4日）道瓊指數下跌0.77%至50,760.79點，標普500指數下跌1.47%至7,297.07點，那斯達克綜合指數下跌2.37%至24,186.78點。三大指數本週漲幅因此被抹去。"
+      },
+      "ja": {
+        "title": "米国株12月4日終値、ナスダックは2.37%安",
+        "summary": "12月4日（金）のダウ平均は0.77%安の50,760.79、S&P500は1.47%安の7,297.07、ナスダック総合指数は2.37%安の24,186.78で引けました。AI関連株の急落で週間の上昇分が帳消しになりました。"
+      },
+      "en": {
+        "title": "US stocks fall Dec. 4; Nasdaq drops 2.37%",
+        "summary": "On Friday, Dec. 4, the Dow fell 0.77% to 50,760.79, the S&P 500 lost 1.47% to 7,297.07, and the Nasdaq Composite dropped 2.37% to 24,186.78. The sharp AI-led decline erased the week's gains."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+        }
+      ],
+      "zh": {
+        "title": "11月非農就業減少6,000人，失業率降至4.0%",
+        "summary": "美國11月非農就業減少6,000人，市場預期為增加約8至9萬人。失業率降至4.0%，低於預期的4.1%。9月與10月的就業數據合計被下修7.8萬人。"
+      },
+      "ja": {
+        "title": "11月の米雇用統計、非農業部門は6,000人減少",
+        "summary": "11月の非農業部門雇用者数は6,000人減少し、市場予想の約8万〜9万人増を大きく下回りました。失業率は4.0%と、予想の4.1%を下回りました。9月と10月の雇用者数は合計7.8万人下方修正されています。"
+      },
+      "en": {
+        "title": "US payrolls fall 6,000 in November; unemployment at 4.0%",
+        "summary": "US nonfarm payrolls fell by 6,000 in November, against forecasts of a gain of roughly 80,000 to 90,000. The unemployment rate dropped to 4.0%, below the 4.1% expected. September and October were revised down by a combined 78,000 jobs."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Anadolu (AA)",
+          "url": "https://aa.com.tr/en/economy/us-stocks-end-mixed-as-chipmakers-slide/4146031"
+        },
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
+        },
+        {
+          "name": "ADN (AP)",
+          "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/"
+        }
+      ],
+      "zh": {
+        "title": "AI股拋售拖累大市，科技板塊跌3.84%",
+        "summary": "12月4日盤中，市場擔憂AI能否產生足夠利潤以支撐晶片與資料中心投資，英偉達成為指數中權重最大的拖累。《華爾街日報》報導OpenAI營收未達內部第四季目標，也加重了市場憂慮。收盤時，標普500的11個板塊中有6個下跌，科技板塊跌幅最大，為3.84%。"
+      },
+      "ja": {
+        "title": "AI株売りが相場の重荷、テック株は3.84%安",
+        "summary": "12月4日は、AI投資の収益性に対する懸念から半導体株やAI関連株が売られました。ウォール・ストリート・ジャーナルがOpenAIの第4四半期売上高が社内目標に届かないと報じたことも、売りを強めました。S&P500の11業種のうち6業種が下落し、テック株が3.84%安で最大の下落幅となりました。"
+      },
+      "en": {
+        "title": "AI sell-off weighs on Wall Street; tech sector down 3.84%",
+        "summary": "Investors questioned whether AI can generate enough profit to justify heavy spending on chips and data centers, and Nvidia was the heaviest drag on the index. A Wall Street Journal report that OpenAI was missing internal fourth-quarter revenue targets added to the pressure. At the close, six of the 11 S&P 500 sectors fell, with technology the worst at -3.84%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1222026-nid02122026/"
+        }
+      ],
+      "zh": {
+        "title": "巴菲特去世後伯克希爾首個常規交易日股價小幅上漲",
+        "summary": "在伯克希爾‧哈撒韋宣布沃倫‧巴菲特去世後的首個常規交易日（12月2日），B類股上漲0.39%，收報575.96美元。"
+      },
+      "ja": {
+        "title": "バフェット氏死去後、バークシャーB株は小幅高",
+        "summary": "バークシャー・ハサウェイがウォーレン・バフェット氏の死去を発表した後の最初の通常取引日（12月2日）に、B株は0.39%高の575.96ドルで引けました。"
+      },
+      "en": {
+        "title": "Berkshire Class B edges up in first session after Buffett's death",
+        "summary": "In its first regular session after Berkshire Hathaway announced the death of Warren Buffett, the Class B shares rose 0.39% to close at $575.96 on December 2."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+        }
+      ],
+      "zh": {
+        "title": "就業數據疲軟，美債殖利率回落",
+        "summary": "受週五就業數據遠低於預期影響，美國公債殖利率回落。市場同時仍預期聯準會下週會議將加息25個基點。"
+      },
+      "ja": {
+        "title": "雇用統計の弱さで米国債利回りが低下",
+        "summary": "12月4日は弱い雇用統計を受けて米国債利回りが低下しました。市場では、来週の連邦準備制度理事会（FRB）会合で0.25ポイントの利上げが引き続き予想されています。"
+      },
+      "en": {
+        "title": "Treasury yields ease after weak jobs data",
+        "summary": "US Treasury yields eased on Friday after a surprisingly weak jobs report. Markets still expect the Federal Reserve to raise rates by a quarter point at its meeting next week."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Pasardana (Reuters)",
+          "url": "https://pasardana.id/news/2026/12/4/indeks-nikkei-anjlok-2-7-persen"
+        },
+        {
+          "name": "Ad-hoc-news (Nikkei)",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+        }
+      ],
+      "zh": {
+        "title": "日經225指數12月4日收跌2.7%，結束六連漲",
+        "summary": "日經225指數12月4日收報59,944.73點，下跌1,665.17點（-2.70%），結束了連續六個交易日的上漲。TOPIX下跌1.73%，收報3,916.37點。AI相關股在美國科技股走弱後遭拋售，OpenAI營收未達目標的報導也加重了賣壓。"
+      },
+      "ja": {
+        "title": "日経平均12月4日は2.7%安、6営業日続伸が止まる",
+        "summary": "日経平均株価は12月4日、1,665.17円安（-2.70%）の59,944.73円で取引を終えました。6営業日続いた上昇に終止符が打たれました。TOPIXは1.73%安の3,916.37で引けています。AI関連株が売られ、OpenAIの売上高目標未達の報道も売り圧力となりました。"
+      },
+      "en": {
+        "title": "Nikkei 225 falls 2.7% on Dec. 4, ending six-day winning streak",
+        "summary": "The Nikkei 225 closed at 59,944.73 on December 4, down 1,665.17 points (-2.70%), ending a six-session rally. TOPIX fell 1.73% to 3,916.37. AI-related shares sold off after US tech weakness and a report that OpenAI was missing revenue targets."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Pasardana (Reuters)",
+          "url": "https://pasardana.id/news/2026/12/4/indeks-nikkei-anjlok-2-7-persen"
+        }
+      ],
+      "zh": {
+        "title": "半導體與AI概念股領跌，Kokusai Electric跌11%",
+        "summary": "12月4日東京股市中，Kokusai Electric下跌11.22%，SUMCO下跌10.02%，Resonac下跌9.99%，Screen Holdings下跌8.11%。軟銀集團下跌7.04%，Kioxia下跌6.05%。Shift上漲7.61%，富士通上漲5.36%。"
+      },
+      "ja": {
+        "title": "半導体・AI関連株が急落、コクサイエレクトリックは11%安",
+        "summary": "12月4日の東京市場では、コクサイエレクトリックが11.22%安、SUMCOが10.02%安、ソフトバンクグループが7.04%安となりました。キオクシアは6.05%安、Screenホールディングスは8.11%安でした。一方、Shiftは7.61%高、富士通は5.36%高でした。"
+      },
+      "en": {
+        "title": "Chip and AI names lead Tokyo declines; Kokusai Electric down 11%",
+        "summary": "In Tokyo on December 4, Kokusai Electric fell 11.22%, Sumco dropped 10.02%, and Resonac lost 9.99%. SoftBank Group fell 7.04% and Kioxia slipped 6.05%, while Shift rose 7.61% and Fujitsu gained 5.36%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Pasardana (Reuters)",
+          "url": "https://pasardana.id/news/2026/12/4/indeks-nikkei-anjlok-2-7-persen"
+        },
+        {
+          "name": "Morningstar (Dow Jones)",
+          "url": "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update"
+        }
+      ],
+      "zh": {
+        "title": "日圓兌美元徘徊在161附近",
+        "summary": "12月4日，美元兌日圓約為161.13日圓，日圓持續疲弱。日本銀行總裁植田和男此前表示，日圓近期貶值，並將密切關注其對物價的影響。"
+      },
+      "ja": {
+        "title": "円相場は1ドル161円台で推移",
+        "summary": "12月4日、ドル円は1ドル=161.13円付近で推移し、円安が続きました。植田日銀総裁はこれまでに、円の下落が物価に与える影響を注視すると述べています。"
+      },
+      "en": {
+        "title": "Yen hovers near 161 per dollar",
+        "summary": "On December 4 the dollar traded around 161.13 yen, with the yen remaining weak. BOJ Governor Ueda had earlier said the yen's recent depreciation would be watched closely for its effect on prices."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Morningstar (Dow Jones)",
+          "url": "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update"
+        },
+        {
+          "name": "Khaleej Times (Reuters)",
+          "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"
+        }
+      ],
+      "zh": {
+        "title": "植田總裁暗示12月可能加息，政策利率或升至1.5%",
+        "summary": "日本銀行總裁植田和男11月30日在名古屋表示，將在包括下次12月17至18日會議在內的每次貨幣政策會議上適當決策。目前政策利率為1.25%，加息後將升至1.5%。他同時提醒需警惕物價上行風險。"
+      },
+      "ja": {
+        "title": "植田総裁、12月の利上げに含みを持たせる",
+        "summary": "植田日銀総裁は11月30日、名古屋での講演で、12月17〜18日の次回会合を含め、各回の金融政策決定会合で適切に判断すると述べました。現在の政策金利は1.25%で、利上げされれば1.5%になります。物価の上振れリスクにも警戒を示しました。"
+      },
+      "en": {
+        "title": "Ueda signals possible December BOJ hike to 1.5%",
+        "summary": "BOJ Governor Kazuo Ueda said on November 30 that policy will be decided meeting by meeting, including at the December 17–18 session. The policy rate is currently 1.25%, and a hike would take it to 1.5%. He warned of upside risks to prices."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Fox Business",
+          "url": "https://foxbusiness.com/economy/october-2026-pce-inflation"
+        }
+      ],
+      "zh": {
+        "title": "10月PCE物價年增3.8%，核心PCE為3.3%",
+        "summary": "美國10月PCE物價指數月增0.3%、年增3.8%，符合經濟學家預期。核心PCE月增0.3%、年增3.3%，略高於預期的3.2%。9月的整體PCE年增率被修正為3.7%。"
+      },
+      "ja": {
+        "title": "10月のPCE物価指数は前年比3.8%、コアは3.3%",
+        "summary": "米国10月のPCE物価指数は前月比0.3%上昇、前年比3.8%でした。いずれも市場予想と一致しました。コアPCEは前年比3.3%で、予想の3.2%をやや上回りました。9月の総合指数の前年比は3.7%に修正されています。"
+      },
+      "en": {
+        "title": "October PCE inflation at 3.8%; core at 3.3%",
+        "summary": "US PCE prices rose 0.3% month over month and 3.8% year over year in October, in line with expectations. Core PCE rose 3.3% year over year, slightly above the 3.2% estimate. September's headline rate was revised to 3.7%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Fox Business",
+          "url": "https://foxbusiness.com/economy/october-2026-pce-inflation"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+        }
+      ],
+      "zh": {
+        "title": "市場預期聯準會12月9日加息25個基點",
+        "summary": "市場預期聯準會將於12月8至9日會議加息25個基點，使聯邦基金利率目標區間升至4%至4.25%。CME FedWatch顯示加息機率約為97%至98%。JPMorgan也認為聯準會將於12月9日加息。"
+      },
+      "ja": {
+        "title": "FRBの12月会合で0.25%の利上げが有力視",
+        "summary": "FRBは12月8〜9日の会合で0.25ポイントの利上げを行うと市場で予想されています。CMEのFedWatchによると、利上げの確率は約97%から98%です。利上げが実施されれば、政策金利の誘導目標は4%から4.25%になります。"
+      },
+      "en": {
+        "title": "Markets price in a 25bp Fed hike at Dec. 8–9 meeting",
+        "summary": "Markets expect the Federal Reserve to raise rates by 25 basis points at its December 8–9 meeting, lifting the federal funds target range to 4% to 4.25%. CME FedWatch put the probability at roughly 97% to 98%, and JPMorgan also expects a December 9 hike."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Ad-hoc-news / Reuters",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-70-lower-as-ai-shares-sell-off/70634183"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/commodity-markets-rally-as-crude-oil-nears-96-gold-and-silver-gain-amid-escalating-us-iran-tensions"
+        }
+      ],
+      "zh": {
+        "title": "油價12月4日回落，布蘭特原油跌2.3%至90.82美元",
+        "summary": "12月4日布蘭特原油下跌2.3%，報90.82美元。此前12月3日，因霍爾木茲海峽美伊緊張局勢升級，布蘭特油價接近96美元，兩個交易日內漲幅超過5%。"
+      },
+      "ja": {
+        "title": "原油相場は12月4日反落、ブレントは2.3%安の90.82ドル",
+        "summary": "12月4日のブレント原油は2.3%安の90.82ドルとなりました。12月3日には、ホルムズ海峡をめぐる米国とイランの緊張の高まりを受けて95ドル台まで上昇し、2営業日で5%超上がっていました。"
+      },
+      "en": {
+        "title": "Oil slips Dec. 4; Brent down 2.3% to $90.82",
+        "summary": "Brent crude fell 2.3% to $90.82 a barrel on December 4, after rallying more than 5% over the two prior sessions. Tensions around the Strait of Hormuz between the US and Iran had pushed Brent near $96 on December 3."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/commodity-markets-rally-as-crude-oil-nears-96-gold-and-silver-gain-amid-escalating-us-iran-tensions"
+        }
+      ],
+      "zh": {
+        "title": "金銀價格12月3日上漲，美國就業數據弱於預期",
+        "summary": "12月3日金價一度上漲近1%，銀價上漲約2.48%。市場認為美國就業數據弱於預期，減輕了聯準會進一步加息的擔憂，對貴金屬形成支撐。"
+      },
+      "ja": {
+        "title": "12月3日の金銀相場は上昇、米雇用の弱さが支えに",
+        "summary": "12月3日、金価格は一時約1%上昇し、銀価格は約2.48%上昇しました。米雇用統計が予想を下回ったことで、FRBのさらなる利上げへの警戒が和らぎ、貴金属を押し上げました。"
+      },
+      "en": {
+        "title": "Gold and silver rise Dec. 3 as weak US jobs data eases hike fears",
+        "summary": "Gold rose nearly 1% and silver gained about 2.48% on December 3. Weaker-than-expected US employment data eased concerns about further Federal Reserve rate hikes, supporting precious metals."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "TMGM Daily Financial Breakfast",
+          "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-30"
+        }
+      ],
+      "zh": {
+        "title": "拉加德稱歐洲央行宜採取審慎步調；德國11月通膨低於預期",
+        "summary": "歐洲央行總裁拉加德表示，審慎漸進的政策步調仍然合適。德國11月通膨率為2.6%，低於預期的2.7%。"
+      },
+      "ja": {
+        "title": "ラガルド総裁「慎重な政策対応が引き続き適切」、独11月インフレは予想下回る",
+        "summary": "ECBのラガルド総裁は、政策判断を慎重かつ段階的に行うことが引き続き適切だと述べました。ドイツの11月のインフレ率は2.6%で、予想の2.7%を下回りました。"
+      },
+      "en": {
+        "title": "Lagarde backs a measured ECB approach; German inflation undershoots",
+        "summary": "ECB President Christine Lagarde said a measured approach to policy decisions remains appropriate. Germany's November inflation came in at 2.6%, below the 2.7% forecast."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "TMGM Daily Financial Breakfast",
+          "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-30"
+        }
+      ],
+      "zh": {
+        "title": "澳洲聯儲總裁布洛克稱政策仍具限制性",
+        "summary": "澳洲儲備銀行總裁布洛克表示，儘管通膨壓力仍然很高，貨幣政策仍具有限制性。"
+      },
+      "ja": {
+        "title": "RBAのブロック総裁「通貨政策は依然として引き締め的」",
+        "summary": "豪準備銀行のブロック総裁は、インフレ圧力が依然として非常に高い中でも、金融政策は引き締め的な水準にあると述べました。"
+      },
+      "en": {
+        "title": "RBA's Bullock says policy remains restrictive",
+        "summary": "Reserve Bank of Australia Governor Michele Bullock said monetary policy remains restrictive even though inflationary pressures are still very high."
+      }
+    }
+  ]
+}
