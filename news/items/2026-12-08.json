@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "sources": [{"name": "Trading Economics (Japan stock market)", "url": "https://tradingeconomics.com/japan/stock-market"}],
+      "zh": {"title": "日經225連續第二個交易日下跌，AI 概念股承壓", "summary": "12月7日東京股市日經225指數下跌，收盤約59,600點（各報道數字略有出入）。市場對AI相關交易的擔憂拖累大盤，同時輝達（NVIDIA）表示正在依美國法律審查部分產品在台灣的出貨。"},
+      "ja": {"title": "日経225は2営業日続落、AI関連株に売り", "summary": "12月7日の東京株式市場で日経225は下落し、終値は約59,600円となりました（報道により数値に差があります）。AI関連銘柄への懸念が相場の重荷となり、エヌビディアが米国法に照らし台湾での一部製品の出荷を見直していると伝えられています。"},
+      "en": {"title": "Nikkei 225 falls for second straight session as AI stocks weigh", "summary": "The Nikkei 225 closed near 59,600 on December 7, down for a second straight session (reported figures vary slightly). Concerns over the AI trade weighed on sentiment, while Nvidia said it is reviewing some product shipments in Taiwan for compliance with US law."}
+    },
+    {
+      "sources": [{"name": "Trading Economics (Japan stock market)", "url": "https://tradingeconomics.com/japan/stock-market"}],
+      "zh": {"title": "12月7日東京股市個股：電線與半導體相關股走弱，Trend Micro走強", "summary": "12月7日東京股市中，Resonac下跌6.12%、住友電工下跌5.38%、藤倉下跌4.98%，電線及相關材料股表現疲弱。上漲方面，Trend Micro上漲5.13%、太平洋金屬上漲2.81%、歐姆龍上漲2.55%。鎧俠（Kioxia）股價同日大幅上揚。"},
+      "ja": {"title": "12月7日の東京株式市場：レゾナック・住友電工・フジクラが下落、トレンドマイクロは上昇", "summary": "12月7日の東京市場では、レゾナックが6.12%安、住友電気工業が5.38%安、フジクラが4.98%安と、電線・素材関連株が軟調でした。上昇銘柄では、トレンドマイクロが5.13%高、太平洋金属が2.81%高、オムロンが2.55%高となりました。キオクシアは同日大きく上昇しています。"},
+      "en": {"title": "Tokyo movers on December 7: Resonac, Sumitomo Electric and Fujikura fall; Trend Micro rises", "summary": "On December 7, Resonac fell 6.12%, Sumitomo Electric 5.38% and Fujikura 4.98%, with cable and materials names weak. Trend Micro rose 5.13%, Pacific Metals 2.81% and Omron 2.55%. Kioxia rallied the same day."}
+    }
+  ]
+}
