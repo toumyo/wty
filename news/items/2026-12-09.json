@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "sources": [{"name": "Seoul Economic Daily (English)", "url": "https://en.sedaily.com/world/2026/12/09/new-york-stocks-rebound-on-tech-bargain-hunting-chips-fall"}],
+      "zh": {"title": "美股三大指數12月8日收高，科技股逢低反彈", "summary": "12月8日紐約股市收盤，道瓊工業指數報50,738.80點，上漲0.63%；標普500指數報7,257.08點，上漲0.48%；納斯達克綜合指數報24,026.11點，上漲0.84%。市場在聯準會最後一次議息會議前，對前一交易日重挫的科技股進行逢低買入，同時對AI成長前景的疑慮仍未完全消散。"},
+      "ja": {"title": "米主要3指数は12月8日に反発 ハイテク株に押し目買い", "summary": "12月8日のニューヨーク株式市場では、ダウ工業株30種平均が50,738.80（前日比0.63％高）、S&P500が7,257.08（同0.48％高）、ナスダック総合指数が24,026.11（同0.84％高）で引けました。前日に売られたハイテク株に買いが入り、AIの成長見通しへの懸念は残るものの、FRBの年内最後の会合を前に相場は持ち直しました。"},
+      "en": {"title": "U.S. stocks rebound on tech bargain hunting; Dow, S&P 500 and Nasdaq all close higher", "summary": "The Dow closed at 50,738.80 (+0.63%), the S&P 500 at 7,257.08 (+0.48%) and the Nasdaq Composite at 24,026.11 (+0.84%) on December 8. Bargain hunting in tech shares offset lingering doubts about AI growth ahead of the Federal Reserve's final policy meeting of the year."}
+    },
+    {
+      "sources": [{"name": "Seoul Economic Daily (English)", "url": "https://en.sedaily.com/world/2026/12/09/new-york-stocks-rebound-on-tech-bargain-hunting-chips-fall"}],
+      "zh": {"title": "費城半導體指數跌0.65%，記憶體股承壓", "summary": "12月8日費城半導體指數收報8,933.82點，下跌0.65%。美光科技（Micron）下跌1.91%，SanDisk下跌1.35%，記憶體股受伯恩斯坦（Bernstein）一份報告影響走弱，該報告認為記憶體晶片價格將於明年見頂。同日微軟上漲3.99%，是大型股中漲幅較突出的個股之一。"},
+      "ja": {"title": "半導体株は軟調 フィラデルフィア半導体株指数は0.65%安", "summary": "12月8日のフィラデルフィア半導体株指数は8,933.82で0.65％下落しました。マイクロン（Micron）は1.91％安、サンディスク（SanDisk）は1.35％安となり、バーンスタインのリポートがメモリー価格は来年にピークを付けると指摘したことが売りにつながりました。一方、マイクロソフトは3.99％高と大型株の中で目立つ上昇となりました。"},
+      "en": {"title": "Chip index slips 0.65% as memory stocks fall; Microsoft gains nearly 4%", "summary": "The Philadelphia Semiconductor Index closed at 8,933.82, down 0.65%, on December 8. Micron fell 1.91% and SanDisk 1.35% after a Bernstein note argued memory chip prices would peak next year, while Microsoft rose 3.99%, one of the strongest large-cap gains of the session."}
+    },
+    {
+      "sources": [{"name": "Motley Fool (Stock Market Today)", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"}],
+      "zh": {"title": "輝達12月7日跌5.72%，因延遲提交季報並披露內控重大缺陷", "summary": "輝達（NVIDIA）12月7日收報130.87美元，下跌7.94美元，跌幅5.72%。公司延遲提交10-Q季度報告，並披露財務內部控制存在重大缺陷，但表示過往財務數據預計不需要重編，報告需於12月9日前提交。花旗將目標價由240美元下調至190美元，並維持買入評級。"},
+      "ja": {"title": "エヌビディア、12月7日は5.72％安 四半期報告書を延期し内部統制の重大な不備を開示", "summary": "エヌビディアの株価は12月7日に130.87ドルで引け、7.94ドル（5.72％）下落しました。同社は四半期報告書（10-Q）の提出を延期し、財務報告に関する内部統制に重大な不備があると開示しました。過去の財務数値の再表示は必要ないとみられており、報告書の提出期限は12月9日です。シティグループは目標株価を240ドルから190ドルに引き下げ、「買い」を維持しました。"},
+      "en": {"title": "Nvidia falls 5.7% after delaying 10-Q and disclosing material internal-control weaknesses", "summary": "Nvidia closed at $130.87 on December 7, down $7.94 or 5.72%, after it delayed its quarterly 10-Q filing and disclosed material weaknesses in internal financial controls. The company said past financials are not expected to need restatement, and the filing is due by December 9. Citigroup cut its price target to $190 from $240 but kept a buy rating."}
+    },
+    {
+      "sources": [{"name": "Al Jazeera (Reuters)", "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"}],
+      "zh": {"title": "特斯拉與SpaceX合併談判破裂，開盤股價約跌12%", "summary": "特斯拉與SpaceX已放棄合併談判，主要原因是雙方在估值上無法達成共識。12月7日開盤後特斯拉股價下跌約12%。分析師認為價格分歧是症結所在，也有人指出此事反映馬斯克對特斯拉的掌控力有所減弱。"},
+      "ja": {"title": "テスラ、SpaceXとの合併協議が決裂 寄り付きの株価は約12％安", "summary": "テスラとSpaceXは合併協議を取りやめました。主因は企業価値（バリュエーション）で折り合えなかったことです。12月7日の寄り付き後、テスラ株は約12％下落しました。アナリストの一部は、この件はマスク氏のテスラに対する影響力が弱まっていることの表れでもあると指摘しています。"},
+      "en": {"title": "Tesla shares plunge about 12% at the open after SpaceX merger talks collapse", "summary": "Tesla and SpaceX abandoned merger talks after failing to agree on valuation. Tesla shares fell about 12% at the open on December 7. Analysts cited the price gap as the main obstacle, and some said the outcome reflected Elon Musk's weaker control over Tesla."}
+    },
+    {
+      "sources": [{"name": "Seoul Economic Daily (English)", "url": "https://en.sedaily.com/world/2026/12/09/new-york-stocks-rebound-on-tech-bargain-hunting-chips-fall"}],
+      "zh": {"title": "10月美國貿易赤字升至19個月高點，AI相關進口增加", "summary": "美國10月貿易赤字為1,203億美元，為19個月來最大規模，主要原因是AI相關零組件進口增加。這份數據與近期市場對美國經濟的觀察相呼應，也為聯準會政策前景增添了不確定性。"},
+      "ja": {"title": "米10月の貿易赤字、19か月ぶりの大きさに AI関連輸入が増加", "summary": "米国の10月の貿易赤字は1,203億ドルと、19か月ぶりの大きさとなりました。AI関連部品の輸入が増えたことが主因です。FRBの政策見通しを巡る不透明感が続くなか、この数字は市場の注目を集めています。"},
+      "en": {"title": "U.S. trade deficit widens to 19-month high on AI component imports", "summary": "The U.S. trade deficit in October reached $120.3 billion, its widest in 19 months, as imports of AI-related components rose. The figure adds to uncertainty about the Fed's policy path."}
+    },
+    {
+      "sources": [{"name": "Kiplinger (December Fed Meeting live coverage)", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"}],
+      "zh": {"title": "美國11月非農就業意外減少6,000人，失業率降至4.0%", "summary": "美國勞工統計局公布，11月非農就業人數減少6,000人，市場原本預期增加9萬人。失業率由4.1%降至4.0%。9月和10月的就業數據合計下修7.8萬人。"},
+      "ja": {"title": "米11月の雇用者数は6,000人減 予想に反し減少", "summary": "米労働統計局によると、11月の非農業部門の雇用者数は6,000人減少しました。市場は9万人の増加を予想していました。失業率は4.1％から4.0％に低下しました。9月と10月の雇用統計は合計で7.8万人分下方修正されています。"},
+      "en": {"title": "U.S. economy unexpectedly sheds 6,000 jobs in November", "summary": "The Bureau of Labor Statistics reported that nonfarm payrolls fell by 6,000 in November, against expectations of a 90,000 gain. The unemployment rate eased to 4.0% from 4.1%, and September and October were revised lower by a combined 78,000 jobs."}
+    },
+    {
+      "sources": [{"name": "Kiplinger (December Fed Meeting live coverage)", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"}],
+      "zh": {"title": "聯準會12月9日會議前，市場預期加息25個基點", "summary": "聯準會將於12月9日美東時間下午2時公布今年最後一次利率決議。市場普遍預期加息25個基點，聯邦基金利率目標區間將由3.75%–4.00%升至4.00%–4.25%。CME FedWatch於12月8日顯示加息機率約94.9%。主席沃什（Kevin Warsh）的記者會受到關注，美國總統川普則公開要求聯準會大幅降息。"},
+      "ja": {"title": "FRB、12月9日の会合で0.25ポイントの利上げが有力", "summary": "FRBは12月9日（米東部時間午後2時）に今年最後の金融政策決定を発表します。市場では、政策金利の誘導目標を3.75～4.00％から4.00～4.25％へ0.25ポイント引き上げるとの見方が強まっています。CMEのFedWatchによると、12月8日時点の利上げ確率は約94.9％です。ウォーシュ議長の会見に注目が集まる一方、トランプ大統領は大幅な利下げを公に求めています。"},
+      "en": {"title": "Fed expected to raise rates 25 basis points at its December 9 decision", "summary": "The Fed will announce its final policy decision of 2026 at 2 p.m. ET on December 9. Markets price about a 95% chance of a quarter-point increase, which would lift the target range from 3.75%–4.00% to 4.00%–4.25%. Chair Kevin Warsh's press conference is in focus, while President Trump has publicly called for a 'giant' rate cut."}
+    },
+    {
+      "sources": [{"name": "Seoul Economic Daily (English)", "url": "https://en.sedaily.com/world/2026/12/09/new-york-stocks-rebound-on-tech-bargain-hunting-chips-fall"}],
+      "zh": {"title": "西德州原油小幅上漲，美國對伊朗新制裁推升油價", "summary": "1月交割的西德州中質原油（WTI）12月8日結算價為每桶82.08美元，上漲0.60%。美國新宣布的伊朗制裁推動油價走高，地緣政治風險仍是市場關注焦點。"},
+      "ja": {"title": "WTI原油は0.60％高の1バレル82.08ドル 米の対イラン制裁を受け", "summary": "1月限のWTI原油は、12月8日に1バレル82.08ドルで決済され、0.60％上昇しました。米国による対イラン制裁の新たな発表を受けて原油相場は小幅高となりました。"},
+      "en": {"title": "WTI edges up 0.6% to $82.08 on new U.S. sanctions against Iran", "summary": "January-delivery West Texas Intermediate settled at $82.08 a barrel on December 8, up 0.60%, as new U.S. sanctions on Iran lifted crude. Geopolitical risk remains a key focus for oil traders."}
+    },
+    {
+      "sources": [{"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40452552/gold-retreats-from-2-week-high"}],
+      "zh": {"title": "現貨黃金自兩週高點回落，盤中跌1%至3,753.42美元", "summary": "12月8日現貨黃金盤中下跌1%，報每盎司3,753.42美元。此前金價曾觸及3,822.83美元，為11月18日以來最高。市場正等待聯準會決議，預期加息環境削弱了不生息資產黃金的吸引力。"},
+      "ja": {"title": "金現物は2週間ぶり高値から反落 一時1％安の1オンス3,753.42ドル", "summary": "12月8日の金現物価格は取引中に1％安の1オンス3,753.42ドルとなりました。この日には一時3,822.83ドルまで上昇し、11月18日以来の高値を付けていました。FRBの利上げ観測が強まるなか、利息を生まない金は割高感が意識されています。"},
+      "en": {"title": "Gold slips 1% from two-week high of $3,822.83 ahead of Fed decision", "summary": "Spot gold fell 1% to $3,753.42 an ounce in morning trade on December 8, after touching $3,822.83, its highest since November 18. Traders are positioning ahead of the Fed decision, since higher rates reduce the appeal of non-yielding gold."}
+    },
+    {
+      "sources": [{"name": "Nikkei Inc. (Nikkei Shimbun)", "url": "https://www.nikkei.com/article/DGXZQOFL07BU00X01C26A2000000/"}, {"name": "OANDA Japan (citing DZH Financial Research)", "url": "https://www.oanda.jp/lab-education/market_news/mn_1047840_202612081759/"}],
+      "zh": {"title": "日經225指數12月8日上漲388.97點，收報60,012.33點重返6萬點", "summary": "東京股市12月8日日經225指數收盤報60,012.33點，上漲388.97點（約0.65%），結束了前兩個交易日的下跌。TOPIX收報3,893.24點，上漲0.36點。開盤後受美國AI相關股下跌拖累，指數一度跌破59,000點，盤中最低觸及58,608.70點；午後AI相關股回升，指數轉為上漲並收在6萬點上方。"},
+      "ja": {"title": "日経平均、388円高で6万円回復 3営業日ぶりの反発", "summary": "東京株式市場で日経平均株価は12月8日、前日比388.97円高の60,012.33円で取引を終えました。約0.65％の上昇で、2営業日続いた下落から反発しました。TOPIXは3,893.24と0.36ポイント上昇しています。寄り付きは米国のAI関連株安を受けて500円超下落し、一時58,608.70円まで売られましたが、午後にAI関連株が買い戻されて上昇に転じ、6万円台で引けました。"},
+      "en": {"title": "Nikkei 225 rebounds 389 points to close back above 60,000; TOPIX edges higher", "summary": "The Nikkei 225 closed at 60,012.33 on December 8, up 388.97 points or about 0.65%, ending a two-session slide. TOPIX closed at 3,893.24, up 0.36 points. The index briefly fell below 59,000 and touched an intraday low of 58,608.70 after US AI-related stocks fell overnight, before recovering as AI-related shares rebounded in the afternoon."}
+    },
+    {
+      "sources": [{"name": "Limo (Japanese market report)", "url": "https://limo.media/articles/-/151624"}],
+      "zh": {"title": "半導體與AI相關股走勢分化：Disco漲5.51%，Kioxia跌破萬日圓", "summary": "12月8日日本七檔半導體與AI相關股中，Disco（ディスコ）上漲5.51%至47,660日圓，JX金屬上漲4.91%，Lasertec上漲3.79%，藤倉（Fujikura）上漲3.56%。Kioxia為唯一下跌的個股，收盤跌1.95%至9,942日圓，再度跌破10,000日圓。"},
+      "ja": {"title": "半導体・AI関連株は明暗 ディスコ+5.51%、キオクシア-1.95%", "summary": "12月8日の半導体・AI関連7銘柄では、ディスコが5.51％高の47,660円と最も上昇しました。JXメタルズは4.91％高、レーザーテックは3.79％高、フジクラは3.56％高でした。キオクシアは1.95％安の9,942円となり、再び1万円を下回りました。"},
+      "en": {"title": "Disco jumps 5.5% while Kioxia slips back below ¥10,000 among chip and AI names", "summary": "Among seven semiconductor and AI-related Japanese stocks on December 8, Disco rose 5.51% to ¥47,660, JX Metals gained 4.91%, Lasertec 3.79% and Fujikura 3.56%. Kioxia was the only decliner, falling 1.95% to ¥9,942, and closed below ¥10,000 again."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis (citing Cabinet Office and Reuters)", "url": "https://stockanalysis.com/news/japan-gdp-revised-down-q3-2026/"}],
+      "zh": {"title": "日本7–9月GDP修正為年率-0.8%，較初值下修", "summary": "內閣府12月8日公布的7–9月期GDP第二次速報值為年率-0.8%，低於初值的-0.1%，市場原本預期維持不變。出口下降0.9%，庫存減少幅度也大於初估，淨出口拖累經濟成長0.7個百分點。另一方面，4–6月期經濟成長率由1.7%上修至2.2%。"},
+      "ja": {"title": "7～9月期GDP改定値は年率-0.8%、速報値から下方修正", "summary": "内閣府が12月8日に発表した7～9月期GDPの2次速報値は、実質で年率-0.8%となりました。速報値の-0.1%から下方修正され、市場の予想（据え置き）を下回りました。輸出は0.9%減少し、在庫の取り崩しも速報時より大きくなりました。一方、4～6月期は1.7%から2.2%へ上方修正されています。"},
+      "en": {"title": "Japan's Q3 GDP revised down to an annualized 0.8% contraction", "summary": "The Cabinet Office's second estimate, released December 8, put July–September GDP at an annualized -0.8%, down from the initial -0.1% and worse than the expected no change. Exports fell 0.9% and inventory drawdowns were larger than first estimated. Q2 growth was revised up to 2.2% from 1.7%."}
+    },
+    {
+      "sources": [{"name": "Kyodo News (via Yahoo Finance)", "url": "https://sg.finance.yahoo.com/news/bank-japan-informs-government-plans-093502175.html"}],
+      "zh": {"title": "共同社報導：日銀已向政府表示，12月會議將升息至1.5%", "summary": "共同社12月6日報導，日本銀行已向政府表示有意將政策利率由1.25%上調至1.5%，預計於12月17–18日的政策會議通過。這將是自9月升至1.25%後的首次升息，也是2026年最後一次政策會議。日銀總裁植田和男近期發言偏鷹，市場普遍預期12月升息。"},
+      "ja": {"title": "共同通信：日銀、12月会合で政策金利1.5%への引き上げを政府に伝達", "summary": "共同通信は12月6日、日銀が政策金利を現行の1.25％から1.5％に引き上げる意向を政府に伝えたと報じました。12月17～18日の金融政策決定会合で決定される見通しで、今年最後の会合となります。植田総裁の最近の発言も利上げに前向きとされ、市場は12月の利上げをほぼ織り込んでいます。"},
+      "en": {"title": "Kyodo: BOJ told government it plans to raise rates to 1.5% at December meeting", "summary": "Kyodo reported on December 6 that the Bank of Japan has told the government it intends to raise its policy rate from 1.25% to 1.5% at its December 17–18 meeting, the last of 2026. Governor Kazuo Ueda's recent remarks have been seen as hawkish, and the hike would be the first since September."}
+    },
+    {
+      "sources": [{"name": "Seoul Economic Daily (English)", "url": "https://en.sedaily.com/world/2026/12/06/yen-slides-past-161-as-us-japan-warnings-lose-bite"}],
+      "zh": {"title": "日圓兌美元一度跌至161.13，片山財務大臣與美方同意密切關注匯率", "summary": "12月2日日圓兌美元一度貶至161.13，為四個月來最弱水平。片山財務大臣於12月3日與美國財長貝森特（Scott Bessent）進行線上會談後表示，日美將以高度警覺密切合作應對匯率走勢。市場關注聯合干預的可能性。"},
+      "ja": {"title": "円相場は一時1ドル161.13円 片山財務相とベッセント財務長官が警戒で一致", "summary": "12月2日、円は対ドルで一時161.13円まで下落し、4か月ぶりの安値を付けました。片山財務相は12月3日、ベッセント米財務長官とオンライン会談を行い、円の動きに高い警戒感を持って連携する方針で一致したと明らかにしました。協調介入への警戒感も意識されています。"},
+      "en": {"title": "Yen slid to 161.13 per dollar on Dec 2; Japan and U.S. agree on 'high vigilance'", "summary": "The yen weakened to 161.13 per dollar on December 2, its weakest in four months. After a call with U.S. Treasury Secretary Scott Bessent on December 3, Finance Minister Satsuki Katayama said the two countries would cooperate closely with a high level of vigilance, keeping intervention risk in focus."}
+    },
+    {
+      "sources": [{"name": "Investing LIVE", "url": "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/"}],
+      "zh": {"title": "法蘭西銀行總裁莫蘭：歐央行12月可能需要再次升息", "summary": "法蘭西銀行（Banque de France）總裁莫蘭（Emmanuel Moulin）12月6日表示，歐洲央行12月會議可能需要再次加息，但會以數據為依據、審慎行事。歐元區11月通膨率為3.7%，較10月的4.0%回落，但仍遠高於2%的目標。歐央行會議將於12月17日結束，市場普遍預期加息。"},
+      "ja": {"title": "仏中銀モラン総裁「ECBは12月に追加利上げが必要になる公算」", "summary": "フランス銀行のモラン総裁は12月6日、ECBが12月の理事会で追加利上げを行う必要が「おそらくある」と述べました。慎重かつデータに基づいて対応すると強調しています。ユーロ圏の11月の消費者物価上昇率は3.7％で、10月の4.0％から低下したものの、2％の目標を大きく上回っています。理事会は12月17日に終了する予定です。"},
+      "en": {"title": "Bank of France's Moulin says ECB will probably need another hike in December", "summary": "Banque de France Governor Emmanuel Moulin said on December 6 that another rate increase will probably be necessary at the ECB's December meeting, which ends December 17. Euro-area inflation eased to 3.7% in November from 4.0% in October but remains well above the 2% target, and markets expect a hike."}
+    },
+    {
+      "sources": [{"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"}],
+      "zh": {"title": "英格蘭銀行與澳洲央行年末議息前景分歧", "summary": "安納杜魯通訊社（Anadolu）12月1日報導，市場預期英格蘭銀行12月17日加息25個基點的機率約85%。澳洲儲備銀行（RBA）在11月加息至4.85%，為18年來高位，目前市場普遍預期其12月會議維持利率不變。"},
+      "ja": {"title": "英中銀は12月17日の利上げ観測、豪準備銀行は据え置き見通し", "summary": "アナドル通信が12月1日に伝えたところでは、市場は英中銀が12月17日に0.25ポイント利上げする確率を約85％と織り込んでいます。オーストラリア準備銀行（RBA）は11月に今年5回目の利上げを行い、政策金利は4.85％と18年ぶりの高水準になりました。12月会合では据え置きが見込まれています。"},
+      "en": {"title": "Bank of England likely to hike on December 17 while RBA is expected to hold", "summary": "Anadolu Agency reported on December 1 that markets price about an 85% chance of a 25-basis-point Bank of England hike on December 17. The Reserve Bank of Australia raised rates to 4.85% in November, an 18-year high after its fifth hike of 2026, and is widely expected to hold in December."}
+    }
+  ]
+}
