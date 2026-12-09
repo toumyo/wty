@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "sources": [
+        {
+          "name": "Seoul Economic Daily (English)",
+          "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent"
+        }
+      ],
+      "zh": {
+        "title": "美股三大指數12月9日收盤幾乎持平 聯準會升息後震盪，半導體股回升",
+        "summary": "12月9日紐約股市收盤，道瓊工業指數報50,735.17點，下跌0.01%；標普500指數報7,258.07點，上漲0.01%；納斯達克綜合指數報24,063.38點，上漲0.16%。聯準會升息後股市一度大跌，之後買盤轉入半導體股，費城半導體指數收漲3.29%。"
+      },
+      "ja": {
+        "title": "米主要3指数、12月9日は小幅まちまち 利上げ後に下落も半導体株が押し戻す",
+        "summary": "12月9日のニューヨーク株式市場では、ダウ平均が50,735.17（前日比0.01％安）、S&P500が7,258.07（同0.01％高）、ナスダック総合指数が24,063.38（同0.16％高）で引けました。FRBの利上げ発表後に株価は大きく下げましたが、その後は半導体株に買いが入り、フィラデルフィア半導体指数は3.29％上昇しました。"
+      },
+      "en": {
+        "title": "U.S. stocks end little changed after Fed hike; chip index gains 3.3%",
+        "summary": "The Dow closed at 50,735.17 (-0.01%), the S&P 500 at 7,258.07 (+0.01%) and the Nasdaq Composite at 24,063.38 (+0.16%) on December 9. Stocks fell sharply after the Federal Reserve's rate increase, but buyers returned to semiconductor shares later, lifting the Philadelphia Semiconductor Index 3.29%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-interest-rates-25-191007840.html"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/09/federal-reserve-rate-decision/"
+        }
+      ],
+      "zh": {
+        "title": "聯準會升息25個基點至4.00%至4.25%，點陣圖暗示2027年再升息兩次",
+        "summary": "聯準會12月9日以12比0投票通過升息25個基點，聯邦基金利率目標區間升至4.00%至4.25%。聯準會稱通膨「仍然偏高」，新經濟預測顯示2027年底的政策利率中位數為4.6%，意味明年可能再升息兩次。主席華許表示經濟強勁，但通膨仍然太高。"
+      },
+      "ja": {
+        "title": "FRB、0.25％利上げでFF金利を4.00〜4.25％に 2027年の追加利上げを示唆",
+        "summary": "FRBは12月9日、12対0の全会一致でFF金利の誘導目標を0.25％引き上げ、4.00〜4.25％としました。声明は「インフレ率は依然として高い」とし、2027年末の政策金利の中央値は4.6％に上方修正されました。ウォーシュ議長は、経済は強いがインフレは高すぎると述べています。"
+      },
+      "en": {
+        "title": "Fed raises rates 25 basis points to 4.00%–4.25%, signals two more hikes in 2027",
+        "summary": "The Federal Reserve voted 12-0 on December 9 to raise its benchmark range to 4.00%–4.25%, its second increase this year. Officials said inflation \"remains elevated,\" and the median projection for end-2027 rates rose to 4.6%, implying two more quarter-point hikes next year. Chair Kevin Warsh said the economy is strong but inflation is too high."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Seoul Economic Daily (English)",
+          "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-jump-10-chips-164000159.html"
+        }
+      ],
+      "zh": {
+        "title": "美光科技股價大漲約11%，《晶片法》回購限制到期",
+        "summary": "美光12月9日股價上漲約11%。與《晶片法》補助相關的股票回購限制於當日到期，市場預期公司將恢復回購，其回購授權額度為351.6億美元。也有分析人士警告，記憶體價格週期可能已接近高峰。"
+      },
+      "ja": {
+        "title": "マイクロン株11％高 CHIPS法に基づく自社株買い制限が失効",
+        "summary": "マイクロン・テクノロジーの株価は12月9日に約11％上昇しました。CHIPS法の補助金に伴う自社株買いの制限が同日に失効し、再開への期待が高まりました。同社の自社株買い枠は351億6000万ドルです。一部のアナリストは、メモリー価格のサイクルがピークに近づいている可能性も指摘しています。"
+      },
+      "en": {
+        "title": "Micron jumps about 11% as CHIPS Act buyback restriction expires",
+        "summary": "Micron shares rose about 11% on December 9 as a restriction on share repurchases tied to CHIPS Act funding expired, with investors expecting buybacks to resume under a $35.16 billion authorization. Some analysts have warned the memory pricing cycle may be nearing its peak."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-soars-28-third-quarter-150923256.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+        }
+      ],
+      "zh": {
+        "title": "Chewy股價大漲約28%，第三季優於預期並上調全年銷售展望",
+        "summary": "寵物用品電商Chewy（CHWY）第三季業績超越市場預期，並上調全年銷售展望，12月9日股價大漲約28%。公司在整體寵物用品行業增長放緩的背景下仍提高了展望。"
+      },
+      "ja": {
+        "title": "Chewy株が約28％急伸 第3四半期は予想上回り、通期売上高見通しを上方修正",
+        "summary": "ペット用品ネット通販のChewy（CHWY）は12月9日、第3四半期決算が市場予想を上回り、通期の売上高見通しを引き上げたことで、株価が約28％上昇しました。業界全体の成長鈍化が続くなかでの上方修正です。"
+      },
+      "en": {
+        "title": "Chewy shares jump about 28% after third-quarter beat and raised sales outlook",
+        "summary": "Chewy rose roughly 28% on December 9 after its third-quarter results beat expectations and it raised its full-year sales outlook. The company raised its outlook even as the pet-products industry slowed."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/"
+        }
+      ],
+      "zh": {
+        "title": "微軟股價下跌約4%，歐盟將Azure認定為「守門人」並引發網安疑慮",
+        "summary": "微軟12月9日股價下跌約4%，為6月以來最大單日跌幅。歐盟委員會12月8日依《數位市場法》將Azure列為「守門人」，微軟需在六個月內符合規定，否則面臨罰款。投資人同時擔憂AI驅動的網路攻擊風險。"
+      },
+      "ja": {
+        "title": "マイクロソフト株が約4％安 EUがAzureを「ゲートキーパー」に指定",
+        "summary": "マイクロソフトの株価は12月9日に約4％下落し、6月以来の大幅な下げとなりました。欧州委員会は12月8日、デジタル市場法（DMA）に基づきAzureをゲートキーパーに指定しました。同社は6か月以内に対応しなければ罰金のリスクがあり、AIを使ったサイバー攻撃への懸念も売り材料となりました。"
+      },
+      "en": {
+        "title": "Microsoft falls about 4% after EU designates Azure a 'gatekeeper'",
+        "summary": "Microsoft shares fell about 4% on December 9, their steepest one-day drop since June, after the European Commission designated Azure a gatekeeper under the Digital Markets Act on December 8. The company has six months to comply or face fines, and investors also worried about AI-driven cyberattacks."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Investing.com (Reuters)",
+          "url": "https://investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049"
+        }
+      ],
+      "zh": {
+        "title": "三星電子以約145億美元現金收購AI數據中心冷卻設備商Modexus",
+        "summary": "三星電子與Modexus Solutions達成最終協議，以每股267.35美元現金收購該公司，總額約145億美元，為三星電子有史以來最大規模的收購。Modexus預計其數據中心業務在2029財年前每年成長60%至80%。交易預計2027年中完成，仍需股東、美國反壟斷及外資審查批准。"
+      },
+      "ja": {
+        "title": "サムスン電子、AIデータセンター冷却機器メーカーModexusを約145億ドルで買収へ",
+        "summary": "サムスン電子は、データセンター向け冷却機器大手Modexus Solutionsを1株267.35ドルの現金で買収することで最終合意したと発表しました。取引総額は約145億ドルで、同社として過去最大の買収となります。取引完了は2027年半ばの見込みで、株主承認や米国の独禁法・対米投資審査が必要です。"
+      },
+      "en": {
+        "title": "Samsung agrees to buy AI data-center cooling maker Modexus for $14.5 billion",
+        "summary": "Samsung Electronics agreed to acquire Modexus Solutions for $267.35 per share in cash, a total of about $14.5 billion and its biggest acquisition to date. Modexus expects its data center business to grow 60% to 80% a year through fiscal 2029, and the deal is expected to close in mid-2027 pending shareholder, antitrust and foreign-investment reviews."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        }
+      ],
+      "zh": {
+        "title": "Petco股價重挫約24%，AeroVironment大漲約34%",
+        "summary": "12月9日寵物零售商Petco（WOOF）下調2026年淨銷售額展望，股價下跌約24%，公司將原因歸於非必需消費品類的行業逆風。國防無人機廠商AeroVironment（AVAV）公布創紀錄的第二財季營收並上調2027財年展望，股價上漲約34%。"
+      },
+      "ja": {
+        "title": "Petco株が約24％安、AeroVironmentは約34％高",
+        "summary": "12月9日、ペット用品小売りのPetco（WOOF）は2026年の純売上高見通しを引き下げ、株価は約24％下落しました。防衛用ドローン大手のAeroVironment（AVAV）は過去最高の売上高を発表し、2027年度の業績見通しを引き上げたことで、株価は約34％上昇しました。"
+      },
+      "en": {
+        "title": "Petco falls about 24% on cut outlook; AeroVironment jumps 34% on record revenue",
+        "summary": "Petco shares slid about 24% on December 9 after the pet retailer cut its 2026 net sales outlook, citing headwinds in discretionary categories. AeroVironment rose about 34% after reporting record revenue for its fiscal second quarter and raising fiscal 2027 guidance."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452792/japans-nikkei-falls-as-chip-related-shares-slump-game-makers-limit-losses"
+        },
+        {
+          "name": "Edge Consultancy (Asia Market Wrap)",
+          "url": "https://edgeconsultancykw.com/asia-market-wrap-9-december-2026/"
+        }
+      ],
+      "zh": {
+        "title": "日經225指數收跌1.10%，報59,354.99點；TOPIX收跌0.57%",
+        "summary": "12月9日東京股市收盤，日經225指數下跌657.34點，收於59,354.99點；東證股價指數（TOPIX）下跌0.57%，收於3,870.89點。受美國半導體指數走弱影響，科技股拖累大盤，其對日經225的負面影響超過800日圓。"
+      },
+      "ja": {
+        "title": "日経平均は1.10％安の59,354.99円で終了、TOPIXは0.57％安",
+        "summary": "12月9日の東京株式市場で、日経平均株価は657.34円安の59,354.99円で取引を終えました。TOPIXは0.57％安の3,870.89で引けています。米半導体株安を受けてハイテク株が指数を押し下げ、ハイテク株だけで日経平均を798.53円押し下げました。"
+      },
+      "en": {
+        "title": "Nikkei 225 closes down 1.10% at 59,354.99 as chip stocks slide; TOPIX falls 0.57%",
+        "summary": "The Nikkei 225 fell 657.34 points to close at 59,354.99 on December 9, and TOPIX ended down 0.57% at 3,870.89. Technology shares, following a weaker US semiconductor index, took about 800 yen off the Nikkei."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452792/japans-nikkei-falls-as-chip-related-shares-slump-game-makers-limit-losses"
+        },
+        {
+          "name": "The Library (market report)",
+          "url": "https://thelibraryestate.com/japan-markets-closing-report-chip-stocks-lead-retreat-ahead-of-nvidia-filing-and-fed-decision-dec-9-2026/"
+        }
+      ],
+      "zh": {
+        "title": "東京電子股價大跌，任天堂、Nexon等遊戲股逆勢上漲",
+        "summary": "12月9日東京半導體設備股普遍走弱，東京電子（8035）盤中跌逾7%，據市場報導收盤跌幅約8%；鎧俠（Kioxia）與Advantest也走弱。任天堂、Nexon、卡普空等遊戲股則上漲，部分抵銷了科技股的跌幅。"
+      },
+      "ja": {
+        "title": "東京エレクトロンが大幅安、任天堂やネクソンなどゲーム株は上昇",
+        "summary": "12月9日の東京市場では、米半導体株安を受けて半導体製造装置株が売られ、東京エレクトロンは取引中に7％超下落しました。キオクシアやアドバンテストも軟調でした。一方、任天堂、ネクソン、カプコンなどゲーム株は上昇し、指数の下げを和らげました。"
+      },
+      "en": {
+        "title": "Tokyo Electron slumps as chip shares fall; game makers Nintendo and Nexon rally",
+        "summary": "Chip-equipment and memory stocks slid in Tokyo on December 9 after a weaker US semiconductor index, with Tokyo Electron down more than 7% intraday and Kioxia and Advantest also lower. Game makers including Nintendo and Nexon rose, helping limit the market's decline."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"
+        }
+      ],
+      "zh": {
+        "title": "日圓走弱，市場關注日本央行12月18日的升息決定",
+        "summary": "聯準會升息前夕日圓走弱，市場擔心日本當局可能再度干預匯市。日本央行將於12月18日舉行政策會議，市場預期將政策利率從1.25%升至1.5%，升息機率約87%。"
+      },
+      "ja": {
+        "title": "円安進行、日銀12月18日の利上げ観測が強まる",
+        "summary": "FRBの利上げ決定を前に円安が進み、政府・日銀による為替介入への警戒が強まっています。日本銀行は12月18日に政策会合を開きます。市場では政策金利を1.25％から1.5％へ引き上げる25bpの利上げが約87％織り込まれています。"
+      },
+      "en": {
+        "title": "Yen weakens as traders eye Bank of Japan's December 18 hike",
+        "summary": "The yen weakened ahead of the Fed decision, raising the risk of intervention by Japanese authorities. The Bank of Japan meets on December 18, and markets priced about an 87% chance it raises its policy rate from 1.25% to 1.5%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"
+        }
+      ],
+      "zh": {
+        "title": "歐洲央行與英國央行12月升息機率高，市場分別定價約95%與85%",
+        "summary": "市場定價顯示，歐洲央行12月升息25個基點的機率約95%，英國央行12月17日會議升息的機率約85%，英國央行今年11月已升息至4%。全球主要央行年底普遍轉向鷹派，因通膨仍高於目標。"
+      },
+      "ja": {
+        "title": "ECB・英中銀も12月利上げ観測 市場は約95％・約85％を織り込む",
+        "summary": "市場の織り込みでは、ECBが12月に0.25％利上げする確率は約95％、イングランド銀行が12月17日の会合で利上げする確率は約85％とされています。英中銀は11月に政策金利を4％へ引き上げており、主要中銀は年末にかけてタカ派姿勢を強めています。"
+      },
+      "en": {
+        "title": "Markets price near-certain ECB hike and 85% chance of BoE increase in December",
+        "summary": "Markets price about a 95% chance the ECB raises rates by 25 basis points in December and about 85% for a Bank of England hike at its December 17 meeting, which would follow a November increase to 4%. Major central banks are finishing 2026 in a hawkish mode as inflation remains above target."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Seoul Economic Daily (English)",
+          "url": "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent"
+        },
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452762/oil-edges-lower-as-us-crude-and-fuel-inventories-rise"
+        }
+      ],
+      "zh": {
+        "title": "油價下跌，美國庫存增加；布蘭特原油收在89.70美元",
+        "summary": "12月9日紐約期油1月合約收報82.01美元，下跌0.34%；倫敦布蘭特2月合約收跌1.05美元（1.16%），至89.70美元。市場受美國原油產量增加與庫存累積壓制。美國另對一個運送伊朗石油的航運網絡實施新制裁。"
+      },
+      "ja": {
+        "title": "原油は下落、米在庫増とWTI82.01ドル・ブレント89.70ドル",
+        "summary": "12月9日、WTI1月限は0.34％安の82.01ドル、ブレント2月限は1.16％安の89.70ドルで決済されました。米原油の増産観測と在庫増加が相場の重荷となりました。業界団体APIのデータでは米原油在庫が223万バレル増加しています。米国はイラン産石油を運ぶ海運ネットワークへの新たな制裁も発表しました。"
+      },
+      "en": {
+        "title": "Oil falls as US inventories build; WTI settles at $82.01, Brent at $89.70",
+        "summary": "WTI for January settled down 0.34% at $82.01 a barrel and Brent for February fell 1.16% to $89.70 on December 9, pressured by rising US crude output. Industry data showed US crude stocks up 2.23 million barrels, and Washington also imposed new sanctions on a network shipping Iranian oil."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "WTBX",
+          "url": "https://wtbx.com/2026/12/08/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/"
+        },
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026/12/09/houthi-drone-strike-injures-four-at-saudi-gas-facility-as-riyadh-tower-named-target/"
+        }
+      ],
+      "zh": {
+        "title": "胡塞武裝無人機擊中沙烏地氣體設施，4人受傷，並威脅利雅得王國大廈",
+        "summary": "據報導，12月8日沙烏地阿拉伯南部赫米斯穆沙伊特（Khamis Mushait）的一處氣體設施遭胡塞武裝無人機擊中，4人受傷。胡塞武裝同時發出警告，威脅利雅得的王國大廈（Kingdom Tower）。能源設施遭襲令市場更關注中東供應風險。"
+      },
+      "ja": {
+        "title": "フーシ派、サウジ南部のガス施設をドローン攻撃 4人負傷、リヤドの高層ビルも威嚇",
+        "summary": "報道によると、12月8日にサウジアラビア南部ハミスムシャイトのガス施設がフーシ派のドローン攻撃を受け、4人が負傷しました。フーシ派はリヤドのキングダム・タワーへの避難警告も出しています。エネルギー施設への攻撃で、中東の供給リスクへの懸念が高まっています。"
+      },
+      "en": {
+        "title": "Houthi drone hits Saudi gas facility, injuring four, and threatens Riyadh tower",
+        "summary": "A Houthi drone reportedly struck a gas facility in Khamis Mushait in southern Saudi Arabia on December 8, injuring four people. The group also issued an evacuation warning for Riyadh's Kingdom Tower, raising concern about Middle East energy supply risks."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Yahoo Finance (live market coverage)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        }
+      ],
+      "zh": {
+        "title": "比特幣重返5萬美元上方，Strategy領漲那斯達克100",
+        "summary": "12月9日比特幣一度突破5萬美元，為約一週來首次站上此水準，漲幅約4%。Strategy（MSTR）成為那斯達克100中的領漲股，Coinbase、Robinhood等加密相關股也上漲約3%至5%。"
+      },
+      "ja": {
+        "title": "ビットコインが5万ドル超え、ストラテジーがナスダック100で上昇率首位",
+        "summary": "12月9日、ビットコインは約1週間ぶりに5万ドルを超え、約4％上昇しました。これを受けてストラテジー（MSTR）はナスダック100で最も大きく上げ、コインベースやロビンフッドなど暗号資産関連株も3〜5％高となりました。"
+      },
+      "en": {
+        "title": "Bitcoin tops $50,000 for first time in a week; Strategy leads Nasdaq-100 higher",
+        "summary": "Bitcoin rose about 4% to top $50,000 on December 9, its first move above that level in about a week. Strategy (MSTR) led gains in the Nasdaq-100, while Coinbase, Robinhood and other crypto-related shares rose roughly 3% to 5%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Edge Consultancy (Asia Market Wrap)",
+          "url": "https://edgeconsultancykw.com/asia-market-wrap-9-december-2026/"
+        }
+      ],
+      "zh": {
+        "title": "韓國Kospi指數收跌1.27%，恒生指數、上證指數也收低",
+        "summary": "12月9日韓國Kospi指數收跌1.27%，報5,260.88點，大型股跌幅較大，外資與機構為淨賣方。香港恒生指數收跌0.49%，報22,443.29點；上海綜合指數收跌0.12%，報3,635.07點。"
+      },
+      "ja": {
+        "title": "KOSPIは1.27％安、ハンセン指数は0.49％安、上海総合は0.12％安",
+        "summary": "12月9日のアジア株は全般に軟調でした。韓国総合株価指数（KOSPI）は1.27％安の5,260.88で終了し、大型株の下げが目立ちました。香港のハンセン指数は0.49％安の22,443.29、上海総合指数は0.12％安の3,635.07でした。"
+      },
+      "en": {
+        "title": "Kospi falls 1.27%; Hang Seng and Shanghai Composite also close lower",
+        "summary": "South Korea's Kospi closed down 1.27% at 5,260.88 on December 9, with large caps falling harder and foreign and institutional investors net sellers. Hong Kong's Hang Seng closed down 0.49% at 22,443.29 and the Shanghai Composite down 0.12% at 3,635.07."
+      }
+    }
+  ]
+}
