@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"},
+        {"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"}
+      ],
+      "zh": {
+        "title": "納指因晶片股反彈上漲，道指小幅下跌；三大指數本週全面收跌",
+        "summary": "12月11日，標普500指數上漲約0.3%至7,066.17點，納斯達克綜合指數上漲1.09%至23,587.96點，半導體股反彈是主要推動力。道瓊工業指數下跌0.31%至48,993.88點，能源股拖累表現。本週三大指數均下跌：道指約跌3%至3.5%，標普500約跌3.2%，納指跌2.5%。"
+      },
+      "ja": {
+        "title": "ナスダックは半導体株の反発で上昇、ダウは小幅安　今週は三指数とも下落",
+        "summary": "12月11日、S&P500は約0.3%高の7,066.17、ナスダック総合指数は1.09%高の23,587.96で取引を終えました。半導体株の反発が主な要因です。ダウ平均は0.31%安の48,993.88で、エネルギー株が重しとなりました。今週は三指数とも下落し、ダウは約3〜3.5%、S&P500は約3.2%、ナスダックは2.5%の下落でした。"
+      },
+      "en": {
+        "title": "Nasdaq rebounds on chips as Dow slips; all three indexes lower for the week",
+        "summary": "On Dec 11 the S&P 500 rose about 0.3% to 7,066.17 and the Nasdaq Composite gained 1.09% to 23,587.96, helped by a semiconductor rebound. The Dow Jones fell 0.31% to 48,993.88, weighed down by energy stocks. For the week, the Dow fell about 3–3.5%, the S&P 500 about 3.2% and the Nasdaq 2.5%."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Nacionale", "url": "https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"}
+      ],
+      "zh": {
+        "title": "油價大跌，WTI 跌至約77美元，為四個月低點",
+        "summary": "12月11日，WTI原油下跌近6%至約77美元，布蘭特原油下跌近6%至約83至85美元，布蘭特為8月底以來最低。美國眾議院以213比208票通過戰爭權力決議，要求總統在國會未授權的情況下結束對伊朗的軍事行動。市場因此下調了霍爾木茲海峽中斷的風險溢價，但目前尚未簽署停火協議。"
+      },
+      "ja": {
+        "title": "原油価格が急落、WTIは約77ドルで四カ月ぶりの安値圏",
+        "summary": "12月11日、WTI原油は約6%下落し約77ドル、ブレント原油も約6%下落し約83〜85ドルとなり、8月下旬以来の安値をつけました。米下院は213対208で、議会が承認しない限り対イラン軍事行動を終わらせるよう大統領に求める戦争権限決議を可決しました。ホルムズ海峡の供給途絶に対するリスクプレミアムが縮小しましたが、停戦合意はまだ署名されていません。"
+      },
+      "en": {
+        "title": "Oil slumps to a four-month low as Iran war risk premium fades",
+        "summary": "On Dec 11 WTI fell nearly 6% to about $77 a barrel and Brent dropped nearly 6% to around $83–85, its lowest since late August. The House passed a war powers resolution 213–208 directing the president to end hostilities with Iran unless Congress authorizes them. Traders cut the risk premium tied to possible disruption through the Strait of Hormuz, but no ceasefire has been signed."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"}
+      ],
+      "zh": {
+        "title": "航空股因油價下跌齊漲；Broadcom 大漲逾8%，Dell 下跌近9%",
+        "summary": "12月11日，聯合航空上漲約11%，達美航空上漲約8%，美國航空上漲約10%，原油下跌是主要原因。Broadcom 上漲8.72%，其 AI 晶片銷售展望提振了市場信心。Dell Technologies 下跌8.85%，原因是有供應鏈變動的報導；雪佛龍因原油下跌而下跌5.53%。"
+      },
+      "ja": {
+        "title": "原油安を受け航空株が大幅高　Broadcomは8%超上昇、Dellは約9%安",
+        "summary": "12月11日、原油安を背景に、ユナイテッド航空は約11%、デルタ航空は約8%、アメリカン航空は約10%上昇しました。Broadcomは8.72%高となり、AI半導体の販売見通しが好感されました。Dell Technologiesはサプライチェーンの変化を伝える報道を受けて8.85%安、シェブロンは原油安を受けて5.53%安となりました。"
+      },
+      "en": {
+        "title": "Airlines jump as oil falls; Broadcom gains 8.7%, Dell drops 8.9%",
+        "summary": "On Dec 11 United Airlines rose about 11%, American about 10% and Delta about 8%, as crude prices fell. Broadcom rose 8.72% after an upbeat AI chip sales outlook revived confidence in semiconductors. Dell Technologies fell 8.85% on reports of supply-chain changes, and Chevron dropped 5.53% as crude fell."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"}
+      ],
+      "zh": {
+        "title": "輝達小幅上漲，但股價較10月高點幾乎腰斬",
+        "summary": "12月11日，輝達上漲1.91%，但股價自10月6日的歷史高點幾乎減半，周五早盤曾短暫跌破11月20日的低點。市場對 AI 基礎設施的融資能力與輝達的晶片出口問題都表示關注。"
+      },
+      "ja": {
+        "title": "エヌビディアは小幅高も、10月の最高値から約半値",
+        "summary": "12月11日、エヌビディアは1.91%上昇しました。ただ株価は10月6日の過去最高値からほぼ半減しており、金曜の寄り付き直後には11月20日の安値を一時下回りました。AIインフラの資金調達や、同社の半導体輸出を巡る懸念も続いています。"
+      },
+      "en": {
+        "title": "Nvidia edges up but remains near half its October record",
+        "summary": "On Dec 11 Nvidia rose 1.91%, but the stock has nearly halved from its Oct 6 record and briefly fell below its Nov 20 low on Friday morning. Investors are also weighing questions over how AI infrastructure is financed and over the company's chip exports."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"},
+        {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"}
+      ],
+      "zh": {
+        "title": "美聯儲加息25個基點至4.00%–4.25%，點陣圖顯示2027年還將加息",
+        "summary": "美聯儲於12月9日將聯邦基金利率目標區間上調25個基點至4.00%–4.25%，為2026年第二次加息，投票結果為12比0一致通過。中位數官員預計2027年還將加息兩到三次，2027年核心通脹預測升至2.7%，此前為2.5%。主席華許表示通脹「仍然過高」，特朗普則在社交媒體上批評了這一決定。"
+      },
+      "ja": {
+        "title": "FRB、0.25%利上げで4.00〜4.25%に　ドット・チャートは2027年の追加利上げを示唆",
+        "summary": "FRBは12月9日、政策金利の誘導目標を0.25%引き上げて4.00〜4.25%としました。2026年の利上げは2回目で、投票は12対0の全会一致でした。中央値の参加者は2027年にさらに2〜3回の利上げを見込んでおり、2027年のコアインフレ見通しは2.5%から2.7%に上方修正されました。ウォーシュ議長はインフレが依然として高すぎると述べ、トランプ大統領は決定を批判しました。"
+      },
+      "en": {
+        "title": "Fed raises rates to 4.00%–4.25% and dot plot points to more hikes in 2027",
+        "summary": "On Dec 9 the Federal Reserve raised its target range by 25 basis points to 4.00%–4.25%, its second hike of 2026, in a unanimous 12–0 vote. The median official sees two to three more hikes in 2027, and its 2027 core inflation projection rose to 2.7% from 2.5%. Chair Kevin Warsh said inflation remains too high, and President Trump criticized the decision."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Nikkei Stock Average report via NewsOnJapan", "url": "https://newsonjapan.com/article/151698.php"}
+      ],
+      "zh": {
+        "title": "美國11月CPI同比升3.7%，符合市場預期",
+        "summary": "美國11月消費者物價指數較上年同期上漲3.7%，與市場預期一致。市場因此押注美聯儲將進一步收緊政策，美元與日圓的走勢也受到影響。"
+      },
+      "ja": {
+        "title": "米11月CPIは前年比3.7%上昇、市場予想どおり",
+        "summary": "米国の11月消費者物価指数（CPI）は前年同月比3.7%上昇し、予想と一致しました。利上げ観測が強まったことが、ドルと円の動きにも影響しています。"
+      },
+      "en": {
+        "title": "US consumer prices rise 3.7% in November, in line with forecasts",
+        "summary": "US consumer prices rose 3.7% from a year earlier in November, in line with forecasts. Expectations of further US rate increases weighed on the yen and supported the dollar."
+      }
+    },
+    {
+      "sources": [
+        {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"}
+      ],
+      "zh": {
+        "title": "Nscale 因融資問題暫停西維吉尼亞州 AI 數據中心建設",
+        "summary": "英國開發商 Nscale 暫停了西維吉尼亞州 Monarch 運算園區的建設。該項目原計劃為 Anthropic 提供約三分之一的初期1.38吉瓦容量，Anthropic 表示最多將投入450億美元使用園區內的輝達晶片。Nscale 稱需先解決項目融資，預計2027年第一季完成新融資，其 IPO 也已推遲。輝達在12月9日的報告中也警告，新雲合作夥伴的融資可能出現延遲。"
+      },
+      "ja": {
+        "title": "Nscale、資金調達を理由に米ウェストバージニア州のAIデータセンター建設を一時停止",
+        "summary": "英国の開発会社Nscaleは、ウェストバージニア州のMonarchコンピュート・キャンパスの建設を一時停止しました。同施設の初期容量1.38ギガワットのうち約3分の1をAnthropicに供給する予定でした。Anthropicは、同施設のNVIDIA製チップ利用に最大450億ドルを投じると表明しています。Nscaleは資金調達の解決が必要だとして、2027年第1四半期に新たな資金調達を見込んでおり、IPOも延期しました。NVIDIAも12月9日の報告で、ネオクラウド事業者の資金調達に遅れが生じる可能性を警告しています。"
+      },
+      "en": {
+        "title": "Nscale pauses West Virginia AI data center construction over financing",
+        "summary": "UK developer Nscale has paused construction at its Monarch campus in West Virginia, where it was to supply about a third of the initial 1.38 GW for Anthropic. Anthropic has said it would spend up to $45 billion using Nvidia chips there. Nscale says it must first address project financing, hopes to close new financing in Q1 2027, and has delayed its IPO. Nvidia warned on Dec 9 that neocloud partners may face delays in capital raising."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Nikkei Stock Average report via NewsOnJapan", "url": "https://newsonjapan.com/article/151698.php"},
+        {"name": "IBTimes Australia", "url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273"}
+      ],
+      "zh": {
+        "title": "日經225指數大跌3.76%收於57,564.61點；TOPIX下跌2.96%",
+        "summary": "12月11日，日經225指數下跌2,249.43點，收於57,564.61點，跌幅3.76%，前一交易日收於59,814.04點。TOPIX下跌115.37點，跌2.96%，收於3,779.24點。市場擔心 AI 基礎設施的融資安排，衝擊了晶片與科技股。前一天美股大跌，道指單日下跌1,586.58點（3.13%）也加劇了日股的拋售。"
+      },
+      "ja": {
+        "title": "日経平均は3.76%安の57,564.61円で終了　TOPIXは2.96%安",
+        "summary": "12月11日、日経平均株価は2,249.43円（3.76%）安の57,564.61円で終えました。前日終値は59,814.04円でした。TOPIXは115.37ポイント（2.96%）安の3,779.24でした。AIインフラの資金調達に対する懸念が半導体・ハイテク株を押し下げました。前日の米国株は大幅安となり、ダウ平均は1,586.58ドル（3.13%）下落していました。"
+      },
+      "en": {
+        "title": "Nikkei 225 sinks 3.76% to 57,564.61 on AI financing fears; TOPIX falls 2.96%",
+        "summary": "On Dec 11 the Nikkei 225 fell 2,249.43 points (3.76%) to close at 57,564.61, from 59,814.04 the day before. TOPIX fell 115.37 points (2.96%) to 3,779.24. Worries about how AI infrastructure is funded hit chip and tech shares, after a sharp Wall Street sell-off on Thursday in which the Dow lost 1,586.58 points (3.13%)."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Nikkei Stock Average report via NewsOnJapan", "url": "https://newsonjapan.com/article/151698.php"}
+      ],
+      "zh": {
+        "title": "Advantest、東京電子與軟銀拖累日經指數，三者合計佔指數約21%",
+        "summary": "12月11日，Advantest、東京電子與軟銀集團下跌，三者合計約佔日經225指數權重的21.2%，因此少數大型股的下跌明顯放大了指數跌幅。下跌股票為2,821隻，上漲股票為719隻。個股方面，Resonac 下跌9.87%，Recruit 下跌9.23%。"
+      },
+      "ja": {
+        "title": "アドバンテスト、東京エレクトロン、ソフトバンクGが指数を押し下げ　三社で約21%",
+        "summary": "12月11日、アドバンテスト、東京エレクトロン、ソフトバンクグループが下落しました。三社の指数構成比は合計で約21.2%のため、主力株の下げが日経平均を大きく押し下げました。値下がり銘柄は2,821、値上がり銘柄は719でした。個別では、レゾナックが9.87%安、リクルートホールディングスが9.23%安となりました。"
+      },
+      "en": {
+        "title": "Advantest, Tokyo Electron and SoftBank weigh on Nikkei; the three are about 21% of the index",
+        "summary": "On Dec 11 Advantest, Tokyo Electron and SoftBank Group fell. Together they make up about 21.2% of the Nikkei 225, so declines in a few large stocks moved the index sharply. Falling stocks outnumbered advancing ones 2,821 to 719. Resonac dropped 9.87% and Recruit Holdings 9.23%."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Nikkei Stock Average report via NewsOnJapan", "url": "https://newsonjapan.com/article/151698.php"}
+      ],
+      "zh": {
+        "title": "日圓兌美元貶至161.56附近，市場押注美國將繼續加息",
+        "summary": "12月11日，日圓兌美元匯率走弱至約161.56，原因是市場預期美國將進一步加息，美元走強。"
+      },
+      "ja": {
+        "title": "円相場は1ドル161円56銭付近まで下落　米利上げ観測が背景",
+        "summary": "12月11日、円相場は1ドル＝約161円56銭まで下落しました。米国の追加利上げ観測が強まり、ドル高・円安が進みました。"
+      },
+      "en": {
+        "title": "Yen weakens to about 161.56 per dollar as US rate-hike bets grow",
+        "summary": "On Dec 11 the yen weakened to about 161.56 per dollar as expectations of further US rate increases pushed the dollar higher."
+      }
+    },
+    {
+      "sources": [
+        {"name": "InvestingLive", "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"}
+      ],
+      "zh": {
+        "title": "東京11月核心CPI同比升2.9%，為16個月新高",
+        "summary": "東京11月核心消費者物價指數同比上漲2.9%，高於10月的2.6%，為16個月新高，也是2025年7月以來最快的升幅，但略低於3.0%的市場中位數預測。核心通脹已連續三個月高於日本央行2%的目標。"
+      },
+      "ja": {
+        "title": "東京都区部のコアCPI、11月は前年比2.9%　16カ月ぶり高水準",
+        "summary": "11月の東京都区部コアCPIは前年同月比2.9%上昇し、10月の2.6%から加速しました。16カ月ぶりの高水準で、2025年7月以来最も速い伸びですが、市場予想の中央値3.0%は下回りました。コアインフレ率は3カ月連続で日銀の2%目標を上回っています。"
+      },
+      "en": {
+        "title": "Tokyo core CPI hits a 16-month high of 2.9% in November",
+        "summary": "Tokyo core consumer prices rose 2.9% year on year in November, up from 2.6% in October. That is a 16-month high and the fastest since July 2025, but just below the 3.0% median forecast. Core inflation has been above the BoJ's 2% target for three straight months."
+      }
+    },
+    {
+      "sources": [
+        {"name": "InvestingLive", "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/"},
+        {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"}
+      ],
+      "zh": {
+        "title": "市場預計日本央行將於12月18日加息至1.5%",
+        "summary": "市場預計日本央行將於12月17至18日的會議上，將政策利率由1.25%上調至1.5%，相關加息機率約為87%。路透民調多數受訪者預期，最遲於2027年3月前再次加息，利率或升至1.75%至2.0%。日本央行田村審議委員呼籲迅速行動以防止通脹超調。若AI與晶片股市場動盪加劇，可能令12月加息受阻。"
+      },
+      "ja": {
+        "title": "日銀、12月18日の利上げを市場が織り込む　政策金利1.25%→1.5%",
+        "summary": "市場は、12月17〜18日の金融政策決定会合で日銀が政策金利を1.25%から1.5%に引き上げると予想しています。利上げ確率は約87%とされます。ロイターの調査では、2027年3月末までの再利上げを見込む回答が多数でした。田村審議委員は、インフレのオーバーシュートを防ぐため迅速な対応を求めています。12月の利上げに対する主なリスクは、AI・半導体株をめぐる市場の不安定化です。"
+      },
+      "en": {
+        "title": "Markets price in a BoJ hike to 1.5% at the Dec 17–18 meeting",
+        "summary": "Markets expect the Bank of Japan to raise its policy rate from 1.25% to 1.5% at its Dec 17–18 meeting, with an 87% priced probability. A Reuters poll majority expects another hike by end-March, with rates seen peaking around 1.75%–2.0%. Board member Naoki Tamura has called for swift action against an overshoot. The main risk to a December move is market instability linked to AI and chip stocks."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"}
+      ],
+      "zh": {
+        "title": "市場預計歐央行與英國央行12月將加息",
+        "summary": "市場估計歐洲央行12月加息25個基點的機率約為95%。這將是拉加德任內的倒數第二次會議，她將於2027年2月卸任，由帕布洛·埃爾南德斯·德·科斯接任。英國央行本年度最後一次決議定於12月17日，市場估計加息機率約85%，英國基準利率目前為4%。"
+      },
+      "ja": {
+        "title": "ECBと英中銀、12月の利上げを市場が織り込む",
+        "summary": "市場はECBが12月に0.25%の利上げを行う確率を約95%と見ています。12月会合はラガルド総裁の任期中で最後から二番目の会合で、同総裁は2027年2月に退任し、後任はパブロ・エルナンデス・デ・コス氏となります。英中銀の今年最後の決定は12月17日で、市場は利上げ確率を約85%と見ており、政策金利は11月に4%まで引き上げられています。"
+      },
+      "en": {
+        "title": "Markets price in December rate hikes at the ECB and Bank of England",
+        "summary": "Markets put the probability of a 25 basis point ECB hike in December at about 95%. It is Christine Lagarde's penultimate meeting before she steps down in February 2027, when Pablo Hernandez de Cos succeeds her. The Bank of England's final decision of the year is on Dec 17, with about an 85% priced chance of a hike from 4%."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/the-next-prime-minister-of-israel-netanyahu-updates-x-bio/"},
+        {"name": "Nacionale", "url": "https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war"}
+      ],
+      "zh": {
+        "title": "以色列國會通過決議，艾森科特取代內塔尼亞胡出任總理",
+        "summary": "前陸軍參謀長加迪·艾森科特於12月10日宣誓就任以色列第15任總理，國會以58比50通過其少數派政府，內塔尼亞胡由此下台。分析人士認為，新政府對再次對伊朗發動攻擊的態度可能更為克制。"
+      },
+      "ja": {
+        "title": "イスラエル議会、エイゼンコット氏を首相に承認　ネタニヤフ政権が終了",
+        "summary": "前陸軍参謀総長のガディ・エイゼンコット氏は12月10日、イスラエルの第15代首相に就任しました。議会は同氏の少数与党政権を58対50で承認し、ネタニヤフ首相は退任しました。分析家は、新政権がイランへの再攻撃に対してより抑制的になると見ています。"
+      },
+      "en": {
+        "title": "Israel's Knesset replaces Netanyahu with Gadi Eisenkot as prime minister",
+        "summary": "Former army chief Gadi Eisenkot was sworn in as Israel's 15th prime minister on Dec 10. The Knesset approved his minority government 58–50 despite five defections from coalition parties, ousting Benjamin Netanyahu. Analysts expect a more restrained approach toward renewed strikes on Iran."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Nacionale", "url": "https://www.nacionale.com/en/articles/why-are-oil-prices-falling-today-december-11-brent-lowest-since-august-iran-war"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"}
+      ],
+      "zh": {
+        "title": "美國眾議院以213比208票通過伊朗戰爭權力決議",
+        "summary": "美國眾議院通過戰爭權力決議，要求總統在國會未授權的情況下結束對伊朗的敵對行動。這是眾議院第四次通過類似決議。目前尚未簽署停火協議，戰事本身並未因此結束。"
+      },
+      "ja": {
+        "title": "米下院、イラン戦争の権限を制限する決議を213対208で可決",
+        "summary": "米下院は、議会が承認しない限りイランに対する敵対行動を終わらせるよう大統領に求める戦争権限決議を可決しました。下院がこの種の決議を可決したのは4回目です。停戦合意はまだ署名されておらず、戦争そのものは終わっていません。"
+      },
+      "en": {
+        "title": "US House passes Iran war powers resolution 213–208",
+        "summary": "The House passed a war powers resolution 213–208 directing the president to end hostilities with Iran unless Congress authorizes them. It was the fourth such House approval. No ceasefire has been signed, and the war itself is not over."
+      }
+    },
+    {
+      "sources": [
+        {"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"}
+      ],
+      "zh": {
+        "title": "黃金基本持平於3,745美元附近，10年期美債收益率升至4.93%",
+        "summary": "12月11日，黃金價格基本持平，收於約3,745.30美元，跌幅0.01%。同日10年期美國國債收益率微升至4.93%。"
+      },
+      "ja": {
+        "title": "金は3,745ドル付近でほぼ横ばい　米10年債利回りは4.93%",
+        "summary": "12月11日、金価格はほぼ横ばいで、約3,745.30ドルで終えました（下落率0.01%）。同日、米10年債利回りは4.93%へ小幅上昇しました。"
+      },
+      "en": {
+        "title": "Gold flat near $3,745 as the 10-year Treasury yield edges up to 4.93%",
+        "summary": "On Dec 11 gold was roughly flat at $3,745.30, down 0.01%. The 10-year US Treasury yield edged up to 4.93% the same day."
+      }
+    }
+  ]
+}
