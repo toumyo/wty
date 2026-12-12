@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "美股週五收盤：標普500微漲、納指反彈、道指小跌，三大指數本週全面下跌",
+        "summary": "12月11日，標普500指數上漲0.27%至7,066點，納斯達克綜合指數上漲1.09%至23,588點，道瓊工業指數下跌0.31%至48,994點。本週標普500約跌3.2%，道指約跌3.5%，納指跌2.5%。"
+      },
+      "ja": {
+        "title": "NYダウは小安、ナスダックは半導体株の反発で上昇　今週は三指数とも下落",
+        "summary": "12月11日、S&P500は0.27%高の7,066、ナスダック総合指数は1.09%高の23,588で引けました。ダウ平均は0.31%安の48,994でした。今週はS&P500が約3.2%、ダウが約3.5%、ナスダックが2.5%下落しています。"
+      },
+      "en": {
+        "title": "Nasdaq rebounds on chips, Dow slips; all three indexes down for the week",
+        "summary": "On Dec 11 the S&P 500 rose 0.27% to 7,066, the Nasdaq Composite gained 1.09% to 23,588 and the Dow fell 0.31% to 48,994. For the week the S&P 500 fell about 3.2%, the Dow about 3.5% and the Nasdaq 2.5%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        }
+      ],
+      "zh": {
+        "title": "博通股價大漲逾8%，受惠AI晶片需求展望",
+        "summary": "博通（AVGO）週五上漲約8.7%，市場反應其AI晶片銷售前景樂觀，是當日納指反彈的主要推動力之一。"
+      },
+      "ja": {
+        "title": "ブロードコムが約8.7%高、AI半導体の見通し好感",
+        "summary": "ブロードコム（AVGO）は12月11日に約8.7%上昇しました。AI半導体の売上見通しが好感されたと報じられています。"
+      },
+      "en": {
+        "title": "Broadcom jumps almost 9% on upbeat AI chip outlook",
+        "summary": "Broadcom (AVGO) rose about 8.7% on Dec 11 after an upbeat outlook for AI chip sales, helping lift the Nasdaq from earlier losses."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        }
+      ],
+      "zh": {
+        "title": "航空股大漲，聯合航空上漲約10.8%",
+        "summary": "油價大幅下跌、中東緊張局勢有緩和期待，推動航空股反彈。聯合航空（UAL）週五上漲約10.8%。同日能源股則受壓，雪佛龍（CVX）下跌約5.5%。"
+      },
+      "ja": {
+        "title": "原油安を受け航空株が急伸、ユナイテッド航空は約10.8%高",
+        "summary": "原油価格の急落と中東情勢の緩和期待を背景に航空株が上昇しました。ユナイテッド航空（UAL）は約10.8%高となった一方、原油安を受けてシェブロン（CVX）は約5.5%安でした。"
+      },
+      "en": {
+        "title": "Airlines rally as oil falls; United up about 10.8%",
+        "summary": "Crude's sharp drop on hopes of easing Middle East tensions lifted airline stocks, with United Airlines (UAL) up about 10.8%. Energy names lagged, with Chevron (CVX) down about 5.5%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        }
+      ],
+      "zh": {
+        "title": "戴爾股價下跌逾8%，供應鏈變動報導引發賣壓",
+        "summary": "戴爾科技（DELL）週五下跌約8.85%，市場反應有關供應鏈調整的報導。"
+      },
+      "ja": {
+        "title": "デルは供給網の変更報道で約8.9%安",
+        "summary": "デル・テクノロジーズ（DELL）は12月11日に約8.85%下落しました。サプライチェーンの変更を伝える報道が売り材料になったとされています。"
+      },
+      "en": {
+        "title": "Dell falls almost 9% on reports of supply-chain changes",
+        "summary": "Dell Technologies (DELL) fell about 8.85% on Dec 11 after reports of supply-chain changes."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Global View",
+          "url": "https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/"
+        }
+      ],
+      "zh": {
+        "title": "AI數據中心融資疑慮拖累美股，道指週四下跌約3.1%",
+        "summary": "據報導，Nscale暫停與Anthropic相關的西維吉尼亞州數據中心園區，理由是需等待融資。受此影響，道指週四下跌約3.1%，標普500下跌約2.9%。"
+      },
+      "ja": {
+        "title": "AIデータセンターの資金調達懸念で週央に米株急落、ダウは約3.1%安",
+        "summary": "報道によると、Nscaleが資金調達を待つため、Anthropic関連のウェストバージニア州データセンター計画を一時停止しました。この影響で12月11日（木）のダウ平均は約3.1%安、S&P500は約2.9%安となりました。"
+      },
+      "en": {
+        "title": "AI data-center funding worries drag US stocks; Dow down about 3.1% Thursday",
+        "summary": "Nscale reportedly paused a West Virginia data-center campus linked to Anthropic while it seeks funding. The Dow fell about 3.1% and the S&P 500 about 2.9% on Thursday, Dec 11."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Gaitame.com",
+          "url": "https://gaitame.com/media/entry/2026/12/12/035814"
+        }
+      ],
+      "zh": {
+        "title": "日經平均大跌2,249日圓至57,564日圓，本週下跌約2,380日圓",
+        "summary": "12月11日東京股市日經平均收於57,564日圓，較前日下跌2,249日圓，為兩天來首次下跌。本週累計下跌約2,380日圓，為三週來首次收陰線。"
+      },
+      "ja": {
+        "title": "日経平均は2,249円安の57,564円、週間では約2,380円安",
+        "summary": "12月11日の日経平均は前日比2,249円安の57,564円で引けました。2日ぶりの下落で、週間では約2,380円安と3週ぶりに陰線となりました。"
+      },
+      "en": {
+        "title": "Nikkei 225 sinks 2,249 yen to 57,564; down about 2,380 yen on the week",
+        "summary": "The Nikkei 225 closed Dec 11 at 57,564, down 2,249 yen, its first decline in two sessions. For the week it fell about 2,380 yen, its first weekly loss in three weeks."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Gaitame.com",
+          "url": "https://gaitame.com/media/entry/2026/12/12/035814"
+        },
+        {
+          "name": "Yomiuri via Infoseek",
+          "url": "https://news.infoseek.co.jp/article/yomiuri_20261211_gyt1t00179/"
+        }
+      ],
+      "zh": {
+        "title": "東京股市AI相關股與銀行股領跌，逆勢買盤不足",
+        "summary": "在美國AI數據中心擔憂升溫後，東京市場AI相關股大跌，包括Kioxia、村田製作所與古河電工。三菱UFJ、三井住友等銀行股也跌幅較大。下跌時買盤不足，AI相關股反彈也偏弱。"
+      },
+      "ja": {
+        "title": "東京市場はAI関連と銀行株が大幅安、下値を買う動きは限定的",
+        "summary": "米国のAIデータセンター懸念を受け、キオクシアHD、村田製作所、古河電工などAI関連株が大きく下げました。三菱UFJ、三井住友などの銀行株も下げが目立ちました。"
+      },
+      "en": {
+        "title": "Tokyo's AI and bank stocks lead losses; little dip-buying",
+        "summary": "After US worries over AI data-center construction, Tokyo's AI-linked shares fell sharply, including Kioxia, Murata Manufacturing and Furukawa Electric. Megabanks such as MUFG and SMFG also fell heavily, and buying on the dip was limited."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Gaitame.com",
+          "url": "https://gaitame.com/media/entry/2026/12/12/035814"
+        }
+      ],
+      "zh": {
+        "title": "個股財報大分化：Timee漲停，藏壽司大跌",
+        "summary": "東京市場上，人力仲介平台Timee因財報獲好評而漲停；藏壽司（くら寿司）則因財報大跌。"
+      },
+      "ja": {
+        "title": "決算で明暗　タイミーはストップ高、くら寿司は大幅安",
+        "summary": "東京市場では、決算が好感されたタイミーがストップ高となった一方、くら寿司は決算を受けて大きく売られました。"
+      },
+      "en": {
+        "title": "Earnings split Tokyo: Timee hits limit up, Kura Sushi sharply lower",
+        "summary": "In Tokyo, Timee rose to its daily limit after well-received results, while Kura Sushi fell sharply on its earnings."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Gaitame.com",
+          "url": "https://gaitame.com/media/entry/2026/12/12/035814"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "日本央行12月18日決議，市場普遍預期升息",
+        "summary": "日本央行會議將於12月17至18日舉行，市場普遍預期將升息。植田總裁記者會預計在週五收盤後舉行，市場認為日圓匯率可能出現大幅波動。"
+      },
+      "ja": {
+        "title": "日銀は12月18日に決定会合、利上げが有力視される",
+        "summary": "日銀の金融政策決定会合は12月17〜18日に行われ、利上げが確実視されています。植田総裁の記者会見は金曜の引け後に予定されており、ドル円が大きく動く可能性があると指摘されています。"
+      },
+      "en": {
+        "title": "Bank of Japan decides Dec 18; a rate hike is widely expected",
+        "summary": "The Bank of Japan's policy meeting runs Dec 17–18 and a rate hike is widely expected. Governor Ueda's press conference is scheduled after Friday's close, and commentary flags possible large moves in the yen."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Global View",
+          "url": "https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/"
+        }
+      ],
+      "zh": {
+        "title": "日圓兌美元接近161日圓，匯率關注度上升",
+        "summary": "週五收盤時美元兌日圓約在161.40附近。文章指出，美元在美聯儲升息與CPI數據公布後走強。"
+      },
+      "ja": {
+        "title": "ドル円は161円台、為替相場の動向に注目",
+        "summary": "12月11日の引けでドル円は161.40付近でした。FRBの利上げとCPI発表後、ドルは底堅さを示したと報じられています。"
+      },
+      "en": {
+        "title": "Dollar-yen near 161 as the dollar firms after Fed and CPI",
+        "summary": "The dollar ended Friday near 161.40 against the yen, according to the report, firming after the Fed decision and the CPI release."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Global View",
+          "url": "https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/"
+        }
+      ],
+      "zh": {
+        "title": "美聯儲12月9日升息至4.00%–4.25%，為2026年第二次加息",
+        "summary": "美聯儲12月9日以12比0的投票結果升息0.25個百分點，目標區間為4.00%至4.25%，是今年第二次加息。新的點陣圖顯示，2027年底中位數利率為4.625%，意味著明年可能再加息兩次。"
+      },
+      "ja": {
+        "title": "FRBは12月9日に0.25%利上げ、政策金利は4.00〜4.25%に",
+        "summary": "FRBは12月9日、全会一致の12対0で0.25%ポイントの利上げを決定し、誘導目標を4.00〜4.25%としました。2026年2度目の利上げです。新たなドットチャートでは2027年末の中央値は4.625%とされています。"
+      },
+      "en": {
+        "title": "Fed raises rates 25 bp to 4.00%–4.25%, its second hike of 2026",
+        "summary": "The Fed raised its policy rate by a quarter point to 4.00%–4.25% on Dec 9 in a 12–0 vote, its second hike this year. The new dot plot puts the end-2027 median rate at 4.625%, implying two more hikes next year."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Global View",
+          "url": "https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/"
+        }
+      ],
+      "zh": {
+        "title": "11月美國CPI符合預期：整體年增3.7%，核心年增2.9%",
+        "summary": "11月美國消費者物價指數整體月減0.1%，年增率維持在3.7%。核心CPI月增0.2%，年增2.9%，高於9月的2.6%。"
+      },
+      "ja": {
+        "title": "11月の米CPIは予想通り、総合3.7%・コア2.9%",
+        "summary": "11月の米消費者物価指数（CPI）は総合が前月比0.1%低下、前年比は3.7%でした。コアは前月比0.2%上昇、前年比2.9%で、9月の2.6%から上昇しています。"
+      },
+      "en": {
+        "title": "November US CPI in line: headline 3.7% y/y, core 2.9% y/y",
+        "summary": "November US CPI fell 0.1% month over month, holding at 3.7% year over year. Core CPI rose 0.2% monthly and 2.9% yearly, up from 2.6% in September."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "美國10年期公債殖利率降至約4.88%，週線下降約13個基點",
+        "summary": "週五10年期美債殖利率降至4.88%，一週前為5.01%；2年期殖利率為4.74%，前一週為4.79%。"
+      },
+      "ja": {
+        "title": "米10年債利回りは4.88%に低下、週間で約13bp低下",
+        "summary": "12月11日の米10年債利回りは4.88%となり、一週間前の5.01%から低下しました。2年債利回りは4.74%です。"
+      },
+      "en": {
+        "title": "US 10-year yield eases to 4.88% from 5.01% a week earlier",
+        "summary": "The 10-year Treasury yield closed Friday at 4.88%, down from 5.01% a week earlier. The 2-year eased to 4.74% from 4.79%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        },
+        {
+          "name": "Global View",
+          "url": "https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/"
+        }
+      ],
+      "zh": {
+        "title": "油價週五大跌：WTI約77.20美元，布蘭特跌至84.77美元，為8月以來新低",
+        "summary": "週五WTI原油下跌約5.8%至77.20美元，布蘭特原油下跌約6%至84.77美元，為8月以來最低。市場寄望於中東衝突緩和與供應改善，但報導指出，油價仍受伊朗戰爭等風險影響。"
+      },
+      "ja": {
+        "title": "原油は大幅安、WTIは77.20ドル、ブレントは84.77ドルで8月以来の安値",
+        "summary": "12月11日のWTIは約5.8%安の77.20ドル、ブレントは約6%安の84.77ドルで、8月以来の安値となりました。イラン情勢の緩和期待と供給見通しが背景とされています。"
+      },
+      "en": {
+        "title": "Oil slides: WTI settles at $77.20, Brent at $84.77, lowest since August",
+        "summary": "WTI fell about 5.8% on Friday to $77.20 and Brent dropped about 6% to $84.77, its lowest since August. Hopes for an end to the Iran war and steadier supply weighed on prices."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "中東局勢：市場期待伊朗戰事結束，但衝突仍在持續",
+        "summary": "報導指出，以色列政局變化及美國國會對伊朗行動的表決引發市場對和平的期待。同時，伊朗下令全國第二次停工，胡塞武裝也威脅沙烏地阿拉伯利雅德的金融區。"
+      },
+      "ja": {
+        "title": "中東：イラン戦争の終結期待がある一方、緊張は継続",
+        "summary": "報道によると、イスラエルの政権交代や米議会によるイラン作戦への決議などを受けて和平期待が高まりました。一方で、イランは全国的な二度目の停止を命じ、フーシ派はリヤドの金融街を威嚇しています。"
+      },
+      "en": {
+        "title": "Middle East: hopes for an end to the Iran war, but conflict continues",
+        "summary": "Reports say hopes rose after political changes in Israel and a US House vote on curbing the Iran operation. Iran has ordered a second nationwide shutdown in a week, and Houthi forces have threatened Riyadh's financial district."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Global View",
+          "url": "https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "金價與白銀下跌，黃金週跌約1%，白銀週五跌約5.5%至43.61美元",
+        "summary": "黃金週五收於約3,720至3,745美元之間，本週下跌約1%。白銀週五下跌約5.5%至43.61美元。"
+      },
+      "ja": {
+        "title": "金は週間で約1%安、銀は約5.5%安の43.61ドル",
+        "summary": "金は週末時点で約3,720〜3,745ドルとなり、週間では約1%安でした。銀は12月11日に約5.5%安の43.61ドルとなりました。"
+      },
+      "en": {
+        "title": "Gold dips about 1% on the week; silver falls 5.5% to $43.61",
+        "summary": "Gold settled Friday around $3,720–3,745, down about 1% on the week. Silver lost about 5.5% on the day to $43.61."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "烏克蘭：基輔與莫斯科表態支持假期停火，但尚未達成協議",
+        "summary": "報導指出，烏克蘭與俄羅斯均表示支持假期期間停火。特朗普提議12月31日至1月2日及1月6至8日停火，12月24至26日仍在討論中。澤連斯基支持美國提案，但尚未確認達成協議。"
+      },
+      "ja": {
+        "title": "ウクライナ：年末年始の一時停戦案に双方が前向きな姿勢、合意は未確定",
+        "summary": "報道によると、キーウとモスクワは年末年始の停戦を支持する意向を示しました。トランプ米大統領は12月31日〜1月2日と1月6〜8日を提案し、12月24〜26日は協議中です。ゼレンスキー大統領は米国案を支持しましたが、合意は確認されていません。"
+      },
+      "en": {
+        "title": "Ukraine: Kyiv and Moscow signal support for holiday ceasefires, no deal yet",
+        "summary": "Kyiv and Moscow have signaled support for holiday ceasefires. Trump proposed Dec 31–Jan 2 and Jan 6–8, while Dec 24–26 remains under discussion. Zelensky backed the US proposal but no agreement has been confirmed."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "美國貿易代表裁定墨西哥製造政策可依301條款採取行動，尚未提出關稅",
+        "summary": "美國貿易代表辦公室裁定，墨西哥的製造業政策屬於301條款下可採取行動的範圍。目前尚未提出任何關稅方案。"
+      },
+      "ja": {
+        "title": "米通商代表部、メキシコの製造業政策を301条の対象と判断　関税は未提案",
+        "summary": "米通商代表部（USTR）は、メキシコの製造業政策が301条に基づき措置可能と判断しました。現時点で関税案は示されていません。"
+      },
+      "en": {
+        "title": "USTR finds Mexico's manufacturing policies actionable under Section 301",
+        "summary": "The US Trade Representative ruled that Mexico's manufacturing policies are actionable under Section 301. No tariff has been proposed yet."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "美國國會通過臨時撥款法案，資金期限至3月19日，已送交總統",
+        "summary": "國會通過臨時撥款（stopgap）法案，資金支持將延續至3月19日，法案已送交總統簽署。"
+      },
+      "ja": {
+        "title": "米議会が暫定予算法案を可決、期限は3月19日まで",
+        "summary": "米議会は暫定的な予算（つなぎ予算）法案を可決し、資金措置は3月19日までとなります。法案は大統領に送付されました。"
+      },
+      "en": {
+        "title": "Congress passes stopgap funding bill through March 19, sent to the President",
+        "summary": "Congress passed a stopgap funding bill that runs to March 19 and has sent it to the President."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        }
+      ],
+      "zh": {
+        "title": "下週財經日程：甲骨文、生產者物價、零售銷售、美光與耐克財報，以及英央行與歐央行決議",
+        "summary": "下週主要事件包括：12月14日甲骨文財報；12月15日生產者物價指數；12月16日11月零售銷售（預估持平）；12月17日美光與耐克財報，以及英國央行與歐洲央行利率決議。"
+      },
+      "ja": {
+        "title": "来週の主な予定：オラクル決算、米PPI、小売売上高、マイクロン・ナイキ決算、英中銀・ECB決定",
+        "summary": "来週の主な予定は、12月14日のオラクル決算、15日の生産者物価指数（PPI）、16日の11月小売売上高（予想横ばい）、17日のマイクロン・ナイキ決算と英中銀・ECBの金利決定です。"
+      },
+      "en": {
+        "title": "Week ahead: Oracle, PPI, retail sales, Micron and Nike earnings, BoE and ECB decisions",
+        "summary": "Key events next week: Oracle results on Dec 14, producer prices on Dec 15, November retail sales on Dec 16 (forecast flat), and Micron and Nike results plus BoE and ECB decisions on Dec 17."
+      }
+    }
+  ]
+}
