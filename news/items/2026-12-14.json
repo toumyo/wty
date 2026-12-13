@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "sources": [{"name": "La Nación（美國股市收盤報導）", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"}, {"name": "ADN", "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/"}],
+      "zh": {"title": "美股收盤：道瓊小跌、那斯達克漲1.1%", "summary": "12月11日道瓊工業指數收於48,993.88點，下跌0.3%；標普500指數收於7,066.17點，上漲0.3%；那斯達克綜合指數收於23,587.96點，上漲1.1%；羅素2000指數收於2,646.16點，下跌0.3%。前一交易日標普500大跌2.9%，當日市場在油價回落及AI數據中心相關股票企穩的推動下止跌回穩。"},
+      "ja": {"title": "米株終値：ダウは小安い、ナスダックは1.1%高", "summary": "12月11日の米株終値は、ダウ工業株30種平均が48,993.88ドル（0.3%安）、S&P500種指数が7,066.17（0.3%高）、ナスダック総合指数が23,587.96（1.1%高）、ラッセル2000が2,646.16（0.3%安）でした。前日にS&P500が2.9%下落した反動に加え、原油安とAIデータセンター関連株の持ち直しが相場を支えました。"},
+      "en": {"title": "US stocks close mixed; Nasdaq up 1.1%", "summary": "On Dec. 11 the Dow closed at 48,993.88 (down 0.3%), the S&P 500 at 7,066.17 (up 0.3%), the Nasdaq Composite at 23,587.96 (up 1.1%) and the Russell 2000 at 2,646.16 (down 0.3%). Stocks steadied after the S&P 500 fell 2.9% the previous day, helped by lower oil prices and stability in AI data center-related shares."}
+    },
+    {
+      "sources": [{"name": "ADN", "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/"}, {"name": "La Nación（美國股市收盤報導）", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"}],
+      "zh": {"title": "油價急跌 航空股領漲 聯合航空大升10.4%", "summary": "12月11日布蘭特原油跌約6%，跌至四個月來低點，盤中報約每桶84.25美元。油價回落推動航空股大漲，聯合航空上漲10.4%，美國航空上漲7.5%。"},
+      "ja": {"title": "原油急落で航空株が急伸 ユナイテッドは10.4%高", "summary": "12月11日、北海ブレント原油は約6%下落し、4カ月ぶりの安値を付けました。取引中は1バレル84.25ドル付近でした。原油安を受けて航空株が急伸し、ユナイテッド航空は10.4%高、アメリカン航空は7.5%高となりました。"},
+      "en": {"title": "Oil slide sends airlines higher; United jumps 10.4%", "summary": "On Dec. 11 Brent crude fell about 6% to a four-month low, trading near $84.25 a barrel intraday. Lower oil prices sent airline stocks higher, with United Airlines up 10.4% and American Airlines up 7.5%."}
+    },
+    {
+      "sources": [{"name": "ADN", "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/"}],
+      "zh": {"title": "AI股承壓 輝達前一日重挫5.5%", "summary": "12月10日輝達下跌5.5%，Caterpillar下跌7.8%，GE Vernova下跌6.7%。市場擔心AI估值過高、數據中心建設因融資趨緊而放緩，並關注美國對向中國出口輝達晶片的國安調查。12月11日輝達小幅下跌0.2%，AI相關股暫時止跌。"},
+      "ja": {"title": "AI関連株に売り圧力 エヌビディアは前日5.5%安", "summary": "12月10日、エヌビディアは5.5%下落、キャタピラーは7.8%安、GEベルノバは6.7%安となりました。AI株の割高感、データセンター投資の資金調達難による減速懸念、中国向けに出荷されたエヌビディア製チップを巡る米国の安全保障調査が売りの背景です。12月11日、エヌビディアは0.2%安にとどまり、AI株の下落は一服しました。"},
+      "en": {"title": "AI stocks under pressure; Nvidia fell 5.5% on Dec. 10", "summary": "On Dec. 10 Nvidia fell 5.5%, Caterpillar dropped 7.8% and GE Vernova fell 6.7%. Investors worried that AI valuations were too high and that data center buildouts could slow as financing gets harder, and they also weighed a U.S. national security probe into Nvidia chips shipped to China. On Dec. 11 Nvidia dipped 0.2%, and AI stocks stopped falling for the moment."}
+    },
+    {
+      "sources": [{"name": "ADN", "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/"}],
+      "zh": {"title": "Stitch Fix大漲40.5%，RH重挫14.1%", "summary": "12月11日Stitch Fix因營收優於預期大漲40.5%。家居零售商RH因營收不及預期下跌14.1%，其執行長將業績疲弱歸因於抵押貸款利率上升。"},
+      "ja": {"title": "Stitch Fixが40.5%高、RHは14.1%安", "summary": "12月11日、Stitch Fixは売上高が予想を上回ったことを受けて40.5%急騰しました。住宅関連小売りのRHは売上高が予想を下回り14.1%下落。同社CEOは、住宅ローン金利の上昇を業績低迷の要因として挙げました。"},
+      "en": {"title": "Stitch Fix soars 40.5%; RH sinks 14.1%", "summary": "On Dec. 11 Stitch Fix jumped 40.5% after stronger-than-expected revenue. Home furnishings retailer RH fell 14.1% after weaker-than-expected revenue, which its CEO linked to higher mortgage rates."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"}],
+      "zh": {"title": "Nscale暫停為Anthropic建設的西維吉尼亞數據中心", "summary": "英國AI雲服務商Nscale於12月9日表示，在融資到位前，將暫停西維吉尼亞州Monarch運算園區的工程，預計2027年第一季完成融資後再恢復施工。據彭博引述，完成該園區至少需要300億美元。Nscale此前已取消16.5億美元的全股票收購Anyscale案，並將IPO推遲至明年。"},
+      "ja": {"title": "Nscale、Anthropic向けウェストバージニア州データセンターの工事を一時停止", "summary": "英国のAIクラウド企業Nscaleは12月9日、資金調達が完了するまでウェストバージニア州のMonarchコンピュート・キャンパスの工事を一時停止すると発表しました。2027年第1四半期に融資がまとまる見通しで、その後に工事を再開・加速させるとしています。ブルームバーグによると、完成には少なくとも300億ドルが必要です。同社は先に16.5億ドルの全株式取引によるAnyscale買収も取りやめ、IPOを来年に延期しました。"},
+      "en": {"title": "Nscale pauses Anthropic-linked West Virginia data center", "summary": "UK-based AI cloud provider Nscale said on Dec. 9 that it will pause work on its Monarch Compute Campus in West Virginia until project financing is arranged, expecting financing to close in the first quarter of 2027. Bloomberg, as cited, puts the cost of finishing the campus at at least $30 billion. Nscale had earlier called off a $1.65 billion all-stock purchase of Anyscale and postponed its IPO until next year."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"}, {"name": "XTB", "url": "https://www.xtb.com/en/market-analysis/chart-of-the-day-usdjpy-breaks-above-160-as-fed-adds-pressure-on-the-yen-ahead-of-boj-decision"}],
+      "zh": {"title": "聯準會升息一碼至4.00%–4.25%，點陣圖暗示2027年再升息", "summary": "聯準會12月9日以12票全數同意升息0.25個百分點，聯邦基金利率目標區間升至4.00%–4.25%。官員點陣圖中位數顯示2027年底利率為4.6%，高於9月的4.1%，意味著仍有兩次升息。預測顯示2026年PCE通脹率為3.7%，核心PCE為3.3%。"},
+      "ja": {"title": "FRB、0.25%利上げで4.00〜4.25%に 2027年も追加利上げを示唆", "summary": "FRBは12月9日、全会一致（12対0）で0.25%の利上げを決定し、政策金利の誘導目標を4.00〜4.25%としました。FOMCメンバーの見通し中央値では、2027年末の金利は4.6%（9月時点は4.1%）で、あと2回の利上げを意味します。2026年のPCEインフレ率の見通しは3.7%、コアPCEは3.3%です。"},
+      "en": {"title": "Fed raises rates to 4.00%–4.25%, dot plot signals more hikes in 2027", "summary": "On Dec. 9 the Fed voted 12-0 to raise rates by 0.25 percentage points, setting the federal funds target range at 4.00%–4.25%. The median 2027 year-end projection rose to 4.6% from 4.1% in September, implying two more quarter-point hikes. Median projections for 2026 are 3.7% PCE inflation and 3.3% core PCE."}
+    },
+    {
+      "sources": [{"name": "XTB", "url": "https://www.xtb.com/en/market-analysis/chart-of-the-day-usdjpy-breaks-above-160-as-fed-adds-pressure-on-the-yen-ahead-of-boj-decision"}, {"name": "USAGOLD（引用CNBC）", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/"}],
+      "zh": {"title": "11月美國CPI年增3.7%，核心CPI年增2.9%", "summary": "美國11月消費者物價指數（CPI）較上月下降0.1%，年增3.7%，核心CPI年增2.9%。數據於12月10日公布，與市場預期大致相符。"},
+      "ja": {"title": "米11月CPI 前年比3.7%、コアは2.9%", "summary": "11月の米消費者物価指数（CPI）は前月比0.1%下落し、前年同月比は3.7%、食品・エネルギーを除くコアは2.9%でした。12月10日に発表され、市場予想におおむね沿った結果となりました。"},
+      "en": {"title": "US November CPI at 3.7% year on year; core at 2.9%", "summary": "US consumer prices fell 0.1% month on month in November, rising 3.7% from a year earlier. Core CPI was up 2.9% year on year. The data, released on Dec. 10, were broadly in line with expectations."}
+    },
+    {
+      "sources": [{"name": "ADN", "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/"}, {"name": "USAGOLD（引用CNBC）", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/"}],
+      "zh": {"title": "美國10年期國債殖利率降至4.86%", "summary": "12月11日美國10年期國債殖利率由前一日的4.93%回落至4.86%。殖利率仍明顯高於去年水準，市場預期聯準會將進一步升息。"},
+      "ja": {"title": "米10年債利回り 4.93%から4.86%へ低下", "summary": "12月11日、米10年債利回りは前日の4.93%から4.86%に低下しました。利回りは昨年の水準を大きく上回ったままで、市場はFRBのさらなる利上げを織り込んでいます。"},
+      "en": {"title": "US 10-year yield eases to 4.86%", "summary": "The 10-year Treasury yield fell to 4.86% on Dec. 11 from 4.93% the previous day. Yields remain well above last year's levels, and markets expect further Fed rate hikes."}
+    },
+    {
+      "sources": [{"name": "USAGOLD（引用CNBC）", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-11-2026/"}],
+      "zh": {"title": "現貨黃金收於約3,698美元，本週下跌近2%", "summary": "12月11日現貨黃金上漲0.38%，報每盎司約3,697.78美元，但本週仍累計下跌近2%。盤中金價曾觸及3,640.99美元，為12月4日以來最低。分析人士認為，央行持續買金及地緣不確定性提供支撐，但目前屬於反彈而非趨勢逆轉。"},
+      "ja": {"title": "金現物は約3,698ドル 週間では約2%安", "summary": "12月11日の金現物は0.38%高の1オンス3,697.78ドルでした。ただし週間では2%近く下落しています。取引中には3,640.99ドルまで売られ、12月4日以来の安値を付けました。中央銀行の買いや地政学リスクが下値を支えているものの、アナリストは現在の上昇を反発にとどまり、トレンドの転換ではないと見ています。"},
+      "en": {"title": "Spot gold near $3,698, down almost 2% for the week", "summary": "Spot gold rose 0.38% on Dec. 11 to $3,697.78 an ounce but was still on track for a weekly loss of nearly 2%. It touched $3,640.99 intraday, its lowest since Dec. 4. Analysts cite central-bank buying and geopolitical uncertainty as underlying support, but call the bounce relief rather than a trend reversal."}
+    },
+    {
+      "sources": [{"name": "Insurance Journal", "url": "https://insurancejournal.com/news/international/2026/12/09/895103.htm"}],
+      "zh": {"title": "霍爾木茲海峽周邊油輪遇襲頻繁 阿曼灣風險等級上調", "summary": "12月9日報導指出，伊朗幾乎每天以飛彈及無人機攻擊霍爾木茲海峽附近船隻。兩週內有六艘船隻在阿曼灣遇襲，一艘卡達LNG運輸船起火。聯合海事資訊中心（JMIC）已將阿曼灣威脅等級由中等上調至顯著，並將富查伊拉港列為風險較高區域。報導時布蘭特原油約90美元，較峰值超過125美元回落；歐洲天然氣期貨約每兆瓦時78歐元，低於10月底的104歐元。"},
+      "ja": {"title": "ホルムズ海峡周辺でタンカー攻撃が続く 保険会社はオマーン湾のリスクを引き上げ", "summary": "12月9日の報道によると、イランはホルムズ海峡周辺で船舶へのミサイルやドローン攻撃をほぼ毎日続けています。直近2週間でオマーン湾の6隻が攻撃を受け、カタールのLNG運搬船では火災が発生しました。共同海事情報センター（JMIC）はオマーン湾の脅威レベルを「中」から「重大」に引き上げ、フジャイラ沖の危険性が高いとしています。報道時点のブレント原油は約90ドルで、ピークの125ドル超から下落していました。欧州ガス先物は10月末の104ユーロから78ユーロ/MWh付近まで下がりました。"},
+      "en": {"title": "Attacks on tankers near Hormuz persist; Gulf of Oman risk raised", "summary": "A Dec. 9 report said Iran is carrying out almost daily missile and drone attacks on shipping near the Strait of Hormuz. Six vessels were attacked in the Gulf of Oman in the two weeks before the report, including a Qatari LNG carrier that caught fire. The Joint Maritime Information Center raised its threat level for the Gulf of Oman from moderate to substantial. Brent traded near $90, down from peaks above $125, and European gas futures were near 78 euros per MWh, versus 104 at the end of October."}
+    },
+    {
+      "sources": [{"name": "TBL Advisory（日経概況）", "url": "https://tbladvisory.com/20261211nk/"}],
+      "zh": {"title": "日經平均大跌3.76%，收於57,564.61點", "summary": "12月11日日經225指數收於57,564.61點，較前一日下跌2,249.43點（3.76%），為11月26日以來首次跌破58,000點。市場受前一日美股AI資本支出融資疑慮及聯準會暗示2027年再升息的影響，AI及半導體股遭到拋售，財務基礎較弱的企業承壓。"},
+      "ja": {"title": "日経平均は3.76%安の57,564.61円で引け", "summary": "12月11日の日経平均株価は前日比2,249.43円（3.76%）安の57,564.61円で終えました。終値で58,000円を割り込んだのは11月26日以来です。前日の米国市場でAIデータセンター投資の資金調達への懸念が強まり、またFRBが2027年の追加利上げを示唆したことから、AI・半導体株を中心に売りが優勢となりました。"},
+      "en": {"title": "Nikkei 225 falls 3.76% to close at 57,564.61", "summary": "The Nikkei 225 closed at 57,564.61 on Dec. 11, down 2,249.43 points or 3.76%, its first close below 58,000 since Nov. 26. Selling centered on AI and semiconductor shares after concerns over financing for AI data center spending and the Fed's signal of further 2027 hikes weighed on US markets the previous day."}
+    },
+    {
+      "sources": [{"name": "TBL Advisory（日経概況）", "url": "https://tbladvisory.com/20261211nk/"}],
+      "zh": {"title": "TOPIX下跌2.96%，服務業跌幅最大", "summary": "12月11日東證股價指數（TOPIX）收於3,779.24點，下跌115.37點（2.96%），成交金額約7.76萬億日圓。東證33個行業中，僅空運業上漲（1.06%），服務業下跌5.93%為跌幅最大。東證Prime市場下跌1,342檔、上漲174檔。"},
+      "ja": {"title": "TOPIXは2.96%安 サービス業の下落が最大", "summary": "12月11日のTOPIXは115.37ポイント（2.96%）安の3,779.24で終わりました。売買代金は約7兆7,583億円でした。東証33業種のうち上昇したのは空運業（1.06%高）のみで、サービス業は5.93%安と下落幅が最大でした。プライム市場では値下がり銘柄が1,342、値上がり銘柄が174でした。"},
+      "en": {"title": "TOPIX falls 2.96%; services sector hit hardest", "summary": "TOPIX closed at 3,779.24 on Dec. 11, down 115.37 points or 2.96%, on trading value of about 7.76 trillion yen. Air transport was the only one of the 33 TSE sectors to rise (up 1.06%), while services fell 5.93%. On the Prime market, 1,342 stocks declined and 174 advanced."}
+    },
+    {
+      "sources": [{"name": "ADN", "url": "https://www.adn.com/business-economy/2026/12/11/stocks-hold-steadier-as-oil-prices-ease-and-ai-stocks-stop-selling-off-at-least-for-now/"}, {"name": "TBL Advisory（日経概況）", "url": "https://tbladvisory.com/20261211nk/"}],
+      "zh": {"title": "亞太股市重挫 韓股跌5.36%", "summary": "12月11日美國開盤前，亞太及歐洲股市大幅下跌：日股下跌3.8%，韓國綜合股價指數下跌5.36%，歐洲股市下跌逾1%。市場對AI融資疑慮及聯準會升息前景感到憂慮。"},
+      "ja": {"title": "アジア株が急落 韓国総合株価指数は5.36%安", "summary": "12月11日の米株式市場の寄り付き前、アジアと欧州の株式市場は大きく下落しました。日本株は3.8%安、韓国総合株価指数は5.36%安、欧州株は1%超の下落でした。AIの資金調達への懸念とFRBの利上げ見通しが背景です。"},
+      "en": {"title": "Asian shares slump; Korea's index falls 5.36%", "summary": "Before the US open on Dec. 11, Asian and European markets fell sharply: Japan dropped 3.8%, South Korea's Kospi fell 5.36% and European stocks lost more than 1%. Worries over AI financing and the outlook for further Fed hikes weighed on sentiment."}
+    },
+    {
+      "sources": [{"name": "XTB", "url": "https://www.xtb.com/en/market-analysis/chart-of-the-day-usdjpy-breaks-above-160-as-fed-adds-pressure-on-the-yen-ahead-of-boj-decision"}],
+      "zh": {"title": "日圓兌美元跌破160，一度逼近162", "summary": "受聯準會升息及偏鷹派點陣圖影響，美元兌日圓於12月11日突破160，一度觸及161.70，之後接近162。片山皋月財務大臣表示，若日圓過度貶值，政府將果斷行動；財務副大臣亦發出警告。分析認為，日圓干預風險在160至165區間將升高。"},
+      "ja": {"title": "ドル円160円台 一時162円に迫る", "summary": "FRBの利上げと強気の金利見通しを背景に、ドル円は12月11日に160円を上回り、一時161.70円、その後は162円近くまで上昇しました。片山財務大臣は、円安が行き過ぎた場合は断固とした対応を取る考えを示し、財務副大臣も警戒感を示しました。市場では160〜165円のゾーンで為替介入のリスクが高まるとの見方が出ています。"},
+      "en": {"title": "USD/JPY tops 160, nears 162", "summary": "Driven by the Fed's hike and hawkish rate projections, USD/JPY broke above 160 on Dec. 11, reaching about 161.70 and later nearing 162. Finance Minister Satsuki Katayama said Tokyo is ready to act decisively if yen weakness becomes excessive, and a deputy finance minister issued similar warnings. Analysts say intervention risk rises in the 160–165 range."}
+    },
+    {
+      "sources": [{"name": "Morningstar（Dow Jones）", "url": "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update"}, {"name": "XTB", "url": "https://www.xtb.com/en/market-analysis/chart-of-the-day-usdjpy-breaks-above-160-as-fed-adds-pressure-on-the-yen-ahead-of-boj-decision"}],
+      "zh": {"title": "日本央行12月17至18日會議，市場預期加息至1.50%", "summary": "日本央行總裁植田和男於11月30日表示，下次會議可能加息。目前政策利率為1.25%，市場預期12月18日將加息25個基點至1.50%，此預期已大致反映在價格中。植田亦表示，聯準會緊縮導致日圓走弱，央行將密切關注其對物價的影響。"},
+      "ja": {"title": "日銀12月17〜18日会合 0.25%利上げ観測が強まる", "summary": "植田和男日銀総裁は11月30日、次回会合での利上げの可能性に言及しました。現在の政策金利は1.25%で、市場は12月18日に1.50%へ0.25%引き上げられるとみています。市場ではこの利上げはおおむね織り込み済みとされています。植田総裁はFRBの金融引き締めによる円安の影響を注視していると述べました。"},
+      "en": {"title": "BOJ meets Dec. 17–18; markets expect a hike to 1.50%", "summary": "BOJ Governor Kazuo Ueda said on Nov. 30 that a rate increase is possible at the next meeting. The policy rate is currently 1.25%, and markets expect a 25-basis-point hike to 1.50% at the Dec. 17–18 meeting, a move largely priced in. Ueda also said the Fed's tighter policy has weakened the yen and that the BOJ will watch its impact on prices."}
+    }
+  ]
+}
