@@ -118,6 +118,10 @@ PAGE = """<!doctype html>
 <meta name="description" content="{name}（{name_en}）的名片：{company}（{company_en}），大阪。{services_zh}。电话、邮件、一键保存联系人。">
 <link rel="canonical" href="{card_url}">
 <meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/favicon.js" defer></script>
 <meta property="og:type" content="profile">
 <meta property="og:title" content="{name} · {company}｜名片">
 <meta property="og:description" content="{services_zh}。点开查看名片，一键保存联系人。">

@@ -249,6 +249,10 @@ def head(lang):
 {jsonld(lang)}
 </script>
 <link rel="preload" as="image" type="image/svg+xml" href="/assets/img/meishi.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/favicon.js" defer></script>
 <link rel="stylesheet" href="{css_href()}">
 {ADSENSE}</head>"""
 

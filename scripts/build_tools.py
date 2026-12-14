@@ -363,6 +363,10 @@ def head(lang, title, desc, path, ld, alt_paths):
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/favicon.js" defer></script>
 <link rel="stylesheet" href="{css_href()}">
 {ADSENSE}</head>"""
 

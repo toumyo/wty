@@ -106,6 +106,10 @@ def render_digest(lang, d):
 <meta property="og:title" content="{esc(title)} {date}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="{c['og']}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/favicon.js" defer></script>
 <link rel="stylesheet" href="{css_href()}">
 </head>
 <body>
