@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        }
+      ],
+      "zh": {
+        "title": "美股三大指數反彈，那斯達克漲逾1%",
+        "summary": "12月16日（週三）美股收盤反彈，那斯達克綜合指數上漲約1.4%至23,439點，標普500指數上漲約1.1%至6,970點，道瓊斯指數上漲約0.4%至約47,900點。標普500十一個板塊中，科技板塊升幅最大，約2.5%。各來源數字略有出入，此處取約值。"
+      },
+      "ja": {
+        "title": "米主要株価指数が反発、ナスダックは1%超高",
+        "summary": "12月16日（水）の米株式市場は反発して引けました。ナスダック総合指数は約1.4%高の23,439、S&P500は約1.1%高の6,970、ダウは約0.4%高の47,900付近でした。セクター別ではIT株が約2.5%上昇し、11セクターで最も強い動きでした。数字は情報源により若干異なります。"
+      },
+      "en": {
+        "title": "US stocks rebound; Nasdaq up about 1.4%",
+        "summary": "The Nasdaq Composite closed up about 1.4% at 23,439 on Wednesday, Dec. 16, the S&P 500 rose about 1.1% to 6,970, and the Dow gained about 0.4% to roughly 47,900. Tech was the strongest of the S&P 500's 11 sectors, up about 2.5%. Figures differ slightly between sources."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        }
+      ],
+      "zh": {
+        "title": "晶片股大漲，費城半導體指數升近7%",
+        "summary": "費城半導體指數當日上漲近7%，AMD上漲約8%至9%，高通上漲約6%。英偉達收盤上漲，但今年以來仍下跌約35%，且較10月的收盤高點明顯回落。標普500資訊科技板塊仍較近期高點低約20%，處於熊市區間。"
+      },
+      "ja": {
+        "title": "半導体株が急伸、フィラデルフィア半導体指数は約7%高",
+        "summary": "フィラデルフィア半導体指数は当日約7%上昇しました。AMDは8〜9%高、クアルコムは約6%高でした。エヌビディアは上昇して引けたものの、2026年の下落率は約35%に達し、10月の終値最高値を大きく下回っています。S&P500情報技術セクターは近期高値から約20%下の弱気相場圏にあります。"
+      },
+      "en": {
+        "title": "Chip stocks surge; Philadelphia Semiconductor Index up nearly 7%",
+        "summary": "The Philadelphia Semiconductor Index rose nearly 7% on Dec. 16, with AMD up roughly 8–9% and Qualcomm up about 6%. Nvidia closed higher but is still down about 35% in 2026 and well below its October record close. The S&P 500 IT sector remains about 20% below its recent peak, in bear-market territory."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        }
+      ],
+      "zh": {
+        "title": "美光股價大漲，蘋果宣布85億美元記憶體供應協議",
+        "summary": "蘋果宣布與美光簽訂價值85億美元的供應協議，涉及為其自研數據機製造的記憶體晶片，生產地點位於美國。美光股價當日上漲約7%至8%。"
+      },
+      "ja": {
+        "title": "アップル、マイクロンと85億ドルのメモリー契約 株価は約8%高",
+        "summary": "アップルは、自社開発のモデム向けに米国で製造されるメモリーチップについて、マイクロンと85億ドル規模の供給契約を結ぶと発表しました。マイクロン株は当日約7〜8%上昇しました。"
+      },
+      "en": {
+        "title": "Apple signs $8.5 billion memory deal with Micron; shares up about 8%",
+        "summary": "Apple announced an $8.5 billion agreement with Micron for memory chips used in its in-house cellular modems, to be produced at Micron's US plant. Micron shares rose roughly 7–8% on the day."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/us-willing-export-chips-china-beijing-says-trump-xi-meeting/"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        }
+      ],
+      "zh": {
+        "title": "中方稱川普表示美國願意向中國出口更多晶片",
+        "summary": "據中國官方媒體報導，習近平表示，美國總統川普在會面後告訴他，美國可以向中國出口更多運算晶片。美國政府尚未公布正式政策或具體數量與產品細節。市場將這一報導視為晶片股反彈的因素之一。"
+      },
+      "ja": {
+        "title": "習主席「トランプ大統領は対中半導体輸出を増やす用意」と発言と報道",
+        "summary": "中国国営メディアによると、習近平国家主席は会談後、トランプ大統領から米国がより多くのコンピューティングチップを対中輸出できると伝えられたと述べました。米政府による正式な政策発表や数量・製品の詳細は確認されていません。半導体株の反発材料の一つとされています。"
+      },
+      "en": {
+        "title": "Beijing says Trump offered to export more AI chips to China",
+        "summary": "According to Chinese state media, Xi Jinping said Trump told him after their meeting that the US could export more computing chips to China. No formal US policy announcement or details on volumes or products were reported, and the report was cited as one factor behind the chip-stock rebound."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        }
+      ],
+      "zh": {
+        "title": "Jabil大漲、Worthington大升，Stellantis重挫",
+        "summary": "Jabil上調2027年營收與獲利預測後股價大漲。Worthington Enterprises財報優於預期，股價上漲約19.6%。Stellantis因傳出供應商付款延遲，股價下跌約9.6%。"
+      },
+      "ja": {
+        "title": "ジャビル急騰、ワシントン・エンタープライズは大幅高、ステランティスは急落",
+        "summary": "ジャビルは2027年の売上高・利益の見通しを引き上げて急騰しました。Worthington Enterprisesは決算が予想を上回り約19.6%高。ステランティスは部品サプライヤーへの支払い遅延が報じられ、約9.6%安でした。"
+      },
+      "en": {
+        "title": "Jabil jumps on raised 2027 outlook; Stellantis falls 9.6%",
+        "summary": "Jabil jumped after raising its 2027 revenue and profit forecasts. Worthington Enterprises rose about 19.6% after beating quarterly earnings expectations, while Stellantis fell about 9.6% on reports of supplier payment delays."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        }
+      ],
+      "zh": {
+        "title": "Altria將對英美煙草的收購提案提高至約364億美元",
+        "summary": "奧馳亞（Altria）將對英美煙草（Imperial Brands）的收購提案提高至約285.4億英鎊（約364.2億美元）。英美煙草此前已拒絕兩次收購提案。"
+      },
+      "ja": {
+        "title": "アルトリア、インペリアル・ブランズへの買収提案を約364億ドルに引き上げ",
+        "summary": "アルトリアは、インペリアル・ブランズへの買収提案を約285億4000万ポンド（約364億2000万ドル）に引き上げました。インペリアルはこれまでに2度の提案を拒否していました。"
+      },
+      "en": {
+        "title": "Altria raises takeover offer for Imperial Brands to about $36.4 billion",
+        "summary": "Altria raised its proposal for Imperial Brands to about £28.54 billion ($36.42 billion). Imperial had rejected two earlier offers."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        }
+      ],
+      "zh": {
+        "title": "美國11月零售銷售持平，1月加息機率升至約83%",
+        "summary": "美國11月零售銷售持平，符合市場預期。標普全球的調查顯示，美國企業活動本月擴張速度放緩。CME FedWatch顯示，市場預期聯準會1月會議加息25個基點的機率升至82.7%，一週前為74.1%。"
+      },
+      "ja": {
+        "title": "米11月小売売上高は横ばい、1月利上げ確率は約83%に上昇",
+        "summary": "米11月の小売売上高は前月比横ばいで、市場予想どおりでした。S&Pグローバルの調査では、米企業活動の12月の拡大ペースが鈍化しました。CMEフェドウォッチによると、1月のFOMCで25bp利上げとなる確率は82.7%で、1週間前の74.1%から上昇しました。"
+      },
+      "en": {
+        "title": "US November retail sales flat; January Fed hike odds rise to about 83%",
+        "summary": "US November retail sales were unchanged, in line with expectations, and S&P Global surveys showed US business activity expanding at a slower pace in December. CME FedWatch put the odds of a 25bp hike at the January meeting at 82.7%, up from 74.1% a week earlier."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Nikkei / OANDA Japan 市場概況",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1049208_202612161753/"
+        }
+      ],
+      "zh": {
+        "title": "日經225指數收跌165點，收於58,033點",
+        "summary": "日經225指數12月16日收於58,033.11點，下跌165.10點（約0.28%）；TOPIX收於3,748.34點，下跌37.50點（約0.99%）。開盤後一度下跌逾1,300點，最低跌至56,800點附近；後市AI與半導體相關股買盤回流，跌幅收窄。"
+      },
+      "ja": {
+        "title": "日経平均は165円安の58,033円、TOPIXは0.99%安で終える",
+        "summary": "日経平均株価は12月16日、165.10円安の58,033.11円で終えました。TOPIXは37.50ポイント安の3,748.34でした。寄り付き後に一時1,300円超下落しましたが、後場はAI関連株が買い直され、下げ幅を縮めました。"
+      },
+      "en": {
+        "title": "Nikkei 225 ends down 165 points at 58,033; TOPIX falls about 1%",
+        "summary": "The Nikkei 225 closed at 58,033.11 on Dec. 16, down 165.10 points (about 0.28%), and TOPIX closed at 3,748.34, down 37.50 points (about 0.99%). The index fell more than 1,300 points intraday before AI and chip-related buying narrowed losses in the afternoon."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Nikkei / OANDA Japan 市場概況",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1049208_202612161753/"
+        }
+      ],
+      "zh": {
+        "title": "軟銀集團上漲7.2%，Freebit因減益大跌",
+        "summary": "日股下午交易中，軟銀集團（9984）上漲約7.2%。Freebit（3843）因上半年財報減益，股價急跌。行業方面，空運、非鐵金屬與機械股上漲；醫藥品、運輸設備與礦業股下跌。東證Prime市場成交額約7.89兆日圓。"
+      },
+      "ja": {
+        "title": "ソフトバンクGは約7.2%高、フリービットは決算の減益で急落",
+        "summary": "ソフトバンクグループ（9984）は後場も買われ、約7.2%高でした。フリービット（3843）は上期決算が減益となり急落しました。業種別では空運、非鉄金属、機械が上昇し、医薬品、輸送用機器、鉱業が下落しました。東証プライムの売買代金は概算7兆8900億円でした。"
+      },
+      "en": {
+        "title": "SoftBank Group up 7.2%; Freebit plunges on profit drop",
+        "summary": "SoftBank Group (9984) gained about 7.2% in the afternoon session, while Freebit (3843) plunged after reporting a lower first-half profit. Airlines, nonferrous metals and machinery led Japanese sectors higher, while pharmaceuticals, transport equipment and mining lagged. Prime-market trading value was about ¥7.89 trillion."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/japanese-yen-gathers-strength-on-boj-hike-expectations-intervention-risks-202612160155"
+        },
+        {
+          "name": "FinChiefs BoJ meeting preview",
+          "url": "https://finchiefs.com/central-banks/bank-of-japan/meetings/2026-12-18"
+        }
+      ],
+      "zh": {
+        "title": "日圓逼近162兌1美元，日本財務大臣警告將果斷應對",
+        "summary": "美元兌日圓一度逼近162，為7月下旬日美聯合行動以來的最弱水準。財務大臣片山皋月表示，政府將「在必要時毫不猶豫採取果斷措施」，市場高度警戒日本當局的匯市干預。市場普遍預期日本銀行將於12月18日的會議加息25個基點至1.50%。"
+      },
+      "ja": {
+        "title": "円は一時162円近くまで下落、片山財務相が「断固たる措置」を警告",
+        "summary": "ドル円は一時162円近くまで円安が進み、7月下旬の日米協調介入以来の円安水準となりました。片山財務大臣は「必要な時にはためらわず断固たる措置をとる」と述べ、為替介入への警戒が高まっています。日銀は12月18日の会合で0.25%の利上げ（政策金利1.50%）に踏み切るとの見方が広がっています。"
+      },
+      "en": {
+        "title": "Yen nears 162 per dollar; Finance Minister Katayama warns of decisive action",
+        "summary": "USD/JPY approached 162, the weakest level since late July's joint US-Japan action. Finance Minister Satsuki Katayama said Tokyo will take \"decisive measures without hesitation whenever necessary,\" keeping markets on alert for intervention. The Bank of Japan is widely expected to raise its policy rate 25 bp to 1.50% at its Dec. 18 meeting."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/european-shares-three-week-low-business-activity-data-rate-outlook"
+        }
+      ],
+      "zh": {
+        "title": "歐元區12月綜合PMI降至51.3，ECB料週四加息",
+        "summary": "歐元區12月綜合PMI初值降至51.3，業務活動擴張速度為六個月來最慢，法國經濟下行加深，德國增長動能減弱。市場普遍預期歐洲央行將於12月17日（週四）會議加息25個基點，這將是今年第三次加息。"
+      },
+      "ja": {
+        "title": "ユーロ圏12月総合PMIは51.3に低下、ECBは木曜の利上げが有力",
+        "summary": "ユーロ圏12月総合PMI速報値は51.3に低下し、事業活動の拡大ペースは6カ月ぶりの低水準となりました。フランスの景気後退が深まり、ドイツでも勢いが弱まっています。ECBは12月17日（木）の理事会で0.25%の利上げが有力視されており、今年3回目の利上げとなる見通しです。"
+      },
+      "en": {
+        "title": "Euro zone PMI slips to 51.3; ECB expected to hike Thursday",
+        "summary": "The euro zone's December composite PMI fell to 51.3, its slowest expansion in six months, with downturns deepening in France and momentum fading in Germany. The ECB is widely expected to raise rates 25 bp at its Dec. 17 meeting, which would be its third hike this year."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/european-shares-three-week-low-business-activity-data-rate-outlook"
+        }
+      ],
+      "zh": {
+        "title": "歐股跌至三週低點，媒體與奢侈品股領跌",
+        "summary": "歐洲斯托克600指數盤中（格林威治時間9時35分）下跌0.55%至631.20點，為11月26日以來最低。媒體股下跌1.7%，奢侈品股下跌約2%。Vestas上漲7.2%，意法半導體因與亞馬遜雲端業務簽訂數十億美元規模的雷射晶片供應合約，股價上漲5.6%。"
+      },
+      "ja": {
+        "title": "欧州株は3週間ぶりの安値、メディアと高級品株が下落",
+        "summary": "STOXX600指数は取引序盤（英国時間9時35分）に0.55%安の631.20となり、11月26日以来の安値水準となりました。メディア株は1.7%安、高級品株は約2%安でした。一方、ヴェスタスは7.2%高、STマイクロエレクトロニクスはアマゾンのクラウド部門との数十億ドル規模のレーザーチップ供給契約を受けて5.6%高となりました。"
+      },
+      "en": {
+        "title": "European shares hit three-week low; media and luxury stocks lead losses",
+        "summary": "The STOXX 600 was down 0.55% at 631.20 in morning trade (09:35 GMT), its lowest since Nov. 26, after weak PMI data. Media stocks fell 1.7% and luxury stocks about 2%, while Vestas rose 7.2% and STMicroelectronics gained 5.6% on a multibillion-dollar laser chip supply deal with Amazon's cloud unit."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-16-2026-brent-rises-0-9percent-to-83-9-supply-glut-fears-cap-recovery"
+        }
+      ],
+      "zh": {
+        "title": "油價反彈，布蘭特升至83.9美元，市場權衡庫存與2027年過剩",
+        "summary": "布蘭特原油期貨上漲0.9%至每桶83.9美元，WTI上漲0.7%至76.6美元，兩者前一日均收於四個月來低點。API數據顯示，截至12月11日當週美國原油庫存減少143萬桶；但市場仍擔心2027年全球供給過剩，國際能源署（IEA）已將2027年過剩預測下調逾三分之一。"
+      },
+      "ja": {
+        "title": "原油は反発、ブレント83.9ドル 在庫減少も2027年の供給過剰を懸念",
+        "summary": "ブレント先物は0.9%高の83.9ドル、WTIは0.7%高の76.6ドルでした。両指標とも前日は4カ月ぶりの安値で引けていました。API統計では12月11日終了週の米原油在庫が143万バレル減少しました。ただし2027年の供給過剰懸念は根強く、IEAは2027年の過剰見通しを3分の1以上引き下げています。"
+      },
+      "en": {
+        "title": "Oil rebounds: Brent up 0.9% to $83.9 as US inventories fall",
+        "summary": "Brent rose 0.9% to $83.90 a barrel and WTI gained 0.7% to $76.60 after both settled at four-month lows on Tuesday. API data showed US crude stocks fell 1.43 million barrels in the week to Dec. 11, but supply-glut concerns for 2027 persist, and the IEA cut its projected 2027 surplus by more than a third."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        }
+      ],
+      "zh": {
+        "title": "黃金下跌1.7%至每盎司3,673.5美元",
+        "summary": "12月16日黃金下跌1.67%至每盎司3,673.50美元。同日美國10年期公債殖利率下降0.02個百分點至4.84%。"
+      },
+      "ja": {
+        "title": "金は1.67%安の1オンス3,673.50ドル、米10年債利回りは4.84%",
+        "summary": "12月16日、金価格は1.67%安の1オンス3,673.50ドルとなりました。同日、米10年債利回りは0.02ポイント低下して4.84%でした。"
+      },
+      "en": {
+        "title": "Gold falls 1.7% to $3,673.50; 10-year yield at 4.84%",
+        "summary": "Gold dropped 1.67% to $3,673.50 an ounce on Dec. 16, while the 10-year US Treasury yield eased 0.02 points to 4.84%."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "TMGM",
+          "url": "https://www.tmgm.com/en/analysis/market-news/article/pboc-sets-usd-cny-reference-rate-at-67061-vs-67066-previous-202612160115"
+        }
+      ],
+      "zh": {
+        "title": "人民銀行設定人民幣中間價為6.7061，弱於市場預期",
+        "summary": "中國人民銀行將美元兌人民幣中間價設定為6.7061，較前值6.7066略為偏強，但比路透調查預估的6.6960高約0.01元，即定價比市場預期偏弱。"
+      },
+      "ja": {
+        "title": "人民元中間値は1ドル=6.7061元、ロイター予想より元安水準",
+        "summary": "中国人民銀行は人民元の対ドル基準値（中間値）を1ドル=6.7061元に設定しました。前回値6.7066元よりわずかに元高ですが、ロイター予想の6.6960元よりは元安の水準です。"
+      },
+      "en": {
+        "title": "PBOC sets yuan midpoint at 6.7061, weaker than Reuters forecast",
+        "summary": "The People's Bank of China set the USD/CNY reference rate at 6.7061, slightly firmer than the previous 6.7066 but about 0.01 yuan weaker than the Reuters estimate of 6.6960."
+      }
+    }
+  ]
+}
