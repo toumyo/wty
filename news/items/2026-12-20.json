@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "sources": [
+        {"name": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"}
+      ],
+      "zh": {"title": "美股三大指數12月18日齊漲，連續第三日上揚", "summary": "標普500收於7,301.33點，上漲1.46%；納斯達克綜合指數收於24,888.18點，上漲1.92%；道瓊斯工業指數收於49,574.63點，上漲1.23%。三大指數連續三個交易日收高，本週標普500上漲3.33%，納斯達克上漲5.51%，道指上漲1.19%。"},
+      "ja": {"title": "米主要3指数が12月18日に続伸、3営業日連続の上昇", "summary": "S&P500は7,301.33で1.46%高、ナスダック総合は24,888.18で1.92%高、ダウ工業株30種は49,574.63で1.23%高で引けました。3指数はそろって3営業日連続で上昇し、週間ではS&P500が3.33%、ナスダックが5.51%、ダウが1.19%の上昇となりました。"},
+      "en": {"title": "US indexes rise for a third straight session on December 18", "summary": "The S&P 500 closed at 7,301.33, up 1.46%. The Nasdaq Composite closed at 24,888.18, up 1.92%, and the Dow closed at 49,574.63, up 1.23%. All three extended their three-day winning streak, with weekly gains of 3.33% for the S&P 500, 5.51% for the Nasdaq and 1.19% for the Dow."}
+    },
+    {
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"},
+        {"name": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"}
+      ],
+      "zh": {"title": "美光科技盈利創紀錄，股價仍下跌6.22%", "summary": "美光12月18日收於806.37美元，下跌6.22%。該公司營收同比增長360%，並預估下一財季營收為680億美元，高於市場預期，但部分分析師原本期待超過700億美元。股價下跌被部分歸因於投資人在連續上漲後獲利了結。"},
+      "ja": {"title": "マイクロン、過去最高の決算も株価は6.22%安", "summary": "マイクロン・テクノロジーは12月18日に806.37ドルで引け、6.22%下落しました。売上高は前年同期比360%増となり、次の四半期の売上高見通しは680億ドルで市場予想を上回りました。ただ、一部アナリストは700億ドル超を期待していたとされ、連日の上昇後の利益確定売りも影響したと報じられています。"},
+      "en": {"title": "Micron falls 6.2% despite record results and a higher forecast", "summary": "Micron closed at $806.37 on December 18, down 6.22%. Revenue rose 360% year on year, and the company guided fiscal Q2 revenue to $68 billion, above consensus, though some analysts had hoped for more than $70 billion. Reports attribute part of the decline to profit-taking after a multi-day rally."}
+    },
+    {
+      "sources": [
+        {"name": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"},
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"}
+      ],
+      "zh": {"title": "Anthropic股價創新高，市值據報超過2兆美元", "summary": "Anthropic（ANT）12月18日上漲12.78%，收於155.07美元，為當日追蹤大型股中漲幅最大者，並創下收盤新高。來源指出其市值已超過2兆美元，股價較11月25日低點上漲約109%。"},
+      "ja": {"title": "Anthropic株が最高値更新、時価総額は2兆ドル超と報道", "summary": "Anthropic（ANT）は12月18日に12.78%高の155.07ドルで引け、追跡対象の大型株で最大の上昇率となりました。終値は過去最高値を更新し、市場の報道では時価総額は2兆ドルを超えたとされています。11月25日の安値からは約109%上昇しています。"},
+      "en": {"title": "Anthropic shares close at a record, market value reported above $2 trillion", "summary": "Anthropic (ANT) rose 12.78% to close at $155.07 on December 18, the top gainer among the large caps tracked and a record close. The source says its market capitalization has topped $2 trillion and that the stock is up about 109% from its November 25 low."}
+    },
+    {
+      "sources": [
+        {"name": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"}
+      ],
+      "zh": {"title": "網路安全股與半導體股走強，費城半導體指數小幅上漲", "summary": "12月18日，CrowdStrike上漲5.8%，Fortinet上漲5.8%，Palo Alto Networks上漲4.6%，網路安全ETF（CIBR）上漲4.3%。輝達上漲2.5%，AMD上漲1.1%，費城半導體指數上漲0.14%至10,194.41點。來源未說明個別股價走勢的具體原因。"},
+      "ja": {"title": "サイバーセキュリティ株が大幅高、半導体株は小幅高", "summary": "12月18日、CrowdStrikeは5.8%高、Fortinetは5.8%高、Palo Alto Networksは4.6%高、サイバーセキュリティETF（CIBR）は4.3%高となりました。エヌビディアは2.5%高、AMDは1.1%高、フィラデルフィア半導体指数は0.14%高の10,194.41で引けました。個別の値動きの具体的な理由は、情報源では示されていません。"},
+      "en": {"title": "Cybersecurity stocks rally while chip stocks edge higher", "summary": "On December 18, CrowdStrike rose 5.8%, Fortinet 5.8%, Palo Alto Networks 4.6%, and the cybersecurity ETF (CIBR) 4.3%. Nvidia gained 2.5% and AMD 1.1%, while the Philadelphia Semiconductor Index rose 0.14% to 10,194.41. The source does not state a specific cause for the sector moves."}
+    },
+    {
+      "sources": [
+        {"name": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"}
+      ],
+      "zh": {"title": "美國10年期公債殖利率接近5%，美元指數走高", "summary": "12月18日，10年期美國公債殖利率為4.98%，前一日為4.99%；2年期殖利率為4.81%。美元指數接近106.1，來源指出其近期處於2025年初以來的高位附近。"},
+      "ja": {"title": "米10年債利回りは約5%、ドル指数は高水準", "summary": "12月18日の米10年債利回りは4.98%で、前日の4.99%から低下しました。2年債利回りは4.81%です。ドル指数は106.1付近で、2025年初め以来の高水準に近いと報じられています。"},
+      "en": {"title": "US 10-year yield near 5% as the dollar index stays firm", "summary": "On December 18 the 10-year Treasury yield closed at 4.98%, down from 4.99% the previous day, and the 2-year yield at 4.81%. The dollar index was near 106.1, close to its highest level since early 2025, according to the source."}
+    },
+    {
+      "sources": [
+        {"name": "Nikkei via OANDA Lab", "url": "https://www.oanda.jp/lab-education/market_news/mn_1049722_202612181753/"},
+        {"name": "Particle", "url": "https://particle.news/story/tokyo-stocks-extend-rally-on-us-jump-and-easing-ai-uncertainty"}
+      ],
+      "zh": {"title": "日經225指數收於60,482.35點，連續上漲", "summary": "日經225指數12月18日收於60,482.35點，上漲716.39點。報導指出，美股大漲與AI相關疑慮減輕推動了日股買盤，指數重回6萬點上方。"},
+      "ja": {"title": "日経平均は716円高の60,482.35円で大引け", "summary": "日経平均株価は12月18日、716.39円高の60,482.35円で取引を終えました。米株の大幅高や、AI事業の先行き不透明感の後退が買いを支えたと報じられています。"},
+      "en": {"title": "Nikkei 225 closes at 60,482.35, up 716 yen", "summary": "The Nikkei 225 closed at 60,482.35 on December 18, up 716.39 yen. Reports cite the sharp US rally and reduced uncertainty about AI businesses as supporting Tokyo buying, with the index back above 60,000."}
+    },
+    {
+      "sources": [
+        {"name": "TBL Advisory", "url": "https://tbladvisory.com/20261218nk/"},
+        {"name": "Nikkei via OANDA Lab", "url": "https://www.oanda.jp/lab-education/market_news/mn_1049722_202612181753/"}
+      ],
+      "zh": {"title": "TOPIX上漲至3,844.38點，33個行業中29個上漲", "summary": "TOPIX12月18日收於3,844.38點，上漲28.41點。東證33個行業中有29個上漲，僅4個下跌，其中服務業跌幅最大，為0.86%。"},
+      "ja": {"title": "TOPIXは3,844.38、33業種中29業種が上昇", "summary": "TOPIXは12月18日に28.41ポイント高の3,844.38で引けました。東証33業種のうち29業種が上昇し、下落は4業種でした。下落率が最も大きかったのはサービス業で、0.86%安です。"},
+      "en": {"title": "TOPIX closes at 3,844.38, with 29 of 33 sectors higher", "summary": "TOPIX closed at 3,844.38 on December 18, up 28.41 points. 29 of the 33 Tokyo Stock Exchange sectors rose and four fell, with services the weakest at -0.86%."}
+    },
+    {
+      "sources": [
+        {"name": "TBL Advisory", "url": "https://tbladvisory.com/20261218nk/"}
+      ],
+      "zh": {"title": "愛德萬測試、迅銷領漲日股，任天堂上漲5.15%", "summary": "12月18日，Advantest與迅銷（Fast Retailing）對日經225指數的上漲貢獻最大，合計約357日圓。任天堂上漲441日圓至9,000日圓，漲幅5.15%；Konami集團上漲3.99%。"},
+      "ja": {"title": "アドバンテストとファストリが指数を押し上げ、任天堂は5.15%高", "summary": "12月18日は、アドバンテストとファーストリテイリングが日経平均の上昇に大きく寄与し、両社で約357円の押し上げとなりました。任天堂は441円高の9,000円で、5.15%上昇しました。コナミグループは3.99%高でした。"},
+      "en": {"title": "Advantest and Fast Retailing lead the Nikkei; Nintendo up 5.15%", "summary": "On December 18, Advantest and Fast Retailing contributed the most to the Nikkei 225's gain, together about 357 yen. Nintendo rose 441 yen to 9,000 yen, up 5.15%, and Konami Group gained 3.99%."}
+    },
+    {
+      "sources": [
+        {"name": "Nikkei via OANDA Lab", "url": "https://www.oanda.jp/lab-education/market_news/mn_1049722_202612181753/"},
+        {"name": "TBL Advisory", "url": "https://tbladvisory.com/20261218nk/"}
+      ],
+      "zh": {"title": "瑞薩電子下跌逾8%，同日宣布收購美國Alas公司", "summary": "瑞薩電子（6723）在12月18日午休時宣布收購美國公司Alas，午盤後股價轉跌，收盤下跌8.02%，報2,659.50日圓。"},
+      "ja": {"title": "ルネサスが約8%安、米アラス社の買収を発表", "summary": "ルネサスエレクトロニクス（6723）は12月18日の昼休みに米アラス社の買収を発表しました。後場に入ると下落に転じ、終値は8.02%安の2,659.50円でした。"},
+      "en": {"title": "Renesas falls over 8% after announcing acquisition of US firm Alas", "summary": "Renesas Electronics (6723) announced during the lunch break on December 18 that it would acquire US company Alas. The shares turned lower in the afternoon session and closed down 8.02% at 2,659.50 yen."}
+    },
+    {
+      "sources": [
+        {"name": "StockAnalysis", "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"}
+      ],
+      "zh": {"title": "日本央行升息至1.5%，為31年來最高水準", "summary": "日本央行12月18日以7比2表決通過升息25個基點，政策利率由1.25%升至1.50%，12月21日生效。反對者為淺田統與佐藤綾乃，兩人主張維持利率不變。日本央行表示，企業間價格的上漲壓力正明顯擴散至消費者物價。2026年11月全國CPI同比上漲2.5%。下一次決議會議為2027年1月22日。"},
+      "ja": {"title": "日銀が政策金利を1.5%に引き上げ、31年ぶりの高水準", "summary": "日本銀行は12月18日、7対2の賛成多数で0.25%の利上げを決定し、政策金利を1.25%から1.50%に引き上げました。12月21日から適用されます。反対した浅田委員と佐藤委員は据え置きを主張しました。11月の全国消費者物価は前年比2.5%上昇しました。次回決定会合は2027年1月22日です。"},
+      "en": {"title": "Bank of Japan raises policy rate to 1.5%, a 31-year high", "summary": "The Bank of Japan voted 7-2 on December 18 to raise its policy rate 25 basis points to 1.50%, effective December 21. Board members Toichiro Asada and Ayano Sato dissented in favor of holding. The bank said price pressure on business-to-business prices is clearly spreading to consumer prices, and November headline CPI rose 2.5% year on year. The next decision is on January 22, 2027."}
+    },
+    {
+      "sources": [
+        {"name": "Chase Investment Learning", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"}
+      ],
+      "zh": {"title": "聯準會12月加息25個基點，目標區間升至4.00%–4.25%", "summary": "聯準會於12月9日以12比0一致通過加息25個基點，聯邦基金利率目標區間升至4.00%–4.25%，為2026年第二次加息。主席沃什表示“需要進一步行動”。點陣圖中位數顯示2027年利率為4.6%，暗示2027年還將加息兩次。決議公布後，三大指數各下跌近1%。"},
+      "ja": {"title": "FRBが12月に0.25%利上げ、誘導目標は4.00〜4.25%", "summary": "FRBは12月9日の会合で全会一致（12対0）により0.25%の利上げを決定し、FF金利の誘導目標を4.00〜4.25%としました。2026年の利上げは2回目です。ウォッシュ議長は「さらなる措置が必要だった」と述べました。ドットチャートの2027年中央値は4.6%で、来年あと2回の利上げを示唆しています。決定後、主要3指数はそれぞれ約1%下落しました。"},
+      "en": {"title": "Fed raises rates 25 basis points to 4.00%–4.25%, signals more hikes in 2027", "summary": "The Fed voted 12-0 on December 9 to raise the federal funds target range by 25 basis points to 4.00%–4.25%, its second hike of 2026. Chair Kevin Warsh said further action was needed. The median 2027 projection of 4.6% implies two more quarter-point increases, and the S&P 500, Nasdaq and Dow each fell nearly 1% after the decision."}
+    },
+    {
+      "sources": [
+        {"name": "TMGM Morning Brief", "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-17"}
+      ],
+      "zh": {"title": "美國初請失業金人數低於預期，11月零售銷售持平", "summary": "12月17日公布的數據顯示，美國首次申請失業救濟人數為181,000人，低於市場預期的194,000人。11月零售銷售額持平。同日公布的房屋開工、建築許可及費城聯儲製造業調查也低於預期。"},
+      "ja": {"title": "米新規失業保険申請は18.1万件、予想を下回る", "summary": "12月17日に発表された米新規失業保険申請件数は18.1万件で、市場予想の19.4万件を下回りました。11月の小売売上高は横ばいでした。住宅着工、建築許可、フィラデルフィア連銀景況指数も予想を下回りました。"},
+      "en": {"title": "US jobless claims come in below forecast; November retail sales flat", "summary": "Initial jobless claims were 181,000 in the week reported December 17, below the 194,000 expected. November retail sales were flat. Housing starts, building permits and the Philly Fed survey also came in below forecasts."}
+    },
+    {
+      "sources": [
+        {"name": "TMGM Morning Brief", "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-17"},
+        {"name": "EverHint", "url": "https://www.everhint.com/global-economy-news-december-18-2026-friday-evening-last-24-hours-pacific-time/"}
+      ],
+      "zh": {"title": "歐洲央行升息至2.75%，為本輪加息第三次", "summary": "歐洲央行12月17日將存款便利利率由2.50%上調至2.75%，於12月23日生效，為2026年第三次加息。歐洲央行表示，自3月以來的能源衝擊“比預期更持久”，並與伊朗戰爭及荷莫茲海峽航運受阻有關。工作人員預測2026年與2027年通膨率均為3.1%。"},
+      "ja": {"title": "ECBが預金ファシリティ金利を2.75%に引き上げ", "summary": "欧州中央銀行は12月17日、預金ファシリティ金利を2.50%から2.75%に0.25%引き上げました。適用は12月23日からで、2026年に入って3回目の利上げです。ECBは、3月から続くエネルギーショックが「より長く続いている」と説明しました。スタッフ予測では、2026年と2027年の総合インフレ率はいずれも3.1%とされています。"},
+      "en": {"title": "ECB raises deposit rate to 2.75%, its third hike of 2026", "summary": "The ECB raised its deposit facility rate from 2.50% to 2.75% on December 17, effective December 23. The ECB said the energy shock that began in March has proved more persistent, linking it to the Iran war and shipping disruption through the Strait of Hormuz. Staff expect inflation to average 3.1% in both 2026 and 2027."}
+    },
+    {
+      "sources": [
+        {"name": "TMGM Morning Brief", "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-17"}
+      ],
+      "zh": {"title": "英國央行按兵不動，挪威央行上調利率路徑預測", "summary": "英格蘭銀行以5比4的投票結果維持基準利率於4.00%，市場原本預期升至4.25%。英鎊兌美元跌至1.27上方，為2025年4月以來最弱水準。挪威央行維持利率於4.50%，但上調了未來利率路徑預測。"},
+      "ja": {"title": "BOEは金利据え置き、ノルウェー中銀は利上げ経路を上方修正", "summary": "イングランド銀行は5対4の僅差で政策金利を4.00%に据え置きました。市場は4.25%への利上げを予想していました。ポンドは対ドルで1.27ドル超まで下落し、2025年4月以来の安値水準となりました。ノルゲ銀行は4.50%を据え置いた一方、将来の金利経路の見通しを引き上げました。"},
+      "en": {"title": "Bank of England holds at 4.00% in a 5-4 vote; Norges Bank lifts rate path", "summary": "The Bank of England kept Bank Rate at 4.00% on a 5-4 vote, against expectations of a rise to 4.25%, and sterling fell to just above $1.27, its weakest since April 2025. Norges Bank held at 4.50% but raised its projected rate path."}
+    },
+    {
+      "sources": [
+        {"name": "Sharetrader", "url": "https://sharetrader.com.au/news/2026-12-19-oil-and-lithium-rebound-as-gold-iron-ore-and-natural-gas-slide-the-week-in-commodities"}
+      ],
+      "zh": {"title": "本週油價上漲、金價連續第二週下跌", "summary": "布蘭特原油報88.23美元/桶，本週上漲3.46美元（4.1%），結束兩週下跌；WTI原油報81.05美元/桶，上漲5.0%。黃金報3,675.10美元/盎司，本週下跌1.8%，為連續第二週下跌，也是自11月底以來最低的週收盤價。天然氣下跌10.1%。來源未說明油價與金價變動的具體原因。"},
+      "ja": {"title": "今週の原油は上昇、金は2週連続で下落", "summary": "ブレント原油は週間で3.46ドル（4.1%）高の1バレル88.23ドル、WTIは5.0%高の81.05ドルとなりました。2週連続の下落から反発しています。金は1オンス3,675.10ドルで、週間1.8%安と2週連続の下落です。11月下旬以来の安値での週末終値です。天然ガスは10.1%安でした。"},
+      "en": {"title": "Oil rebounds on the week as gold posts a second weekly loss", "summary": "Brent rose $3.46 (4.1%) on the week to $88.23 a barrel, snapping a two-week slide, and WTI gained 5.0% to $81.05. Gold fell 1.8% to $3,675.10 an ounce, its second straight weekly loss and lowest weekly close since late November. Natural gas fell 10.1%. The source does not state the cause of the oil or gold moves."}
+    },
+    {
+      "sources": [
+        {"name": "TMGM Morning Brief", "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-17"},
+        {"name": "EverHint", "url": "https://www.everhint.com/global-economy-news-december-18-2026-friday-evening-last-24-hours-pacific-time/"}
+      ],
+      "zh": {"title": "日圓兌美元徘徊在160關口，美元走強", "summary": "12月18日亞洲時段，美元兌日圓下跌0.4%至160.90附近，此前曾觸及161.00至161.30區間。美元指數接近105.90，連續第二日下跌。來源指出，日圓在日本央行升息後一度走強，但本週仍錄得週線跌幅。美元指數本輪走勢為2023年以來最強。"},
+      "ja": {"title": "ドル円は160円台、日銀利上げ後も円安傾向", "summary": "12月18日のアジア時間に、ドル円は0.4%安の160.90付近まで下落しました。それまでは161.00〜161.30の水準で推移していました。日銀の利上げ後に円は一時買われましたが、週間では下落となる見込みと報じられています。ドル指数は2023年以来の好調な局面にあるとされています。"},
+      "en": {"title": "Yen hovers near 161 per dollar as the dollar stays strong", "summary": "In the Asian session on December 18, USD/JPY fell 0.4% to near 160.90 after recovering to about 161.30. The dollar index was near 105.90, a second straight daily decline. The yen strengthened briefly after the BOJ hike but was headed for a weekly loss, while the dollar was on its best run since 2023, according to the sources."}
+    },
+    {
+      "sources": [
+        {"name": "EverHint", "url": "https://www.everhint.com/global-economy-news-december-18-2026-friday-evening-last-24-hours-pacific-time/"},
+        {"name": "TMGM Morning Brief", "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-17"}
+      ],
+      "zh": {"title": "中國政策會議：2027年將採取更積極的財政政策", "summary": "中央經濟工作會議建議2027年採取更加積極有效的財政政策，並保留進一步適度貨幣寬鬆的空間。來源指出，2026年財政支出的執行不及預期，儘管赤字率目標為GDP的4%。市場預計中國人民銀行12月21日（週一）將維持基準利率不變，為連續第19個月維持。"},
+      "ja": {"title": "中国の中央経済工作会議、2027年は財政をより積極化へ", "summary": "中央経済工作会議は2027年に向けて、より積極的で効果的な財政政策を求め、緩やかな追加金融緩和の余地も残しました。2026年は赤字率目標が対GDP比4%だったものの、財政支出の執行は不十分だったとされています。人民銀行は月曜日に政策金利を据え置く見通しで、19カ月連続の据え置きとなる見込みです。"},
+      "en": {"title": "China's economic work conference calls for a more active fiscal policy in 2027", "summary": "China's Central Economic Work Conference urged a more proactive and effective fiscal policy for 2027 and kept modest further monetary easing on the table. The source says 2026 fiscal delivery fell short despite a 4%-of-GDP deficit target. The PBOC is expected to hold benchmark rates on Monday, which would be the 19th consecutive month of unchanged rates."}
+    },
+    {
+      "sources": [
+        {"name": "EverHint", "url": "https://www.everhint.com/global-economy-news-december-18-2026-friday-evening-last-24-hours-pacific-time/"}
+      ],
+      "zh": {"title": "哥倫比亞意外升息至12.5%，俄羅斯維持利率14%", "summary": "哥倫比亞央行出人意料地將基準利率上調至12.5%。俄羅斯央行維持關鍵利率於14%，並警告未來可能加息，理由是無人機襲擊推高國內物價。"},
+      "ja": {"title": "コロンビアが予想外の利上げ、ロシアは14%で据え置き", "summary": "コロンビア中央銀行は予想に反して政策金利を12.5%に引き上げました。ロシア中央銀行は主要金利を14%に据え置き、無人機攻撃による国内物価の上昇を理由に、今後の利上げに言及しました。"},
+      "en": {"title": "Colombia unexpectedly hikes to 12.5%; Russia holds at 14%", "summary": "Colombia's central bank unexpectedly raised its benchmark rate to 12.5%. Russia held its key rate at 14% and warned of future hikes, citing drone attacks pushing up domestic prices."}
+    },
+    {
+      "sources": [
+        {"name": "EverHint", "url": "https://www.everhint.com/global-economy-news-december-18-2026-friday-evening-last-24-hours-pacific-time/"}
+      ],
+      "zh": {"title": "美加關稅協議接近，美韓貿易談判施壓", "summary": "加拿大總理卡尼表示，減免美國關稅的協議已接近達成。另據報導，美國總統特朗普威脅，若與韓國未能達成貿易協議，將撤出駐韓美軍。"},
+      "ja": {"title": "米加の関税協議は「近い」、米韓の貿易交渉に圧力", "summary": "カナダのカーニー首相は、米国の関税を引き下げる合意が近いと述べました。一方、トランプ大統領は、韓国との貿易協定が成立しなければ在韓米軍を撤退させる可能性に言及したと報じられています。"},
+      "en": {"title": "US-Canada tariff deal said to be close; Trump presses South Korea", "summary": "Canadian PM Mark Carney said a deal to reduce US tariffs is close. Separately, President Trump reportedly threatened to withdraw US troops from South Korea if a trade agreement is not reached."}
+    }
+  ]
+}
