@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"}],
+      "zh": {"title": "美股三大指數周一收高，標普500連漲四日", "summary": "12月21日（周一），道瓊工業指數收於49,799.83點，上漲0.45%；標普500指數收於7,349.16點，上漲0.66%；納斯達克綜合指數收於25,017.28點，上漲0.52%。標普500連續四個交易日上漲，為10月初以來最長連漲，指數已回到歷史高點下方約6%以內。報道將漲勢歸因於與AI相關的個股重新走強。"},
+      "ja": {"title": "米株三指数が続伸、S&P500は4日連続高", "summary": "12月21日（月）の終値は、ダウ工業株30種平均が49,799.83ドル（前日比＋0.45%）、S&P500種株価指数が7,349.16（＋0.66%）、ナスダック総合指数が25,017.28（＋0.52%）でした。S&P500は4営業日連続の上昇で、10月初め以来の最長連騰です。報道ではAI関連株の持ち直しが主な要因とされています。"},
+      "en": {"title": "US stocks edge higher; S&P 500 posts fourth straight gain", "summary": "The Dow closed at 49,799.83 (+0.45%), the S&P 500 at 7,349.16 (+0.66%) and the Nasdaq Composite at 25,017.28 (+0.52%) on Monday, December 21. The S&P 500's four-session winning streak was its longest since early October, and the index is now within about 6% of its record high. Yahoo Finance attributed the gains to renewed strength in AI-linked stocks."}
+    },
+    {
+      "sources": [{"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"}],
+      "zh": {"title": "Alphabet 因新AI模型Gemini發布盤中上漲約2.8%", "summary": "12月21日盤中，Alphabet（GOOGL）股價上漲約2.8%。市場反應其新AI模型的推出，報道稱該模型承諾以更低成本提供更好的性能。以上為盤中數據，與收盤價可能有出入。"},
+      "ja": {"title": "アルファベット、新AIモデル発表を受け上昇", "summary": "12月21日の取引中盤、アルファベット（GOOGL）は約2.8%高となりました。新しいAIモデル「Gemini」の発表が買い材料とされ、性能向上と低コスト化が見込まれると報じられています。数値は盤中のもので、終値とは異なる可能性があります。"},
+      "en": {"title": "Alphabet rises on new Gemini AI model", "summary": "Alphabet (GOOGL) was up about 2.8% in midday trading on December 21 after the debut of a new Gemini AI model, which is promoted as offering better performance at lower cost. These are intraday figures and may differ from the close."}
+    },
+    {
+      "sources": [{"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"}],
+      "zh": {"title": "Anthropic 首日納入納斯達克100指數，股價盤中下跌約8%", "summary": "Anthropic 周一首次以納斯達克100指數成分股身份交易，盤中一度下跌逾9%，之後跌幅約8%。報道將下跌與該公司宣布的限制使用最先進AI模型的計劃聯繫起來。以上為盤中數據。"},
+      "ja": {"title": "Anthropic、ナスダック100採用初日に約8%安", "summary": "Anthropicは12月21日、ナスダック100指数の構成銘柄として初めて取引され、取引中盤で約8%下落、一時は9%を超えて下げました。報道は、同社が最先端AIモデルの利用を制限する計画を発表したことを下落の背景としています。数値は盤中のものです。"},
+      "en": {"title": "Anthropic shares fall about 8% in first Nasdaq-100 session", "summary": "Anthropic traded for the first time as a Nasdaq-100 member on December 21, falling about 8% in midday trading after dropping more than 9% at one point. The report links the decline to the company's announced plan to restrict use of its most advanced AI models. These are intraday figures."}
+    },
+    {
+      "sources": [{"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"}],
+      "zh": {"title": "Vistra 與亞馬遜合作大漲，Cars.com 因Capital One收購案飆升", "summary": "12月21日盤中，Vistra（VST）股價上漲約6.7%，原因是其與亞馬遜達成能源合作。Cars.com（CARS）股價上漲約32%，Capital One同意以現金方式收購該公司，交易預計2027年第一季完成。以上為盤中數據。"},
+      "ja": {"title": "ビストラがアマゾンとの提携で急伸、カーズ・ドットコムは買収発表で約32%高", "summary": "12月21日の取引中盤、ビストラ（VST）は約6.7%高となりました。アマゾンとのエネルギー分野での提携が材料とされています。カーズ・ドットコム（CARS）は約32%高で、キャピタル・ワンが現金での買収に合意したことが背景です。取引は2027年第1四半期に完了する見通しです。"},
+      "en": {"title": "Vistra jumps on Amazon energy deal; Cars.com soars on Capital One buyout", "summary": "Vistra (VST) rose about 6.7% in midday trading on December 21 on an energy partnership with Amazon. Cars.com (CARS) gained about 32% after Capital One agreed to acquire it in an all-cash deal expected to close in the first quarter of 2027. These are intraday figures."}
+    },
+    {
+      "sources": [{"name": "財経新聞", "url": "https://www.zaikei.co.jp/article/20261221/883481.html"}],
+      "zh": {"title": "日經225指數收於61,438.76點，12個交易日來首次站上6.1萬點", "summary": "12月21日東京股市，日經225指數收於61,438.76點，上漲956.41點（以點數推算約上漲1.6%）。這是連續第三個交易日上漲，也是12個交易日來首次收在61,000點以上。當日成交量約23.5億股。"},
+      "ja": {"title": "日経平均、12営業日ぶりに61,000円台を回復", "summary": "12月21日の東京株式市場で日経平均株価は前日比956.41円高の61,438.76円で取引を終えました。3営業日続伸で、12営業日ぶりに61,000円台を回復しています。出来高は約23億5000万株でした。上昇率は報道の数値から算出した約1.6%です。"},
+      "en": {"title": "Nikkei 225 closes above 61,000 for first time in 12 sessions", "summary": "The Nikkei 225 closed at 61,438.76 on December 21, up 956.41 points (about 1.6%, calculated from the point change). It was the third straight daily gain and the first close above 61,000 in 12 sessions. Volume was about 2.35 billion shares."}
+    },
+    {
+      "sources": [{"name": "財経新聞", "url": "https://www.zaikei.co.jp/article/20261221/883470.html"}, {"name": "財経新聞", "url": "https://www.zaikei.co.jp/article/20261221/883481.html"}],
+      "zh": {"title": "軟銀集團領漲日股，東京威力科創與Kioxia下跌", "summary": "軟銀集團是12月21日推動日經指數上漲的最大因素，股價大漲並連續第四日上升。Advantest、迅銷（Fast Retailing）與發那科也走強，東京威力科創與Kioxia則下跌。報道對軟銀上漲原因的說法不一，有的提到OpenAI的估值預期，有的提到Anthropic美股股價上升。"},
+      "ja": {"title": "ソフトバンクGが相場をけん引、東京エレクトロンとキオクシアは下落", "summary": "12月21日の東京市場では、ソフトバンクグループが日経平均の上昇を最も強く支えました。株価は大きく上昇し、4日続伸となりました。アドバンテスト、ファーストリテイリング、ファナックも上昇しました。一方、東京エレクトロンとキオクシアは下落しました。報道は軟銀上昇の理由について、OpenAIの評価額への期待とAnthropic株の上昇を挙げており、説明は一致していません。"},
+      "en": {"title": "SoftBank Group leads Tokyo gains; Tokyo Electron and Kioxia fall", "summary": "SoftBank Group was the biggest driver of the Nikkei's gain on December 21, rising sharply for a fourth straight session. Advantest, Fast Retailing and Fanuc also advanced, while Tokyo Electron and Kioxia fell. Reports differ on the cause of SoftBank's rise, citing expectations around OpenAI's valuation and gains in Anthropic's US shares."}
+    },
+    {
+      "sources": [{"name": "Investinglive", "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"}, {"name": "財経新聞", "url": "https://www.zaikei.co.jp/article/20261221/883470.html"}],
+      "zh": {"title": "美元兌日圓徘徊在161附近，接近7月以來最弱水平", "summary": "日本央行12月18日加息後，日圓仍然疲弱，美元兌日圓在161上下徘徊，接近今年7月以來的最弱水平。報道指出，美國聯邦基金利率維持在4.00%至4.25%的較高水平，支撐美元。日圓走弱有利於汽車等出口企業。"},
+      "ja": {"title": "ドル円は161円台、7月以来の円安水準に接近", "summary": "日本銀行が12月18日に利上げした後も、円は弱含みです。ドル円は161円台で推移し、7月以来の円安水準に近づいています。報道では、米国の政策金利が4.00%から4.25%と高水準で、ドルを支えていると指摘されています。円安は自動車など輸出企業にとって追い風となります。"},
+      "en": {"title": "Dollar holds near 161 yen, close to weakest level since July", "summary": "The yen stayed weak after the Bank of Japan's rate hike on December 18, with the dollar trading near 161 yen, close to its weakest level since July. The report says high US rates of 4.00% to 4.25% keep the dollar attractive. A weaker yen supports exporters such as automakers."}
+    },
+    {
+      "sources": [{"name": "日本銀行（短観 2026年12月調査）", "url": "https://www.boj.or.jp/statistics/tk/gaiyo/2026/tka2612.pdf"}],
+      "zh": {"title": "日本12月短觀：大型製造業景氣判斷指數升至+27", "summary": "日本銀行12月短觀顯示，大型製造業業況判斷指數為+27，高於市場預測的+26，也高於上一次的+24，連續改善。報道稱，大型非製造業的指數為+36，同樣高於預期。"},
+      "ja": {"title": "日銀短観12月、大企業製造業は+27に改善", "summary": "日本銀行の12月短観によりますと、大企業製造業の業況判断DIは＋27となり、市場予想の＋26や前回の＋24を上回りました。大企業非製造業は＋36で、こちらも予想を上回りました。製造業は改善が続いています。"},
+      "en": {"title": "BOJ December Tankan: large manufacturers' sentiment rises to +27", "summary": "The Bank of Japan's December Tankan showed large manufacturers' business conditions index at +27, above the +26 forecast and up from +24. Large non-manufacturers came in at +36, also above expectations."}
+    },
+    {
+      "sources": [{"name": "Federal Reserve", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"}, {"name": "Saxo", "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"}],
+      "zh": {"title": "美聯儲12月加息25個基點，聯邦基金利率目標區間升至4.00%至4.25%", "summary": "聯邦公開市場委員會（FOMC）12月9日以12票對0票通過加息25個基點，目標區間升至4.00%至4.25%，沒有反對票。聲明稱，此次行動將有助於通脹及時回落至2%的目標。Saxo指出，美聯儲的利率預測顯示2027年還會再加息兩次，每次25個基點。"},
+      "ja": {"title": "FRB、12月に0.25%利上げ、政策金利誘導目標は4.00〜4.25%に", "summary": "FOMCは12月9日、12対0の全会一致で0.25%ポイントの利上げを決定し、政策金利の誘導目標レンジを4.00%から4.25%としました。声明は、今回の措置がインフレの2%目標への早期回帰を支えるとしています。Saxoは、FRBの見通しでは2027年にさらに0.25%ポイントの利上げが2回示されていると指摘しています。"},
+      "en": {"title": "Fed raises rates 25 bps to 4.00%–4.25% in December", "summary": "The FOMC voted 12-0 on December 9 to raise the federal funds target range by a quarter point to 4.00%–4.25%, with no dissents. The statement says the action will help support a timely return of inflation to the Committee's 2% goal. Saxo notes that the Fed's projections signal two more quarter-point hikes in 2027."}
+    },
+    {
+      "sources": [{"name": "Investinglive", "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"}],
+      "zh": {"title": "日本央行12月加息至1.5%，為31年來最高水平", "summary": "日本銀行12月18日以7比2的投票結果加息25個基點，政策利率升至1.5%，是今年第三次加息，也是31年來的最高水平。兩名委員主張維持利率不變。央行表示今後還會加息，但沒有給出時間表，並警告基礎通脹率可能超過2%的目標。"},
+      "ja": {"title": "日銀、12月に利上げ、政策金利1.5%は31年ぶりの高水準", "summary": "日本銀行は12月18日、7対2の賛成多数で0.25%ポイントの利上げを決め、政策金利を1.5%としました。今年3回目の利上げで、31年ぶりの高水準です。反対した2人の政策委員は据え置きを主張しました。日銀は今後も利上げを続ける方針を示したものの、時期は明示せず、基調的な物価上昇率が2%を上回る可能性にも言及しました。"},
+      "en": {"title": "BOJ raises rates to 1.5%, highest in 31 years", "summary": "The Bank of Japan raised its policy rate by 0.25 percentage point to 1.5% on December 18 in a 7-2 vote, the third hike of 2026 and the highest level in 31 years. Two board members voted to hold. The bank said further increases will follow without giving a timetable and warned underlying inflation could rise above its 2% target."}
+    },
+    {
+      "sources": [{"name": "Investinglive", "url": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/"}],
+      "zh": {"title": "歐洲央行12月加息25個基點，存款利率升至2.75%", "summary": "歐洲央行12月17日加息25個基點，存款便利利率由2.50%升至2.75%，主要再融資利率升至2.90%。央行稱，自3月開始的能源衝擊比預期更持久，短期內將推高通脹。央行的預測顯示，2026年整體通脹率為3.1%。加息前市場已預計到2027年6月前約加息48個基點，決定後又增加約23個基點。"},
+      "ja": {"title": "ECB、12月に0.25%利上げ、預金ファシリティ金利は2.75%に", "summary": "欧州中央銀行は12月17日に0.25%ポイントの利上げを決め、預金ファシリティ金利を2.50%から2.75%に、主要リファイナンス金利を2.90%に引き上げました。ECBは、3月から続くエネルギーショックが予想より長引いており、短期的な物価上昇要因になると説明しました。2026年の総合インフレ率の見通しは3.1%です。"},
+      "en": {"title": "ECB raises rates 25 bps; deposit rate rises to 2.75%", "summary": "The European Central Bank raised rates by 25 basis points on December 17, lifting the deposit facility rate to 2.75% and the main refinancing rate to 2.90%. It said the energy shock that began in March has proved more persistent, pushing up near-term inflation. Its staff projected 3.1% headline inflation for 2026, and markets priced in about 23 more basis points of hikes through June 2027 after the decision."}
+    },
+    {
+      "sources": [{"name": "Upstox", "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"}],
+      "zh": {"title": "美國11月CPI同比上漲3.7%，核心CPI為2.9%", "summary": "美國11月消費者物價指數（CPI）同比上漲3.7%，符合市場預期；核心CPI同比上漲2.9%。Upstox指出，通脹仍具黏性，加上美元強勢，對金銀價格構成壓力。"},
+      "ja": {"title": "米11月CPIは前年比3.7%上昇、コアCPIは2.9%", "summary": "米国の11月消費者物価指数（CPI）は前年同月比3.7%上昇し、市場予想と一致しました。食品とエネルギーを除くコアCPIは2.9%の上昇です。Upstoxは、物価上昇の粘り強さとドル高が金・銀価格の重荷になっていると指摘しています。"},
+      "en": {"title": "US November CPI rises 3.7% year on year; core at 2.9%", "summary": "US consumer prices rose 3.7% year on year in November, in line with expectations, while core CPI rose 2.9%. Upstox says sticky inflation and a strong dollar weighed on gold and silver prices in the week to December 11."}
+    },
+    {
+      "sources": [{"name": "EnergyConnects", "url": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks/"}],
+      "zh": {"title": "布蘭特原油逼近84美元，接近四個月低點", "summary": "12月中旬，布蘭特原油下跌至約84美元/桶，WTI約77美元/桶，接近四個月低點。布蘭特自10月底以來已下跌超過兩成。銀行與國際能源署（IEA）預測明年供應過剩，但霍爾木茲海峽附近的油輪遇襲事件仍可能引發價格急升。"},
+      "ja": {"title": "原油、ブレント約84ドルで4カ月ぶりの安値圏", "summary": "12月中旬、北海ブレントは1バレル約84ドル、WTIは約77ドルまで下落し、約4カ月ぶりの安値圏となりました。ブレントは10月末から2割以上下げています。大手銀行とIEAは来年の供給過剰を見込んでいます。ただし、ホルムズ海峡付近ではタンカーへの攻撃が続いており、価格が急騰する可能性も指摘されています。"},
+      "en": {"title": "Brent near $84, close to four-month low on supply glut", "summary": "Brent fell toward $84 a barrel in mid-December and WTI to around $77, near four-month lows. Brent has dropped more than a fifth since late October. Banks and the IEA forecast oversupply next year, though attacks on tankers near the Strait of Hormuz could still trigger price spikes."}
+    },
+    {
+      "sources": [{"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"}],
+      "zh": {"title": "現貨黃金跌至3,619美元，10年期美債殖利率升至約5.02%", "summary": "12月21日盤中，現貨黃金報3,619.40美元/盎司，下跌0.91%。同一時間，10年期美國國債殖利率上升約4個基點至約5.02%。以上為盤中數據。"},
+      "ja": {"title": "金、取引中盤で3,619ドル台へ下落、米10年債利回りは約5.02%", "summary": "12月21日の取引中盤、現物金は1オンス3,619.40ドルで、0.91%安となりました。同じ時間帯に、米10年国債利回りは約4ベーシスポイント上昇し約5.02%でした。数値は盤中のものです。"},
+      "en": {"title": "Gold slips to about $3,619; 10-year Treasury yield near 5.02%", "summary": "Spot gold was quoted at $3,619.40 an ounce, down 0.91%, in midday trading on December 21. The 10-year US Treasury yield rose about 4 basis points to roughly 5.02% over the same period. These are intraday figures."}
+    },
+    {
+      "sources": [{"name": "Saxo", "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"}],
+      "zh": {"title": "彭博美元指數升至20個月高點，成為大宗商品的主要壓力", "summary": "彭博美元指數已升至20個月來的最高水平，四個月內累計上漲約5%。Saxo的分析師認為，美元強勢是大宗商品（尤其是金屬）的主要壓力，2027年的關鍵問題是美元能否見頂。Deutsche Bank警告，若對AI繁榮的信心動搖，美元可能迅速下跌。"},
+      "ja": {"title": "ドル指数が20カ月ぶりの高値、商品相場の重荷に", "summary": "ブルームバーグ・ドル指数は20カ月ぶりの高水準に達し、4カ月で約5%上昇しました。Saxoは、ドル高が特に金属など商品相場の主な圧迫要因になっていると分析しています。Deutsche Bankは、AIブームへの信頼が揺らげばドルが急落する可能性があると警告しています。"},
+      "en": {"title": "Dollar index hits 20-month high, weighing on commodities", "summary": "The Bloomberg dollar index reached its highest level in 20 months, up about 5% over four months. Saxo says dollar strength is the main headwind for commodities, especially metals, and that the key question for 2027 is whether the dollar peaks. Deutsche Bank warned the dollar could fall quickly if confidence in the AI boom fails."}
+    },
+    {
+      "sources": [{"name": "Investinglive", "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"}, {"name": "国家统计局", "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html"}],
+      "zh": {"title": "中國11月經濟數據全面遜於預期，房地產投資降22.1%", "summary": "國家統計局12月15日公布，11月規模以上工業增加值同比增長4.6%，低於預期的5.0%；社會消費品零售總額同比增長0.5%，低於預期的0.7%。1至11月固定資產投資同比下降8.9%，房地產開發投資下降22.1%。城鎮調查失業率為5.1%，與預期一致。"},
+      "ja": {"title": "中国11月の経済指標は総じて予想下振れ、不動産投資は22.1%減", "summary": "中国国家統計局が12月15日に発表した11月の鉱工業生産は前年同月比4.6%増で、予想の5.0%を下回りました。小売売上高は0.5%増で、予想の0.7%を下回りました。1〜11月の固定資産投資は8.9%減、不動産開発投資は22.1%減でした。都市部調査失業率は5.1%で予想どおりでした。"},
+      "en": {"title": "China's November data miss across the board; property investment down 22.1%", "summary": "China's National Bureau of Statistics reported on December 15 that November industrial output rose 4.6% year on year, below the 5.0% expected, and retail sales rose 0.5%, below the 0.7% expected. Fixed-asset investment fell 8.9% in January to November, and property investment fell 22.1%. The urban surveyed unemployment rate held at 5.1%."}
+    },
+    {
+      "sources": [{"name": "Bloomberg Tax", "url": "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"}, {"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"}],
+      "zh": {"title": "美國參議院通過收緊對華AI晶片出口的法案，現送交眾議院", "summary": "美國國會正推動收緊對中國的AI晶片出口限制，相關措施包括AI Overwatch Act、Chip Security Act和Match Act，目標是英偉達的AI晶片及荷蘭ASML的半導體設備對華銷售。參議院已通過相關法案，現送交眾議院。12月21日英偉達股價盤中基本持平，報道認為此舉可能影響AI與晶片製造企業。"},
+      "ja": {"title": "米上院、対中AIチップ輸出規制を強化する法案を可決、下院へ", "summary": "米議会は対中国のAIチップ輸出規制を強める動きを進めています。対象には、エヌビディアのAIチップやオランダASMLの半導体製造装置の中国向け販売を巡る措置が含まれ、AI Overwatch Act、Chip Security Act、Match Actが盛り込まれています。上院で可決された法案は下院に送られました。12月21日のエヌビディア株は取引中盤でほぼ横ばいでした。"},
+      "en": {"title": "Senate passes bill tightening AI chip export curbs to China; House next", "summary": "US lawmakers are moving to tighten limits on AI chip sales to China, covering measures such as the AI Overwatch Act, Chip Security Act and Match Act, which target Nvidia AI chips and ASML chipmaking equipment. The Senate has approved the bill, which now heads to the House. Nvidia was roughly flat in midday trading on December 21, though the report says the measures could weigh on AI and chipmaking firms."}
+    }
+  ]
+}
