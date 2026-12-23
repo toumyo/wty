@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "sources": [{"name": "AP via ABC News", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}],
+      "zh": {"title": "美股三大指数周三收涨，科技股反弹", "summary": "12月23日，标普500指数上涨0.8%至7,378.44点，道琼斯工业平均指数上涨0.7%至50,106.46点，纳斯达克综合指数上涨1.1%至25,028.96点。辉达（Nvidia）在前一日大跌后反弹，带动芯片股走强；油价回落也推动航空股上涨。"},
+      "ja": {"title": "米主要3指数が反発、半導体株が買い戻される", "summary": "12月23日の米株式市場で、S&P500は0.8%高の7,378.44、ダウ工業株30種平均は0.7%高の50,106.46、ナスダック総合指数は1.1%高の25,028.96で終えました。前日に大幅安となったエヌビディアが買い戻され、半導体株を押し上げました。原油価格の下落を受けて航空株も上昇しました。"},
+      "en": {"title": "US stocks rebound on Wednesday as chip shares recover", "summary": "On December 23, the S&P 500 rose 0.8% to 7,378.44, the Dow gained 0.7% to 50,106.46, and the Nasdaq Composite rose 1.1% to 25,028.96. Nvidia led a recovery in chip stocks after steep losses the day before, and easing oil prices lifted airline shares."}
+    },
+    {
+      "sources": [{"name": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"}],
+      "zh": {"title": "美国众议院通过芯片出口限制法案，美股连涨终结", "summary": "12月22日，美国众议院以331票对0票通过限制向美国对手（如中国）出口先进芯片及芯片制造设备的法案。费城半导体指数下跌4.6%，纳斯达克综合指数下跌1.08%，结束四日连涨。韩国KOSPI与台湾加权指数隔夜均下跌2.2%。"},
+      "ja": {"title": "米下院が対中半導体輸出規制法案を可決、米株は4日続伸が終了", "summary": "12月22日、米下院は中国など米国の競合国への先端半導体および製造装置の輸出を制限する法案を331対0で可決しました。フィラデルフィア半導体株指数は4.6%下落し、ナスダック総合指数は1.08%安となって4日続いた上昇が止まりました。韓国KOSPIと台湾加権指数もそれぞれ2.2%下落しました。"},
+      "en": {"title": "House passes chip export curbs bill; Wall Street's winning streak ends", "summary": "On December 22, the US House passed 331-0 a bill to restrict exports of advanced microchips and chipmaking equipment to US adversaries such as China. The PHLX semiconductor index fell 4.6% and the Nasdaq Composite lost 1.08%, ending a four-day winning streak. South Korea's KOSPI and Taiwan's Taiex each fell 2.2% overnight."}
+    },
+    {
+      "sources": [{"name": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"}],
+      "zh": {"title": "标普将辉达信用评级下调至AA-，展望负面", "summary": "标普全球评级在12月22日将辉达长期信用评级由AA下调至AA-，展望为负面。理由包括治理与内部控制问题，以及可能的出口管制违规行为正在调查中。标普表示，公司基本面依然强劲。当日辉达股价下跌4.6%至134.93美元。"},
+      "ja": {"title": "S&P、エヌビディアの長期格付けをAA-に引き下げ", "summary": "S&Pグローバル・レーティングは12月22日、エヌビディアの長期信用格付けをAAからAA-に引き下げ、見通しを「ネガティブ」としました。ガバナンスと内部統制の問題、および輸出規制違反の可能性に関する調査が理由とされています。S&Pは同社の基礎的な業績は引き続き堅調だとしています。同日の株価は4.6%安の134.93ドルでした。"},
+      "en": {"title": "S&P cuts Nvidia's rating to AA- with negative outlook", "summary": "S&P Global Ratings on December 22 lowered Nvidia's long-term rating from AA to AA-, with a negative outlook. It cited governance and internal-control concerns and possible export-control violations under investigation, while saying the company's fundamentals remain strong. Nvidia shares fell 4.6% to $134.93 that day."}
+    },
+    {
+      "sources": [{"name": "Khaleej Times (Reuters)", "url": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"}],
+      "zh": {"title": "金价跌至近三周低点，加息预期推高收益率", "summary": "12月21日，现货黄金下跌0.9%至每盎司3,625.57美元，盘中一度触及3,612.89美元，为12月2日以来最低。金价今年已下跌逾15%，若维持现状将是2013年以来最大的年度跌幅。10年期美债收益率升至接近两周高点的5%上方，美联储1月加息的市场定价为85%。"},
+      "ja": {"title": "金が約3週間ぶりの安値、利上げ観測で利回り上昇", "summary": "12月21日、スポット金は0.9%安の1オンス3,625.57ドルとなり、一時3,612.89ドルと12月2日以来の安値を付けました。今年の下落率は15%を超え、このままなら2013年以来の年間最大の下げとなる見通しです。10年物米国債利回りは約2週間ぶりの高水準となる5%超に上昇し、CMEのFedWatchによると1月の利上げ確率は85%と織り込まれています。"},
+      "en": {"title": "Gold slips to near three-week low as rate-hike bets lift yields", "summary": "On December 21, spot gold fell 0.9% to $3,625.57 an ounce, after dipping to $3,612.89, its lowest since December 2. Gold is down more than 15% this year and on course for its biggest annual decline since 2013. The 10-year Treasury yield rose above 5%, near a two-week high, and CME FedWatch showed an 85% chance of a January Fed hike."}
+    },
+    {
+      "sources": [{"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}],
+      "zh": {"title": "美联储12月加息25个基点，并释放进一步加息信号", "summary": "美联储在12月会议上加息25个基点，并释放进一步加息的信号。市场预计1月再次加息，3月加息的押注也在增加。美联储对2027年的点阵图预测在加息两次与三次之间平分秋色。主席沃什（Kevin Warsh）未提交预测。"},
+      "ja": {"title": "FRB、12月会合で0.25%利上げ　さらなる引き締めを示唆", "summary": "FRBは12月会合で0.25%の利上げを決定し、さらなる利上げを示唆しました。市場は1月の追加利上げを織り込み、3月の3回目の利上げへの思惑も強まっています。2027年の政策金利見通しは2回と3回の利上げで分かれました。ウォッシュ議長は見通しを提出していません。"},
+      "en": {"title": "Fed raises rates 25 bp in December and signals more", "summary": "The Fed raised rates by a quarter point at its December meeting and signaled further hikes. Markets expect another increase in January, with growing bets on a third straight hike in March. Fed projections for 2027 were split evenly between two and three hikes, and Chair Kevin Warsh did not submit a projection."}
+    },
+    {
+      "sources": [{"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}],
+      "zh": {"title": "欧央行加息25个基点，2027年通胀预测上调", "summary": "欧洲央行加息25个基点，市场普遍预期。欧央行上调2027年通胀预测，但认为风险“更加平衡”。拉加德表示，能源冲击的持续时间和幅度超出预期，但二轮效应尚不明显。市场普遍认为2月连续加息的可能性较低。"},
+      "ja": {"title": "ECB、0.25%利上げ　2027年の物価見通しを上方修正", "summary": "ECBは25ベーシスポイントの利上げを実施し、市場の事前予想通りでした。2027年のインフレ見通しを引き上げましたが、リスクは「よりバランスが取れている」としています。ラガルド総裁はエネルギーショックが予想より大きく長引いていると述べつつ、二次的影響はあまり見られないとしました。"},
+      "en": {"title": "ECB raises rates 25 bp and lifts 2027 inflation forecast", "summary": "The ECB raised rates by 25 basis points, as widely expected, and raised its 2027 inflation forecast while calling the risks more balanced. Lagarde said the energy shock has been higher and longer than expected but has shown few second-round effects. A back-to-back hike in February looks unlikely."}
+    },
+    {
+      "sources": [{"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}],
+      "zh": {"title": "日本央行加息至1.5%，为1995年以来最高", "summary": "日本央行将政策利率上调25个基点至1.5%，为1995年以来最高水平，并释放进一步加息的信号。植田和男总裁表示，日元再度走弱正在推高通胀，企业正将进口成本上涨转嫁给消费者。"},
+      "ja": {"title": "日銀、政策金利を1.5%に引き上げ　1995年以来の高水準", "summary": "日本銀行は政策金利を0.25%引き上げ1.5%としました。1995年以来の高水準で、さらなる利上げも示唆しています。植田総裁は円安の再燃が輸入コストの価格転嫁を通じて物価を押し上げていると述べました。"},
+      "en": {"title": "BOJ raises policy rate to 1.5%, highest since 1995", "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.5%, the highest since 1995, and signaled further increases. Governor Kazuo Ueda said the yen's renewed slide is stoking inflation as companies pass on higher import costs."}
+    },
+    {
+      "sources": [{"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}],
+      "zh": {"title": "英央行维持利率4%不变，5比4投票", "summary": "英格兰银行以5比4的投票结果维持利率在4%不变，但声明称2月可能加息。英央行将2027年通胀预测由5%下调至4%，并认为能源冲击的连带效应有限。英国与美国短期国债收益率差距达2025年2月以来最大。"},
+      "ja": {"title": "英中銀行、政策金利4%で据え置き　5対4の僅差", "summary": "イングランド銀行は5対4の投票で政策金利を4%に据え置きました。声明では2月の利上げの可能性に言及しています。2027年のインフレ見通しは5%から4%に引き下げられ、エネルギーショックの波及効果は限定的だとしています。"},
+      "en": {"title": "BoE holds rates at 4% in 5-4 vote", "summary": "The Bank of England held its rate at 4% in a 5-4 vote, though its statement said a February hike was possible. It cut its 2027 inflation forecast to 4% from 5% and saw limited evidence of knock-on effects from the energy shock."}
+    },
+    {
+      "sources": [{"name": "Xinhua", "url": "https://english.news.cn/20261223/03e0c1770e4c4438b46da11de2b5c10f/c.html"}, {"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40454950/japans-nikkei-falls-as-us-chip-stock-rout-hits-tech-shares"}],
+      "zh": {"title": "日经225指数收跌1.34%，东证指数收跌0.56%", "summary": "12月23日，日经225指数下跌816.97点（1.34%）收于60,196.63点，东证指数（TOPIX）下跌21.92点（0.56%）收于3,899.59点。日经指数连续第二个交易日下跌。市场担忧美国对半导体与人工智能相关的出口管制，且中东紧张局势推高原油价格，非科技股承压。"},
+      "ja": {"title": "日経平均は1.34%安の60,196.63円、TOPIXは0.56%安", "summary": "12月23日の東京株式市場で、日経平均株価は816.97円（1.34%）安の60,196.63円で終えました。TOPIXは21.92ポイント（0.56%）安の3,899.59で、日経平均は2日続落となりました。米国の半導体・AI関連輸出規制への懸念と、中東情勢を背景とした原油高が重しとなり、非テック株も売られました。"},
+      "en": {"title": "Nikkei 225 falls 1.34% to 60,196.63; TOPIX down 0.56%", "summary": "On December 23, the Nikkei 225 fell 816.97 points (1.34%) to 60,196.63, its second straight daily decline. TOPIX dropped 21.92 points (0.56%) to 3,899.59. Concerns over US export controls on chips and AI, along with rising crude prices amid Middle East tensions, weighed on the market, and non-tech shares came under selling pressure."}
+    },
+    {
+      "sources": [{"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40454950/japans-nikkei-falls-as-us-chip-stock-rout-hits-tech-shares"}],
+      "zh": {"title": "日本芯片股领跌，Advantest与东京电子承压，Kioxia逆势上涨", "summary": "12月23日上午，日本芯片相关股票因美国半导体股隔夜大跌而走弱。Lasertec下跌3.24%，Advantest下跌2.96%，BayCurrent下跌3.53%。Kioxia上涨2.30%，成为涨幅最大的个股之一。分析人士表示，美国众议院通过的芯片出口限制法案可能加剧中美关系紧张。"},
+      "ja": {"title": "半導体株が重荷、アドバンテストは下落、キオクシアは上昇", "summary": "12月23日午前の東京市場では、米半導体株の大幅安を受けて国内の半導体関連株が軟調でした。レーザーテックは3.24%安、アドバンテストは2.96%安、ベイカレントは3.53%安となりました。一方、キオクシアは2.30%高と上昇率の上位に入りました。野村証券のアナリストは、米下院が可決した対中輸出規制法案により米中関係が悪化するリスクが高まると指摘しています。"},
+      "en": {"title": "Japan chip stocks slide; Advantest drags, Kioxia gains", "summary": "On the morning of December 23, Japanese chip-related shares weakened after an overnight US chip selloff. Lasertec fell 3.24%, Advantest 2.96% and BayCurrent 3.53%, while Kioxia rose 2.30%. A Nomura analyst said the House-passed chip export bill raised the risk of worsening US-China relations."}
+    },
+    {
+      "sources": [{"name": "Nation Thailand (Reuters)", "url": "https://www.nationthailand.com/news/40074805"}, {"name": "Nation Thailand", "url": "https://nationthailand.com/news/world/40074861"}],
+      "zh": {"title": "油价因油轮遭袭击而走高，布伦特原油周涨6.2%", "summary": "中东海上油轮遭袭事件推动油价上涨。布伦特原油在截至12月18日的一周上涨6.2%，12月21日再涨0.6%，伊朗加剧油轮袭击是主要原因之一。市场对供应中断的担忧持续。"},
+      "ja": {"title": "タンカー攻撃で原油高、ブレントは週間6.2%上昇", "summary": "中東海域でのタンカー攻撃を受けて原油価格が上昇しました。ブレント原油は12月18日までの1週間で6.2%上昇し、12月21日にはイランによるタンカー攻撃の強化を背景にさらに0.6%高となりました。供給途絶への懸念が続いています。"},
+      "en": {"title": "Oil rises on tanker attacks; Brent up 6.2% on the week", "summary": "Attacks on tankers in the Middle East pushed oil prices higher. Brent rose 6.2% in the week to December 18 and gained a further 0.6% on December 21 as Iran stepped up tanker attacks. Supply-disruption concerns persisted."}
+    },
+    {
+      "sources": [{"name": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"}],
+      "zh": {"title": "布伦特原油12月22日收涨3.7%至93.90美元", "summary": "12月22日，布伦特原油结算价上涨3.7%至每桶93.90美元，WTI上涨3.55%至84.34美元，主要因油轮遭袭。10年期美债收益率约为5.01%，30年期约为5.41%。现货黄金当日下跌约0.6%至1%。"},
+      "ja": {"title": "ブレント原油が3.7%高の93.90ドル、米10年債利回りは約5.01%", "summary": "12月22日、ブレント原油は3.7%高の1バレル93.90ドルで決済し、WTIは3.55%高の84.34ドルとなりました。タンカー攻撃が背景です。米10年債利回りは約5.01%、30年債は約5.41%でした。スポット金は0.6%〜1%安の水準でした。"},
+      "en": {"title": "Brent settles up 3.7% at $93.90; US 10-year near 5.01%", "summary": "On December 22, Brent settled up 3.7% at $93.90 a barrel and WTI rose 3.55% to $84.34, driven by tanker attacks. The 10-year Treasury yield was about 5.01% and the 30-year about 5.41%. Spot gold fell roughly 0.6% to 1%."}
+    },
+    {
+      "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"}],
+      "zh": {"title": "日元接近干预触发点，美元兑日元逼近162", "summary": "12月16日，美元兑日元跌破162，日元连续下跌，接近今年7月触发联合干预的水平。今年7月，日美合计买入逾15万亿日元（约960亿美元）以支撑日元。日本财务大臣片山皋月表示将“果断行动”，但分析人士认为当局此次对市场的影响力已不如以往。"},
+      "ja": {"title": "円安が再び加速、ドル円は162円近辺　7月の協調介入水準に接近", "summary": "12月16日、ドル円相場は1ドル162円を下回る水準まで円安が進みました。今年7月には日米が合計15兆円超（約960億ドル）の円買い介入を行っています。片山財務相は「果断な対応」を示唆していますが、アナリストは当局の市場への影響力は以前より限定的だとみています。"},
+      "en": {"title": "Yen nears level that triggered joint intervention, dollar near 162", "summary": "On December 16, the dollar traded below 162 yen as the yen extended its slide, nearing the level that prompted coordinated intervention in July, when Japan and the US bought more than 15 trillion yen (about $96 billion). Finance Minister Satsuki Katayama promised decisive action, but analysts say authorities are less well positioned to move the market than before."}
+    },
+    {
+      "sources": [{"name": "The Star (Xinhua)", "url": "https://www.thestar.com.my/news/world/2026/12/19/overall-us-consumer-sentiment-stays-subdued-despite-dec-lift"}],
+      "zh": {"title": "美国12月密歇根消费者信心指数升至56.4，仍处低位", "summary": "密歇根大学12月终值消费者信心指数为56.4，高于11月的51.5，但信心仍然低迷。一年期通胀预期由11月的3.7%回落至3.5%，但仍高于2月能源冲突爆发前的3.4%。只有8%的受访者预计未来一年商业环境会好转。"},
+      "ja": {"title": "米ミシガン大学消費者態度指数、12月は56.4に上昇も低水準", "summary": "ミシガン大学の12月確報値の消費者態度指数は56.4で、11月の51.5から上昇しました。1年先の期待インフレ率は11月の3.7%から3.5%に低下しましたが、エネルギー紛争が始まる前の2月の3.4%を上回っています。今後1年の事業環境が良くなると予想する人は8%にとどまりました。"},
+      "en": {"title": "US consumer sentiment rises to 56.4 in December but stays low", "summary": "The University of Michigan's final December reading of consumer sentiment was 56.4, up from 51.5 in November but still subdued. Year-ahead inflation expectations eased to 3.5% from 3.7%, still above February's 3.4%, before the Iran conflict began. Only 8% of respondents expect business conditions to improve over the coming year."}
+    },
+    {
+      "sources": [{"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40454950/japans-nikkei-falls-as-us-chip-stock-rout-hits-tech-shares"}, {"name": "Ad-hoc-news", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-34-prozent-lower-at-60-196-63-on-chip-curbs/70697242"}],
+      "zh": {"title": "日经指数今年仍有约20%涨幅，但较6月历史高位仍有差距", "summary": "据路透社报道，日经225指数在12月23日早盘一度下跌0.89%至60,472点，仍在为2026年约20%的涨幅做准备，主要由科技股带动。日经指数距6月历史收盘高点72,366.34点仍有明显差距。日本央行会议纪要强调要将核心通胀稳定在2%附近。"},
+      "ja": {"title": "日経平均、年初来約20%高を維持　6月の史上最高値からは距離", "summary": "ロイターによると、日経平均は12月23日の午前に0.89%安の60,472まで下げ、2026年の上昇率は約20%となる見通しです。上昇はおもにハイテク株が牽引しました。ただし6月の終値の史上最高値72,366.34円には届いていません。日銀の金融政策決定会合の議事要旨は、コアインフレ率を2%近辺で安定させる重要性を強調しました。"},
+      "en": {"title": "Nikkei on track for ~20% gain in 2026, still well below June record", "summary": "According to Reuters, the Nikkei 225 fell 0.89% to 60,472 in morning trade on December 23, still on track for a gain of roughly 20% in 2026, driven mainly by tech shares. It remains well below its June record close of 72,366.34. BOJ meeting minutes stressed stabilizing core inflation near the 2% target."}
+    }
+  ]
+}
