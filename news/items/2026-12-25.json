@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "sources": [
+        {"name": "N Global News", "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"},
+        {"name": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"}
+      ],
+      "zh": {"title": "美股聖誕夜收高 道瓊升0.86%、標普500升0.71%", "summary": "道瓊工業指數上漲0.86%至50,539.15點，標普500指數上漲0.71%至7,430.92點，那斯達克綜合指數上漲0.63%至25,187.15點。因聖誕假期，市場於美東時間下午1點提前收盤，成交量約104.2億股，低於20個交易日平均的186億股。本週標普500指數上漲1.78%。"},
+      "ja": {"title": "米株、クリスマスイブは続伸　ダウ0.86％高・S&P500 0.71％高", "summary": "ダウ平均は0.86％高の50,539.15ドル、S&P500は0.71％高の7,430.92、ナスダック総合は0.63％高の25,187.15で引けました。クリスマス休暇のため米東部時間午後1時に早期閉場し、出来高は104億2,000万株と20営業日平均の186億株を下回りました。週間ではS&P500が1.78％上昇しました。"},
+      "en": {"title": "Dow, S&P 500 and Nasdaq close higher on shortened Christmas Eve session", "summary": "The Dow rose 0.86% to 50,539.15, the S&P 500 gained 0.71% to 7,430.92 and the Nasdaq Composite added 0.63% to 25,187.15. The market closed early at 1 p.m. ET for the holiday on volume of 10.42 billion shares, below the 20-session average of 18.6 billion. The S&P 500 gained 1.78% for the week."}
+    },
+    {
+      "sources": [
+        {"name": "Euronews", "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"}
+      ],
+      "zh": {"title": "美中貿易休戰延長六個月至2027年7月10日", "summary": "美國與中國同意將貿易休戰延長六個月，期限由原訂的2027年1月10日延至7月10日。現行進口關稅維持不變，美方預期中國持續供應稀土等關鍵材料。另外，美國國會本週通過《2026年出口管制現代化法》，將收緊中國取得先進AI晶片與晶片設備的途徑，川普尚未簽署。"},
+      "ja": {"title": "米中、貿易休戦を6か月延長　2027年7月10日まで", "summary": "米中両国は貿易休戦を6か月延長し、期限を2027年1月10日から7月10日に延ばすことで合意しました。現行の輸入関税は維持され、米国は中国によるレアアースなど重要資材の供給継続を期待しています。一方、米議会は2026年輸出管理近代化法を可決しました。先端AIチップと半導体製造装置の対中規制を強める内容ですが、トランプ大統領はまだ署名していません。"},
+      "en": {"title": "US and China extend trade truce to July 10, 2027", "summary": "The two sides extended their trade truce by six months from its January 10, 2027 expiry, keeping current import tariffs in place. Separately, Congress passed the Export Controls Modernization Act of 2026, which would tighten China's access to advanced AI chips and chipmaking equipment; Trump has not yet signed it."}
+    },
+    {
+      "sources": [
+        {"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"}
+      ],
+      "zh": {"title": "XPLR基建暴漲逾95%，WhiteFiber因營收展望下修重挫11%", "summary": "XPLR Infrastructure（XIFR）大漲95.64%，因Ares Management旗下基金同意以每單位11.00美元現金收購所有公開交易單位。Commerce.com（CMRC）上漲28.00%，獲Haveli Investments以每股4.15美元現金收購。WhiteFiber（WYFI）下跌11.23%，原因是下調年化雲端營收展望，並申請發行最多5億美元證券。"},
+      "ja": {"title": "XPLR、アレス系ファンドによる買収で急騰　WhiteFiberは見通し下方修正で急落", "summary": "XPLR Infrastructure（XIFR）は、Ares Managementのファンドが公開取引中の全ユニットを1ユニット11.00ドルの現金で買収することで合意し、95.64％高となりました。Commerce.com（CMRC）は、Haveli Investmentsによる1株4.15ドルの現金買収を受けて28.00％高。WhiteFiber（WYFI）は年率換算のクラウド収益見通しを引き下げ、最大5億ドルの証券発行を申請したことから11.23％安となりました。"},
+      "en": {"title": "XPLR Infrastructure jumps on $11 cash buyout; WhiteFiber sinks on revenue outlook cut", "summary": "XPLR Infrastructure (XIFR) surged 95.64% after an Ares Management fund agreed to buy all publicly traded units for $11.00 each in cash. Commerce.com (CMRC) rose 28.00% on a $4.15-per-share cash buyout by Haveli Investments. WhiteFiber (WYFI) fell 11.23% after lowering its annualized cloud revenue outlook and filing to sell up to $500 million of securities."}
+    },
+    {
+      "sources": [
+        {"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"},
+        {"name": "N Global News", "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"}
+      ],
+      "zh": {"title": "稀土股盤後翻紅，北京考慮反制措施", "summary": "MP Materials、USA Rare Earth與Critical Metals早盤下跌後轉漲，收盤分別上漲3.69%、4.73%與2.08%。市場關注中國可能的反制，包括限制稀土出口，以回應美國針對先進AI晶片的新立法。"},
+      "ja": {"title": "レアアース関連株、終盤に反発　中国の対抗措置を警戒", "summary": "MP Materials、USA Rare Earth、Critical Metalsは序盤の下落から切り返し、それぞれ3.69％、4.73％、2.08％高で引けました。中国が、米国の先端AIチップ規制法案への対抗措置として、レアアース輸出制限を含む報復を検討していると伝えられています。"},
+      "en": {"title": "Rare earth stocks recover as China weighs retaliation over AI chip curbs", "summary": "MP Materials, USA Rare Earth and Critical Metals closed up 3.69%, 4.73% and 2.08% after falling earlier in the session. Beijing is reported to be weighing countermeasures, possibly including limits on rare earth exports, against new US legislation restricting China's access to advanced AI chips."}
+    },
+    {
+      "sources": [
+        {"name": "N Global News", "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"}
+      ],
+      "zh": {"title": "通訊服務領漲標普11大板塊，輝達升0.7%", "summary": "通訊服務板塊上漲1.2%，為標普500指數11大板塊中表現最強者，Meta與Alphabet同步上揚。美國銀行上漲1.2%，輝達上漲0.7%，美滿電子（Marvell）則下跌2.4%。"},
+      "ja": {"title": "通信サービスが最大の上昇セクター　メタとアルファベットが高い", "summary": "S&P500の11セクターでは通信サービスが1.2％高と最も強く、メタ・プラットフォームズとアルファベットが上昇しました。バンク・オブ・アメリカは1.2％高、エヌビディアは0.7％高、マーベル・テクノロジーは2.4％安でした。"},
+      "en": {"title": "Communication services lead S&P 500 sectors; Marvell falls", "summary": "Communication services rose 1.2%, the best of the index's 11 sectors, with Meta Platforms and Alphabet gaining. Bank of America rose 1.2% and Nvidia 0.7%, while Marvell Technology fell 2.4%."}
+    },
+    {
+      "sources": [
+        {"name": "ValueWalk", "url": "https://www.valuewalk.com/fed-raises-rates-25bp-december-2026/"},
+        {"name": "Investrade", "url": "https://investrade.com/market-review-december-24-2026/"},
+        {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}
+      ],
+      "zh": {"title": "聯準會12月升息至4.00%–4.25%，預期2027年仍有加息", "summary": "聯準會12月加息25個基點，聯邦基金利率目標區間升至4.00%–4.25%。聯準會的利率預測顯示，2027年還需再加息兩次或三次，兩種預測各占一半。市場在12月24日定價約85%的機率，聯準會將於1月再度加息。"},
+      "ja": {"title": "FRB、12月に0.25％利上げ　政策金利4.00〜4.25％に", "summary": "米連邦準備制度理事会（FRB）は12月に25ベーシスポイントの利上げを行い、政策金利の誘導目標を4.00〜4.25％としました。2027年の追加利上げ回数の見通しは2回と3回で分かれ、市場は1月の追加利上げの確率を約85％と織り込んでいます。"},
+      "en": {"title": "Fed raises rates to 4.00%–4.25% and signals more hikes in 2027", "summary": "The Federal Reserve raised its policy rate by 25 basis points in December to a 4.00%–4.25% range. Its projections split evenly between two and three more hikes in 2027, and markets priced an 85% chance of another increase in January."}
+    },
+    {
+      "sources": [
+        {"name": "Investrade", "url": "https://investrade.com/market-review-december-24-2026/"},
+        {"name": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"}
+      ],
+      "zh": {"title": "10年期美債殖利率約5.03%，美元指數2026年累漲約8%", "summary": "12月24日10年期美國公債殖利率約5.03%，本週曾一度重返5%上方。美元指數今年累計上漲約8%，若維持將是2015年以來最大年度漲幅。報導將原因歸於聯準會偏鷹的立場、美國經濟韌性，以及外國資金流入美股與美債。"},
+      "ja": {"title": "米10年債利回り5.03％前後、ドル指数は2026年に約8％上昇", "summary": "12月24日時点の米10年国債利回りは5.03％前後でした。今週は一時5％を再び上回っていました。ドル指数は2026年にこれまで約8％上昇しており、このペースで年間上昇率は2015年以来の大きさになる見通しです。記事は、タカ派の連邦準備制度、堅調な米景気、海外資金の米株・債券への流入を背景に挙げています。"},
+      "en": {"title": "US 10-year yield near 5.03%; dollar index up about 8% in 2026", "summary": "The 10-year Treasury yield was about 5.03% on December 24, after briefly rising back above 5% earlier in the week. The dollar index is up roughly 8% in 2026, on track for its strongest annual gain since 2015, which the source attributes to a hawkish Fed, resilient US growth and foreign inflows into US stocks and bonds."}
+    },
+    {
+      "sources": [
+        {"name": "OANDA Japan (Kyodo)", "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122401001191/"},
+        {"name": "LIMO", "url": "https://limo.media/articles/-/155574"}
+      ],
+      "zh": {"title": "日經平均反彈至60,615日圓，東證股價指數升至3,925點", "summary": "日經225指數收盤上漲418.76日圓，至60,615.39日圓，結束三個交易日的連續下跌。東證股價指數（TOPIX）上漲25.74點，至3,925.33點。市場反彈的背景是對美中貿易休戰延長的期待，以及原油價格暫時回落。"},
+      "ja": {"title": "日経平均は418円高の60,615円で反発　TOPIXは3,925.33", "summary": "日経平均株価は418.76円高の60,615.39円で引け、3営業日続落の後に反発しました。TOPIXは25.74ポイント高の3,925.33でした。米中貿易休戦の延長への期待と、原油先物価格の下落が相場を支えました。"},
+      "en": {"title": "Nikkei 225 rebounds to 60,615 after three-session losing streak", "summary": "The Nikkei 225 closed up 418.76 yen at 60,615.39, snapping a three-session losing streak. TOPIX rose 25.74 points to 3,925.33. Hopes for an extension of the US-China trade truce and a pause in the decline of crude prices supported the market."}
+    },
+    {
+      "sources": [
+        {"name": "LIMO", "url": "https://limo.media/articles/-/155574"},
+        {"name": "Investing.com Japan (FISCO)", "url": "https://jp.investing.com/news/stock-market-news/article-1798583"}
+      ],
+      "zh": {"title": "日本半導體股分化：鎧俠跌破9,000日圓，SUMCO上漲", "summary": "日本半導體股走勢分化。東京威力科學與愛德萬（Advantest）開盤後上漲，市場對美國晶片出口管制的擔憂有所緩和。鎧俠（Kioxia）下跌2.94%，收在9,000日圓以下；SUMCO上漲2.35%，迪斯科（Disco）上漲1.26%。"},
+      "ja": {"title": "半導体株は二分　キオクシアは9,000円割れ、SUMCOは2.35％高", "summary": "半導体関連株は明暗が分かれました。東京エレクトロンとアドバンテストは寄り付きで買われ、米国の半導体規制への警戒感が和らぎました。キオクシアは2.94％安で9,000円を下回り、SUMCOは2.35％高、ディスコは1.26％高でした。"},
+      "en": {"title": "Japan chip stocks diverge: Kioxia falls below ¥9,000 as SUMCO gains", "summary": "Japanese chip stocks split. Tokyo Electron and Advantest rose after the open as worries over US chip export rules eased. Kioxia fell 2.94% to below ¥9,000, while SUMCO gained 2.35% and Disco rose 1.26%."}
+    },
+    {
+      "sources": [
+        {"name": "Babypips", "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"},
+        {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}
+      ],
+      "zh": {"title": "日本央行升息至1.5%，為1995年以來新高", "summary": "日本央行12月18日以7比2的票數決議升息25個基點至1.5%，自12月21日起生效。植田和男總裁未說明下次升息的時間，表示將逐次會議決定，並把春季工資談判與匯率變動列為關鍵因素。央行政策聲明稱將「繼續提高政策利率」。"},
+      "ja": {"title": "日銀、政策金利を1.5％に引き上げ　1995年以来の高水準", "summary": "日本銀行は12月18日、政策金利を0.25％引き上げて1.5％とすることを7対2の賛成多数で決めました。適用は12月21日からです。植田総裁は次の利上げの時期は示さず、会合ごとに判断するとしたうえで、春闘の賃上げと為替の動きを重要な要素に挙げました。"},
+      "en": {"title": "BoJ raises policy rate to 1.5%, highest since 1995", "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on December 18 in a 7–2 vote, effective December 21. Governor Ueda gave no timing for the next move, saying the BoJ will decide meeting by meeting, and cited spring wage talks and currency moves as key inputs."}
+    },
+    {
+      "sources": [
+        {"name": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"},
+        {"name": "Investrade", "url": "https://investrade.com/market-review-december-24-2026/"}
+      ],
+      "zh": {"title": "日圓仍在161附近徘徊，升息後走勢未見好轉", "summary": "12月21日美元兌日圓升至161.73，當天日銀升息生效後，日圓仍然偏弱。12月24日美元兌日圓報161.88。植田總裁表示，匯率變動可能傳導至基本通膨，其影響力已增加。"},
+      "ja": {"title": "円相場は1ドル161円台で推移　利上げ後も円安が続く", "summary": "12月21日、ドル円は161.73円まで上昇し、日銀の利上げが発効した日も円安基調が続きました。24日には161.88円で取引されました。植田総裁は、為替の動きが基調的な物価に波及しうるため影響力が増していると述べています。"},
+      "en": {"title": "Yen stays near 161 per dollar even after BoJ hike", "summary": "USD/JPY rose to 161.73 on December 21, the day the BoJ's hike took effect, and was at 161.88 on December 24. Governor Ueda said currency moves now carry more weight because they can feed into underlying inflation."}
+    },
+    {
+      "sources": [
+        {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"},
+        {"name": "TMGM", "url": "https://www.tmgm.com/eng/analysis/market-insight/morning-brief-2026-12-17"}
+      ],
+      "zh": {"title": "歐洲央行升息25個基點至2.75%，後續時點仍不確定", "summary": "歐洲央行12月如市場普遍預期加息25個基點，利率升至2.75%。央行警告後續行動的時點存在「不確定性的雲層」。分析認為2月連續加息的可能性不高，多數決策者認為要到3月才有空間再次加息。"},
+      "ja": {"title": "ECB、政策金利を2.75％に　追加利上げの時期は不透明", "summary": "欧州中央銀行は12月の会合で市場予想どおり0.25％の利上げを行い、政策金利を2.75％としました。今後の利上げの時期については「不確実性の雲」があると警告しています。2月の連続利上げの可能性は低く、多くの政策委員は3月に追加利上げの余地があると見ているとされています。"},
+      "en": {"title": "ECB raises rates 25 bp to 2.75%, flags uncertainty over next move", "summary": "The ECB delivered a widely expected 25-basis-point hike at its December meeting, lifting rates to 2.75%. It warned of 'clouds of uncertainty' about the timing of further moves, and most policymakers see scope for another increase only in March."}
+    },
+    {
+      "sources": [
+        {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"}
+      ],
+      "zh": {"title": "英格蘭銀行以5比4維持利率4%，2月仍可能升息", "summary": "英格蘭銀行12月以5比4票決定維持基準利率在4%，該行11月曾升息。央行表示2月仍可能升息，並把明年通膨預測由5%下調至4%。"},
+      "ja": {"title": "英中銀、政策金利4％を据え置き　5対4で割れる　2月の利上げも", "summary": "イングランド銀行は12月、5対4の票決で政策金利4％の据え置きを決めました。11月には利上げを実施していました。同行は2月に利上げの可能性があるとし、来年の物価見通しを5％から4％に引き下げました。"},
+      "en": {"title": "BoE holds at 4% on 5–4 vote; February hike still possible", "summary": "The Bank of England voted 5–4 in December to keep its main rate at 4%, after a November hike. It said a February increase was possible and cut its next-year inflation forecast to 4% from 5%."}
+    },
+    {
+      "sources": [
+        {"name": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"}
+      ],
+      "zh": {"title": "中國LPR連續19個月維持不變，1年期3.00%、5年期3.50%", "summary": "中國貸款市場報價利率（LPR）維持不變，1年期3.00%、5年期3.50%，已連續19個月未調整。"},
+      "ja": {"title": "中国のLPR、19か月連続で据え置き　1年物3.00％、5年物3.50％", "summary": "中国の貸出市場報価利率（LPR）は1年物3.00％、5年物3.50％で据え置かれ、19か月連続の据え置きとなりました。"},
+      "en": {"title": "China leaves Loan Prime Rates unchanged for 19th month", "summary": "China's 1-year (3.00%) and 5-year (3.50%) Loan Prime Rates were left unchanged for a 19th straight month."}
+    },
+    {
+      "sources": [
+        {"name": "The National", "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"},
+        {"name": "Investrade", "url": "https://investrade.com/market-review-december-24-2026/"}
+      ],
+      "zh": {"title": "霍爾木茲海峽油輪遇襲，油價週間大漲後回落，WTI約80.8美元", "summary": "伊朗12月18日在24小時內襲擊至少8艘油輪，為戰爭自2月底爆發以來單日最多。布蘭特原油12月19日收在90.02美元，WTI收在81.25美元，當週均上漲逾5%。12月24日布蘭特約87.94美元，WTI約80.81美元。國際能源署（IEA）指出，11月全球石油供應減少230萬桶／日。"},
+      "ja": {"title": "ホルムズ海峡でタンカー攻撃が相次ぎ原油は週間5％超高　その後反落", "summary": "イランは12月18日、24時間で少なくとも8隻のタンカーを攻撃し、2月末の戦争開始以来の単日最多となりました。12月19日のブレント終値は90.02ドル、WTIは81.25ドルで、いずれも週間で5％超上昇しました。12月24日はブレントが約87.94ドル、WTIが約80.81ドルでした。IEAによると、11月の世界の石油供給は日量230万バレル減少しました。"},
+      "en": {"title": "Oil slips back after Hormuz tanker attacks; WTI near $81", "summary": "Iran struck at least eight tankers in 24 hours on December 18, the most in a single day since the war began in late February. Brent settled at $90.02 and WTI at $81.25 on December 19, both up more than 5% on the week. By December 24 they were around $87.94 and $80.81, and the IEA said global supply fell by 2.3 million barrels a day in November."}
+    },
+    {
+      "sources": [
+        {"name": "Investrade", "url": "https://investrade.com/market-review-december-24-2026/"},
+        {"name": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"}
+      ],
+      "zh": {"title": "黃金12月24日升0.78%至3,646.70美元，一度觸及12月2日以來低點", "summary": "2月期金收升28.10美元（0.78%），報3,646.70美元。黃金12月21日曾跌至約3,619美元，為12月2日以來最低。報導指出，聯準會的升息預期仍是黃金持續上漲的主要限制。"},
+      "ja": {"title": "金先物は0.78％高の3,646.70ドル　一時は12月2日以来の安値も", "summary": "2月限の金先物は28.10ドル（0.78％）高の3,646.70ドルで決済されました。12月21日には約3,619ドルまで下落し、12月2日以来の安値を付けていました。記事は、連邦準備制度の利上げ観測が金の持続的な上昇を抑えていると指摘しています。"},
+      "en": {"title": "Gold settles 0.78% higher at $3,646.70 after touching a low since Dec 2", "summary": "February gold futures settled up $28.10 (+0.78%) at $3,646.70 on December 24. Gold had fallen to about $3,619 on December 21, its lowest since December 2, and the Fed remains the main constraint on a sustained rally, according to the source."}
+    }
+  ]
+}
