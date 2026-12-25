@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "sources": [
+        {
+          "name": "Washington Times (AP)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning/"
+        },
+        {
+          "name": "OPB",
+          "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+        }
+      ],
+      "zh": {
+        "title": "美國國會通過限制先進AI晶片對華出口法案，輝達早盤跌3.7%",
+        "summary": "美國國會兩院相繼通過法案，禁止向中國等受關注國家出口最先進的AI晶片，目前待川普簽署。法案另要求較低階晶片的出口許可須提前15天通知國會，並規定晶片需裝設位置追蹤器。12月22日輝達早盤下跌3.7%，市場擔心營收受限，以及中國可能以稀土等方式反制。"
+      },
+      "ja": {
+        "title": "米議会、先端AIチップの対中輸出制限法案を可決　エヌビディア早朝取引で3.7%安",
+        "summary": "上下両院で可決された法案が、トランプ大統領の署名を待つ状態となりました。最先端のAIチップの中国など懸念国への輸出を禁じる内容です。12月22日の取引では、半導体大手エヌビディアが早朝に3.7%下落しました。売上への影響や、中国がレアアースなどで報復する懸念が背景です。"
+      },
+      "en": {
+        "title": "US Congress passes bill restricting advanced AI chip sales to China; Nvidia falls 3.7% in early trading",
+        "summary": "Both chambers of Congress have approved a bill banning exports of the most advanced AI chips to China and other countries of concern. It now awaits President Trump's signature and would require 15 days' notice to Congress for licenses on less powerful chips. Nvidia fell 3.7% in morning trading on December 22 as investors weighed lost revenue and possible Chinese retaliation, including on rare earths."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "ClickOnDetroit (AP)",
+          "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/25/tokyo-and-shanghai-stocks-slip-in-thin-christmas-trading-after-wall-streets-second-straight-weekly-gain/"
+        }
+      ],
+      "zh": {
+        "title": "美股連續第二週收高，標普500收盤為11月13日以來最高",
+        "summary": "聖誕夜美股因假期於美東時間下午1點提前收盤，標普500上漲0.71%至7,430.93點，為11月13日以來最高收盤。標普500在前一週曾較紀錄高點回落近12%，之後受AI相關股反彈帶動回升。"
+      },
+      "ja": {
+        "title": "米株2週連続高　S&P500は11月13日以来の高値水準",
+        "summary": "クリスマスイブは休暇のため米東部時間午後1時に早期閉場しました。S&P500は0.71%高の7,430.93で引け、11月13日以来の高値となりました。S&P500は前週、過去最高値から約12%下落していましたが、AI関連株の反発に支えられ持ち直しました。"
+      },
+      "en": {
+        "title": "US stocks post second straight weekly gain; S&P 500 closes at highest since Nov. 13",
+        "summary": "Stocks closed early at 1 p.m. ET on Christmas Eve. The S&P 500 rose 0.71% to 7,430.93, its highest close since November 13. The index had fallen nearly 12% below its record the prior week before AI-related stocks rebounded."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+        }
+      ],
+      "zh": {
+        "title": "美股12月23日反彈，道指升0.7%、那指升1.1%",
+        "summary": "晶片股在前一日大跌後回穩，油價回落也帶動航空股上漲。道指收於50,106.46點，標普500收於7,378.44點，那斯達克綜合指數收於25,028.96點。"
+      },
+      "ja": {
+        "title": "米株反発　12月23日はダウ0.7％高、ナスダック1.1％高",
+        "summary": "前日に半導体株が大きく売られた反動で反発しました。原油価格の下落で航空株も上昇しました。ダウは50,106.46ドル、S&P500は7,378.44、ナスダック総合は25,028.96で引けました。"
+      },
+      "en": {
+        "title": "US stocks rebound on Dec. 23 as chip shares steady; Dow +0.7%, Nasdaq +1.1%",
+        "summary": "Chip stocks steadied after steep losses the previous day, and easing oil prices lifted airline shares. The Dow closed at 50,106.46, the S&P 500 at 7,378.44 and the Nasdaq Composite at 25,028.96."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+        }
+      ],
+      "zh": {
+        "title": "11月PCE物價：總體年增3.8%，核心年增3.4%為2023年11月以來最高",
+        "summary": "美國經濟分析局於12月23日公布，11月PCE物價指數總體年增3.8%（前值3.9%），核心PCE年增3.4%（前值3.3%），為2023年11月以來最高。月增方面，總體0.1%、核心0.2%。聯準會主要參考此指標，目前仍遠高於2%的目標。"
+      },
+      "ja": {
+        "title": "11月PCE物価、コアは3.4%で2023年11月以来の高水準",
+        "summary": "米経済分析局が12月23日に発表した11月のPCE物価指数は、総合が前年同月比3.8%（前月3.9%）、食品・エネルギーを除くコアが3.4%（前月3.3%）でした。コアは2023年11月以来の高い伸びです。前月比は総合0.1%、コア0.2%。FRBが重視する指標で、2%目標を大きく上回っています。"
+      },
+      "en": {
+        "title": "US core PCE rises to 3.4%, highest since November 2023",
+        "summary": "The Bureau of Economic Analysis reported on Dec. 23 that headline PCE rose 3.8% from a year earlier, down from 3.9%. Core PCE rose 3.4%, up from 3.3% and the highest since November 2023. Month over month, headline rose 0.1% and core 0.2%. The Fed's preferred gauge remains well above its 2% target."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Khaleej Times (Reuters)",
+          "url": "https://www.khaleejtimes.com/business/gold-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+        }
+      ],
+      "zh": {
+        "title": "市場押注聯準會1月再加息，機率約85%",
+        "summary": "聯準會12月9日加息25個基點至4.00%–4.25%。下次議息為1月27日。據CME FedWatch，1月加息25個基點的機率約85%，高於前一日的83%。市場認為通膨仍高，加息預期未因PCE數據走軟而降溫。"
+      },
+      "ja": {
+        "title": "1月のFRB利上げ確率は約85%、市場が織り込む",
+        "summary": "FRBは12月9日に0.25%の利上げを行い、政策金利を4.00〜4.25%としました。次回会合は1月27日です。CMEのフェドウォッチによると、1月に0.25%利上げとなる確率は約85%で、前日の83%から上昇しました。"
+      },
+      "en": {
+        "title": "Markets price about 85% chance of another Fed hike in January",
+        "summary": "The Fed raised rates by 25 basis points to 4.00%–4.25% on Dec. 9, and its next decision is Jan. 27. CME FedWatch put the odds of another 25-basis-point hike at about 85%, up from 83%, even after softer inflation data."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Khaleej Times (Reuters)",
+          "url": "https://www.khaleejtimes.com/business/gold-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data"
+        }
+      ],
+      "zh": {
+        "title": "美國初請失業金人數18.1萬人，低於預期",
+        "summary": "上週初請失業金人數為18.1萬人，低於路透調查經濟學家預期的19萬人，顯示就業市場仍具韌性。"
+      },
+      "ja": {
+        "title": "米新規失業保険申請は18.1万件、予想を下回る",
+        "summary": "直近週の新規失業保険申請件数は18万1,000件で、ロイター調査の予想19万件を下回りました。雇用情勢は底堅さを保っています。"
+      },
+      "en": {
+        "title": "US initial jobless claims come in at 181,000, below forecast",
+        "summary": "Initial claims were 181,000, below the 190,000 forecast by Reuters economists, pointing to a still-resilient labor market."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Digg (citing CNBC)",
+          "url": "https://digg.com/world-business/exxh2zoc"
+        }
+      ],
+      "zh": {
+        "title": "美國12月消費者信心指數降至92.2，低於預期",
+        "summary": "世界大型企業聯合會（Conference Board）數據顯示，12月消費者信心指數為92.2，低於11月的102.4，也低於市場預期的103.3。"
+      },
+      "ja": {
+        "title": "米消費者信頼感指数、12月は92.2に低下　予想も下回る",
+        "summary": "コンファレンス・ボードが発表した12月の消費者信頼感指数は92.2で、11月の102.4から低下しました。市場予想の103.3も下回りました。"
+      },
+      "en": {
+        "title": "US consumer confidence falls to 92.2 in December, below forecast",
+        "summary": "The Conference Board reported December consumer confidence at 92.2, down from 102.4 in November and below the 103.3 forecast."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "ClickOnDetroit (AP)",
+          "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        }
+      ],
+      "zh": {
+        "title": "聖誕假期東京股市薄交投，日經平均跌0.6%至60,247點",
+        "summary": "12月25日海外投資者缺席，東京股市交投清淡，日經平均收於60,247.34點，較前一日下跌0.6%。上海綜合指數同步走弱，早盤速報下跌約0.4%。"
+      },
+      "ja": {
+        "title": "クリスマスの薄商いで日経平均0.6%安の60,247円",
+        "summary": "12月25日は海外投資家が不在で薄商いとなり、日経平均は0.6%安の60,247.34円で引けました。上海総合指数も速報ベースで0.4%安となりました。"
+      },
+      "en": {
+        "title": "Thin Christmas trade: Nikkei 225 falls 0.6% to 60,247",
+        "summary": "Overseas investors were absent on Dec. 25 and Tokyo trading was thin. The Nikkei 225 closed at 60,247.34, down 0.6%. The Shanghai Composite also slipped, down about 0.4% in early reports."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/"
+        }
+      ],
+      "zh": {
+        "title": "比特幣12月23日升約4%至4.72萬美元，但月跌逾兩成",
+        "summary": "12月23日美東時間上午7時，比特幣報47,189.33美元，較前一日同時段上漲4.06%。不過，比特幣仍較一個月前的61,246美元下跌約23%。報導未說明當日上漲原因。"
+      },
+      "ja": {
+        "title": "ビットコイン12月23日に約4％高の4万7,000ドル台　1カ月で2割超安",
+        "summary": "12月23日の米東部時間午前7時時点で、ビットコインは47,189.33ドルと、前日同時刻比4.06%高でした。ただし、1カ月前の61,246ドルと比べると約23%安い水準です。記事は当日の上昇要因には触れていません。"
+      },
+      "en": {
+        "title": "Bitcoin rises about 4% to $47,000 on Dec. 23 but remains down more than 20% in a month",
+        "summary": "At 7 a.m. ET on Dec. 23, bitcoin was at $47,189.33, up 4.06% from the same time the previous day. It was still about 23% below its level a month earlier, at $61,246. The article does not explain the daily move."
+      }
+    },
+    {
+      "sources": [
+        {
+          "name": "Hurriyet Daily News",
+          "url": "https://hurriyetdailynews.com/china-retail-industrial-figures-miss-forecasts-in-november-230574"
+        }
+      ],
+      "zh": {
+        "title": "中國11月工業產出增4.6%、零售增0.5%，均不及預期",
+        "summary": "中國11月工業產出年增4.6%，低於10月的4.8%及市場預期的5%；社會消費品零售年增0.5%，低於預期的0.8%。1至11月固定資產投資年減8.9%，跌幅較1至10月的8.1%擴大。"
+      },
+      "ja": {
+        "title": "中国11月の鉱工業生産4.6%増、小売売上高0.5%増、いずれも予想下回る",
+        "summary": "11月の鉱工業生産は前年同月比4.6%増で、10月の4.8%増および市場予想の5%増を下回りました。小売売上高は0.5%増で、予想の0.8%増を下回りました。1〜11月の固定資産投資は8.9%減と、1〜10月の8.1%減から減少幅が拡大しました。"
+      },
+      "en": {
+        "title": "China's November industrial output rises 4.6%, retail sales 0.5%, both below forecasts",
+        "summary": "Industrial output grew 4.6% year on year in November, down from 4.8% in October and below the 5% forecast. Retail sales rose 0.5%, short of the 0.8% forecast. Fixed-asset investment fell 8.9% in January–November, a steeper drop than the 8.1% decline through October."
+      }
+    }
+  ]
+}
