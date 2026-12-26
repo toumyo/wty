@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "sources": [
+        {"name": "La Nación (US stock indexes report)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"},
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"}
+      ],
+      "zh": {"title": "美股12月24日半日盤收高，道指、標普500、納指連續第二週上漲", "summary": "平安夜半日交易中，道瓊指數收報50,539.15點，上漲0.9%；標普500收報7,430.93點，上漲0.7%；納斯達克綜合指數收報25,187.15點，上漲0.6%。標普500已回到距歷史高點不到5%的範圍，前一週曾比高點低近12%。"},
+      "ja": {"title": "米株12月24日、半日取引で3指数そろって上昇　2週連続の週間高", "summary": "クリスマスイブの短縮取引で、ダウ平均は50,539.15ドル（前日比0.9%高）、S&P500は7,430.93（0.7%高）、ナスダック総合は25,187.15（0.6%高）で終了しました。S&P500は過去最高値から5%以内に戻りましたが、前週は高値より約12%下回っていました。"},
+      "en": {"title": "US stocks rise on shortened Christmas Eve session; Dow, S&P 500 and Nasdaq post second weekly gain", "summary": "On the abbreviated December 24 session, the Dow closed at 50,539.15 (+0.9%), the S&P 500 at 7,430.93 (+0.7%) and the Nasdaq Composite at 25,187.15 (+0.6%). The S&P 500 is back within 5% of its all-time high after falling nearly 12% below it the prior week."}
+    },
+    {
+      "sources": [
+        {"name": "investingLive", "url": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/"}
+      ],
+      "zh": {"title": "美國七巨頭多數上漲，微軟漲1.4%居首，特斯拉為唯一下跌者", "summary": "12月24日，微軟上漲1.40%，Alphabet上漲1.21%，蘋果上漲0.95%，Meta上漲0.91%，輝達上漲0.72%，亞馬遜上漲0.35%；特斯拉下跌0.13%，是七巨頭中唯一下跌的股票。"},
+      "ja": {"title": "マグニフィセント・セブンはテスラを除き上昇　マイクロソフトが1.4%高", "summary": "12月24日、マイクロソフトは1.40%高、アルファベットは1.21%高、アップルは0.95%高、メタは0.91%高、エヌビディアは0.72%高、アマゾンは0.35%高でした。テスラは0.13%安となり、七社の中で唯一の下落でした。"},
+      "en": {"title": "Magnificent Seven mostly gain on Dec 24; Microsoft leads, Tesla the only decliner", "summary": "On December 24, Microsoft rose 1.40%, Alphabet 1.21%, Apple 0.95%, Meta 0.91%, Nvidia 0.72% and Amazon 0.35%. Tesla fell 0.13%, the only decline among the seven."}
+    },
+    {
+      "sources": [
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"},
+        {"name": "Unusual Whales", "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"}
+      ],
+      "zh": {"title": "半導體股12月24日走弱，AMD跌1.3%、Marvell跌2.4%", "summary": "12月24日，超微半導體（AMD）下跌1.3%，Marvell下跌2.4%，Semtech下跌3.8%，Tower Semiconductor下跌3.7%，Credo下跌2.9%，Teradyne下跌2.7%。同日輝達上漲0.7%。市場同時關注川普表示將簽署加強對中國先進晶片出口限制的法案。"},
+      "ja": {"title": "半導体株が軟調　AMDは1.3%安、マーベルは2.4%安", "summary": "12月24日、アドバンスト・マイクロ・デバイセズは1.3%安、マーベル・テクノロジーは2.4%安、セムテックは3.8%安、タワー・セミコンダクターは3.7%安、クレドは2.9%安でした。対中先端チップ規制を強める法案にトランプ大統領が署名する意向を示したことも、市場の関心を集めました。"},
+      "en": {"title": "Chip stocks lag, with AMD down 1.3% and Marvell down 2.4%", "summary": "On December 24, AMD fell 1.3%, Marvell 2.4%, Semtech 3.8%, Tower Semiconductor 3.7% and Credo 2.9%. The moves came as attention focused on President Trump's stated intention to sign legislation tightening export curbs on advanced chips to China."}
+    },
+    {
+      "sources": [
+        {"name": "Unusual Whales", "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"}
+      ],
+      "zh": {"title": "XPLR Infrastructure同意以每單位11.00美元現金被Ares收購", "summary": "XPLR Infrastructure與Ares達成協議，Ares將以每普通單位11.00美元現金收購該公司。此消息列於12月24日的美股市場報導中。"},
+      "ja": {"title": "XPLRインフラストラクチャー、アレスによる1口11.00ドルの現金買収に合意", "summary": "XPLRインフラストラクチャーは、アレスが1普通口あたり11.00ドルの現金で買収することに合意しました。12月24日の米株市場の報道で伝えられました。"},
+      "en": {"title": "XPLR Infrastructure agrees to be acquired by Ares for $11.00 per unit in cash", "summary": "XPLR Infrastructure agreed to be acquired by Ares for $11.00 per common unit in cash. The deal was reported in coverage of the December 24 US market session."}
+    },
+    {
+      "sources": [
+        {"name": "Unusual Whales", "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"}
+      ],
+      "zh": {"title": "盤後Aon、IDEX、KKR股價走低", "summary": "12月24日盤後，Aon下跌7.4%（以328.80美元收盤價計），IDEX下跌6.1%，KKR下跌5.4%，Guardant Health下跌4.5%，W. P. Carey下跌3.9%。來源未說明下跌原因。"},
+      "ja": {"title": "時間外取引でAon、IDEX、KKRが下落", "summary": "12月24日の時間外取引で、エーオンは7.4%安（終値328.80ドル基準）、IDEXは6.1%安、KKRは5.4%安、ガーダント・ヘルスは4.5%安、W. P. キャリーは3.9%安でした。出典では下落の理由は示されていません。"},
+      "en": {"title": "After-hours declines for Aon, IDEX and KKR", "summary": "After the December 24 session, Aon fell 7.4% from its $328.80 close, IDEX fell 6.1%, KKR fell 5.4%, Guardant Health fell 4.5% and W. P. Carey fell 3.9%. The source does not give reasons for the moves."}
+    },
+    {
+      "sources": [
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"}
+      ],
+      "zh": {"title": "日經225指數12月25日收跌0.6%，報60,245.04點", "summary": "12月25日（週五）東京股市，日經225指數下跌0.6%，收報60,245.04點；上海綜合指數下跌0.8%，收報3,557.74點。亞洲多數市場因聖誕假期休市，交易清淡。"},
+      "ja": {"title": "日経平均は12月25日、0.6%安の60,245.04円で終了", "summary": "12月25日、東京株式市場で日経平均株価は0.6%安の60,245.04円で終えました。上海総合指数も0.8%安の3,557.74で終了しました。アジア各市場の多くはクリスマス休暇で休場し、取引は薄商いでした。"},
+      "en": {"title": "Nikkei 225 slips 0.6% to 60,245.04 on thin Christmas trading", "summary": "The Nikkei 225 closed Friday, December 25, down 0.6% at 60,245.04, while Shanghai's Composite fell 0.8% to 3,557.74. Most Asian markets were closed for Christmas, and trading was thin."}
+    },
+    {
+      "sources": [
+        {"name": "investingLive", "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"}
+      ],
+      "zh": {"title": "東京核心CPI 12月升至3.1%，略低於市場預期的3.2%", "summary": "東京都12月核心消費者物價指數（不含生鮮食品）同比上漲3.1%，高於11月的2.9%，但低於市場預期的3.2%。東京總指數為3.1%，與預期相符；剔除生鮮食品與能源後的指數為2.6%。"},
+      "ja": {"title": "東京都区部の12月コアCPI、3.1%上昇　予想の3.2%をやや下回る", "summary": "12月の東京都区部消費者物価指数（生鮮食品を除く）は前年同月比3.1%上昇し、11月の2.9%から伸びを拡大しました。ただし市場予想の3.2%は下回りました。総合指数は3.1%で予想どおり、生鮮食品・エネルギーを除く指数は2.6%でした。"},
+      "en": {"title": "Tokyo core CPI rises to 3.1% in December, just below 3.2% forecast", "summary": "Tokyo core CPI (excluding fresh food) rose 3.1% year on year in December, up from 2.9% in November but slightly below the 3.2% forecast. The headline Tokyo CPI was 3.1%, in line with forecasts, and the measure excluding fresh food and energy was 2.6%."}
+    },
+    {
+      "sources": [
+        {"name": "FXStreet", "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200"}
+      ],
+      "zh": {"title": "日本央行12月加息至1.50%，為1995年以來最高水準", "summary": "日本央行12月18日決定將短期政策利率由1.25%上調25個基點至1.50%，為1995年以來最高。決議以7比2通過，審議委員淺田與佐藤反對。植田和男表示，央行將持續加息，並會考量時機與步調；1月的展望報告將納入食品消費稅減稅的影響。"},
+      "ja": {"title": "日銀、12月に0.25%利上げ　政策金利1.50%、1995年以来の高水準", "summary": "日本銀行は12月18日、政策金利を1.25%から1.50%に引き上げました。1995年以来の高水準です。採決は7対2で、浅田委員と佐藤委員が反対しました。植田総裁は利上げを続け、時期と速度を検討する考えを示しました。1月の展望リポートには食料品の消費税減税の影響を織り込むとしています。"},
+      "en": {"title": "BOJ raises policy rate to 1.50%, highest since 1995, in 7–2 vote", "summary": "The Bank of Japan raised its short-term policy rate by 25 basis points, from 1.25% to 1.50%, on December 18, the highest level since 1995. Board members Asada and Sato dissented. Governor Ueda said the bank will keep raising rates and will weigh the timing and pace, and the January outlook report will include the effect of the food consumption tax cut."}
+    },
+    {
+      "sources": [
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"}
+      ],
+      "zh": {"title": "美元兌日圓跌至161.82，日圓小幅走強；歐元兌美元約1.07", "summary": "12月25日清晨，美元兌日圓跌至161.82，前一日為161.97。歐元兌美元約為1.0704。"},
+      "ja": {"title": "ドル円は161.82円まで下落、円はわずかに上昇　ユーロは約1.07ドル", "summary": "12月25日早朝、ドル円は161.97円から161.82円へ下落しました。ユーロ・ドルは約1.0704ドルでした。"},
+      "en": {"title": "Dollar slips to 161.82 yen as the yen firms slightly; euro near $1.07", "summary": "Early on Friday, December 25, the dollar fell to 161.82 yen from 161.97 yen. The euro was about $1.0704."}
+    },
+    {
+      "sources": [
+        {"name": "Reuters via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"},
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"}
+      ],
+      "zh": {"title": "中國研議擴大稀土出口限制，以回應美國晶片出口法案", "summary": "路透社12月23日獨家報導，中國正考慮對稀土實施更廣泛的出口限制，包括可能的全面禁運，以回應美國國會通過的MATCH法案。該法案將促使荷蘭、日本等盟國收緊對中國的晶片設備銷售。路透社表示無法確定中國是否已作出決定。川普12月22日拒絕表明是否簽署，其後表示將簽署限制中國取得先進AI晶片的法案。"},
+      "ja": {"title": "中国、米国の半導体規制法に対抗しレアアース輸出規制の拡大を検討", "summary": "ロイターは12月23日の独占記事で、中国が米国の対中半導体規制法（MATCH法）への対抗策として、レアアースの輸出規制拡大や全面禁輸を検討していると報じました。この法律は日本やオランダなど同盟国に対中半導体製造装置の輸出管理強化を迫るものです。ロイターは中国が措置を決めたかどうかは確認できていないとしています。トランプ大統領は12月22日に署名の有無を明言せず、その後は署名する意向を示しています。"},
+      "en": {"title": "China weighs broader rare earth export curbs in response to US chip bill", "summary": "A Reuters exclusive on December 23 reported that China is considering broad new rare earth export restrictions, including a possible outright ban, in response to the MATCH Act, US legislation that pressures allies such as the Netherlands and Japan to tighten chipmaking equipment sales to China. Reuters could not confirm whether Beijing has made a decision. Trump declined on December 22 to say whether he would sign the bill, and has since said he will sign legislation curbing China's access to advanced AI chips."}
+    },
+    {
+      "sources": [
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"},
+        {"name": "investingLive", "url": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/"}
+      ],
+      "zh": {"title": "美中貿易休戰延長六個月，至2027年7月10日", "summary": "美國與中國同意將2025年底達成的貿易休戰延長六個月，期限至2027年7月10日，暫時緩和了近期的地緣政治擔憂。"},
+      "ja": {"title": "米中貿易休戦、2027年7月10日まで6カ月延長", "summary": "米国と中国は、2025年末に結んだ貿易休戦を6カ月延長し、2027年7月10日までとすることで合意しました。当面の地政学的な懸念は和らいだとされています。"},
+      "en": {"title": "US and China extend trade truce by six months, to July 10, 2027", "summary": "The US and China agreed to extend the trade truce first reached in late 2025 by six months, through July 10, 2027, easing near-term geopolitical concerns."}
+    },
+    {
+      "sources": [
+        {"name": "Associated Press via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"}
+      ],
+      "zh": {"title": "布蘭特原油12月24日跌至88.22美元，較兩日前的約94美元回落", "summary": "12月24日布蘭特原油下跌0.3%，收報88.22美元/桶，兩天前約為94美元。美國原油收報80.23美元/桶。布蘭特仍高於美國與以色列於2月攻擊伊朗前約72美元的水準。12月25日油市休市。"},
+      "ja": {"title": "北海ブレントは12月24日に88.22ドルへ下落　2日前の約94ドルから後退", "summary": "12月24日の北海ブレント原油は0.3%安の1バレル88.22ドルでした。2日前は約94ドルでした。米国産原油は80.23ドルで終えました。2月に米国とイスラエルがイランを攻撃する前の約72ドルは上回っています。12月25日は取引が休みでした。"},
+      "en": {"title": "Brent slips to $88.22 on Dec 24, down from nearly $94 two days earlier", "summary": "Brent fell 0.3% to $88.22 a barrel on December 24, from nearly $94 two days earlier, and remains above the roughly $72 pre-conflict level before the US and Israel attacked Iran in February. US crude closed at $80.23. Oil trading was closed on Friday, December 25."}
+    },
+    {
+      "sources": [
+        {"name": "Kitco News (Reuters)", "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"}
+      ],
+      "zh": {"title": "現貨黃金12月24日報3,641美元，本週將連續第三週下跌", "summary": "12月24日現貨黃金上漲0.5%，報3,641.19美元/盎司，本週下跌0.5%，以連續第三週下跌為目標。白銀上漲1.2%，報42.52美元/盎司。黃金較1月創下的紀錄高點5,594.82美元已下跌近35%，今年以來跌幅超過15%。"},
+      "ja": {"title": "金は12月24日に3,641ドル台　3週連続の週間下落へ", "summary": "12月24日の現物金は0.5%高の1オンス3,641.19ドルでした。週間では0.5%安となり、3週連続の下落となる見通しです。銀は1.2%高の1オンス42.52ドルでした。金は1月に付けた過去最高値5,594.82ドルから約35%下落し、年初来では15%超の下落です。"},
+      "en": {"title": "Spot gold edges up to $3,641 on Dec 24, heading for third weekly loss", "summary": "Spot gold rose 0.5% to $3,641.19 an ounce on December 24 but was on track for a third straight weekly decline. Silver rose 1.2% to $42.52. Gold is down nearly 35% from its late-January record of $5,594.82 and more than 15% for the year."}
+    },
+    {
+      "sources": [
+        {"name": "Kitco News (Reuters)", "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"}
+      ],
+      "zh": {"title": "市場預期美聯儲2027年1月加息機率約85%；11月美國通脹放緩", "summary": "據CME FedWatch，市場認為美聯儲在2027年1月加息25個基點的機率約為85%，3月再加息的機率約為63%。路透社報導，美國11月通脹因能源價格下跌而如預期放緩，但基本物價壓力仍在；第三季美國經濟成長大幅加速。"},
+      "ja": {"title": "市場は2027年1月の米利上げを約85%織り込む　11月の米インフレは鈍化", "summary": "CMEのFedWatchによると、市場は2027年1月に0.25%の利上げが行われる確率を約85%、3月にさらに利上げが行われる確率を約63%と見ています。ロイターによると、11月の米インフレはエネルギー価格の下落で予想どおり鈍化しましたが、基調的な物価圧力は続いています。7〜9月期の米成長率は大きく加速しました。"},
+      "en": {"title": "Markets price roughly 85% chance of a January 2027 Fed hike; US November inflation cools", "summary": "According to CME FedWatch, cited by Reuters, markets see about an 85% chance of a 25 basis-point hike in January 2027 and about 63% for another in March. US inflation in November slowed as expected as energy costs fell, though underlying price pressures persisted, and third-quarter growth accelerated sharply."}
+    },
+    {
+      "sources": [
+        {"name": "European Central Bank", "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"}
+      ],
+      "zh": {"title": "歐洲央行12月17日升息25個基點；工作人員預測2026與2027年總體通脹均為3.1%", "summary": "歐洲央行理事會12月17日決定將三大政策利率上調25個基點。12月工作人員預測顯示，2026年與2027年總體通脹均為3.1%，剔除能源與食品的通脹分別為2.4%與2.8%；經濟成長預測分別為1.1%與1.4%。"},
+      "ja": {"title": "ECB、12月17日に0.25%利上げ　2026〜27年の総合インフレ見通しは3.1%", "summary": "欧州中央銀行（ECB）は12月17日、主要3金利を0.25%引き上げると決定しました。12月のスタッフ見通しでは、2026年と2027年の総合インフレ率はいずれも3.1%、エネルギーと食料を除くインフレ率は2026年2.4%、2027年2.8%とされています。実質成長率は2026年1.1%、2027年1.4%の見通しです。"},
+      "en": {"title": "ECB raises rates 25 bp on Dec 17; staff see 3.1% headline inflation in 2026 and 2027", "summary": "The ECB Governing Council raised its three key policy rates by 25 basis points on December 17. December staff projections put headline inflation at 3.1% in both 2026 and 2027, and inflation excluding energy and food at 2.4% and 2.8%. Growth is projected at 1.1% in 2026 and 1.4% in 2027."}
+    }
+  ]
+}
