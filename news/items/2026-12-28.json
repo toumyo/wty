@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "sources": [
+        {"name": "Spokesman-Review", "url": "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-"}
+      ],
+      "zh": {"title": "美股三大指數收高　平安夜半日盤", "summary": "12月24日半日交易，道瓊工業指數上漲432.69點（0.86%）收於50,539.15點，標普500指數上漲0.71%收於7,430.92點，納斯達克綜合指數上漲0.63%收於25,187.15點。成交量為104.2億股，低於近20個交易日平均的186億股。美中同意延長貿易休戰，以及大型科技股走強，是主要支撐。"},
+      "ja": {"title": "米主要3指数が上昇、クリスマスイブの短縮取引", "summary": "12月24日の短縮取引で、ダウ工業株30種平均は432.69ドル（0.86%）高の50,539.15ドル、S&P500種は0.71%高の7,430.92、ナスダック総合は0.63%高の25,187.15で終了しました。出来高は104.2億株と、直近20営業日平均の186億株を下回りました。米中貿易休戦の延長と大型株の上昇が支えとされています。"},
+      "en": {"title": "US stocks rise in shortened Christmas Eve session", "summary": "On Dec. 24, a shortened session, the Dow rose 432.69 points (0.86%) to 50,539.15, the S&P 500 gained 0.71% to 7,430.92, and the Nasdaq Composite added 0.63% to 25,187.15. Volume was 10.42 billion shares, below the 18.6 billion 20-session average. The six-month extension of the US-China trade truce and gains in megacap stocks were cited as support."}
+    },
+    {
+      "sources": [
+        {"name": "Spokesman-Review", "url": "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-"}
+      ],
+      "zh": {"title": "Anthropic股價收漲2.7%　早盤創上市後新高", "summary": "12月24日，Anthropic股價收漲2.7%，早盤一度創下上市後的新高，為當日主要個股異動之一。"},
+      "ja": {"title": "Anthropic株、2.7%高で引け　上場後の高値を一時更新", "summary": "12月24日、Anthropicの株価は2.7%高で引けました。取引序盤には上場後の高値を付けており、当日の主な個別銘柄の値動きの一つとして報じられています。"},
+      "en": {"title": "Anthropic shares close up 2.7% after post-debut high", "summary": "Anthropic closed 2.7% higher on Dec. 24 after touching a post-debut high in early trading, one of the notable individual stock moves of the session."}
+    },
+    {
+      "sources": [
+        {"name": "Zaikei (財経新聞)", "url": "https://www.zaikei.co.jp/article/20261225/884480.html"},
+        {"name": "Kabutan (株探)", "url": "https://s.kabutan.jp/news/n202612250078/"}
+      ],
+      "zh": {"title": "日經225收跌370點　半導體與AI股遭賣", "summary": "12月25日，日經225指數收於60,245.04點，下跌370.35點。報導指出，美國半導體股前一日下跌，加上有消息稱特朗普有意簽署加強半導體出口管制的法案，AI相關股遭拋售。海外投資人因聖誕假期入市減少，交易清淡。TOPIX於12月24日收於3,925.33點。"},
+      "ja": {"title": "日経平均は370円安の60,245円　半導体・AI株に売り", "summary": "12月25日の日経平均株価は370.35円安の60,245.04円で反落しました。前日の米国で半導体株が下落したことや、トランプ米大統領が半導体の輸出規制を強める法案に署名する意向と伝えられたことで、AI関連株に売りが出ました。海外勢の休暇入りで商いは低調でした。TOPIXは12月24日に3,925.33ポイントで終えています。"},
+      "en": {"title": "Nikkei 225 falls 370 yen to 60,245.04 as chip and AI stocks slide", "summary": "Japan's Nikkei 225 closed at 60,245.04 on Dec. 25, down 370.35 points, after US chip shares fell the previous session and reports said Trump intended to sign a bill tightening chip export controls. Overseas investors' holiday absence kept trading thin. The TOPIX closed at 3,925.33 on Dec. 24."}
+    },
+    {
+      "sources": [
+        {"name": "Zaikei (財経新聞)", "url": "https://www.zaikei.co.jp/article/20261225/884480.html"}
+      ],
+      "zh": {"title": "愛德萬測試、東京電子下跌　迅銷、泰爾茂逆勢上揚", "summary": "12月25日，愛德萬測試、東京電子、軟銀集團與TDK下跌。軟銀集團受美國媒體報導SB Energy暫緩IPO影響而走弱。迅銷、泰爾茂與Recruit Holdings則上漲。稀土相關股與抗量子密碼相關股持續獲得買盤。"},
+      "ja": {"title": "アドバンテスト・東エレクが下落、ファストリ・テルモは上昇", "summary": "12月25日、アドバンテスト、東京エレクトロン、ソフトバンクグループ、TDKが下落しました。ソフトバンクGは、米メディアがSBエナジーのIPO保留を報じたことを受けて弱含みました。ファーストリテイリング、テルモ、リクルートホールディングスは上昇しました。レアアース関連と耐量子暗号関連には買いが続きました。"},
+      "en": {"title": "Advantest and Tokyo Electron fall; Fast Retailing and Terumo rise", "summary": "On Dec. 25, Advantest, Tokyo Electron, SoftBank Group and TDK fell. SoftBank Group weakened after a US media report that it had put the IPO of SB Energy on hold. Fast Retailing, Terumo and Recruit Holdings rose, while rare-earth and post-quantum cryptography-related stocks kept drawing buying."}
+    },
+    {
+      "sources": [
+        {"name": "FXStreet", "url": "https://fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"}
+      ],
+      "zh": {"title": "日本央行加息25個基點　政策利率升至1.5%", "summary": "日本央行12月18日將政策利率上調25個基點至1.5%，為今年第三次加息，此前為1.25%。加息後，美元兌日圓在161.0至161.3之間波動。"},
+      "ja": {"title": "日銀、0.25%利上げで政策金利1.5%に", "summary": "日本銀行は12月18日、政策金利を0.25%引き上げ1.5%としました。今年3回目の利上げで、従来の水準は1.25%でした。利上げ後も、ドル円は161円前後で推移しました。"},
+      "en": {"title": "BOJ raises policy rate 25 bp to 1.5%, third hike of 2026", "summary": "The Bank of Japan on Dec. 18 raised its policy rate by 25 basis points to 1.5% from 1.25%, its third increase this year. USD/JPY traded between about 161.0 and 161.3 around the decision."}
+    },
+    {
+      "sources": [
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"}
+      ],
+      "zh": {"title": "日圓逼近162　市場關注干預底線", "summary": "12月16日，日圓對美元跌破162，接近約40年來的低位。7月日圓跌破163後，日美曾聯手買入逾15兆日圓（約960億美元）加以支撐。財務大臣片山皋月承諾將採取「果斷行動」，市場則認為160日圓中段附近是事實上的底線。"},
+      "ja": {"title": "円、162円に迫る　介入の節目に注目", "summary": "12月16日、円は対ドルで162円を割り込み、約40年ぶりの安値圏に近づきました。7月に163円を下回った後、日米が協調して15兆円超の円買い介入を行いました。片山財務相は「果断な対応」を掲げており、市場では160円台半ばが事実上の防衛ラインとみられています。"},
+      "en": {"title": "Yen nears 162 per dollar; intervention line in focus", "summary": "On Dec. 16 the yen weakened past 162 per dollar, close to a 40-year low. After the yen sank below 163 in July, Japan and the US coordinated purchases of over 15 trillion yen (about $96 billion). Finance Minister Satsuki Katayama has promised \"decisive action,\" and State Street's Masahiko Loo cited a de facto line in the mid-160s."}
+    },
+    {
+      "sources": [
+        {"name": "Virginia Business", "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/"}
+      ],
+      "zh": {"title": "11月核心PCE升至3.4%　市場押注1月加息", "summary": "美國經濟分析局數據顯示，11月PCE物價指數年增3.8%，低於10月的3.9%，但核心PCE升至3.4%，為三年來最高。聯準會12月將政策利率升至4.00%至4.25%，幾乎所有官員都預期2027年至少再加息兩次。CME FedWatch顯示，1月加息25個基點的機率約85%。"},
+      "ja": {"title": "11月コアPCE 3.4%に上昇、1月利上げ観測が強まる", "summary": "米経済分析局（BEA）によると、11月のPCE物価指数は前年同月比3.8%と、10月の3.9%からわずかに低下しました。一方、コアPCEは3.4%と3年ぶりの高水準です。FRBは12月に政策金利を4.00〜4.25%へ引き上げ、CMEフェドウォッチでは1月の0.25%利上げ確率が約85%とされています。"},
+      "en": {"title": "November core PCE rises to 3.4%, January hike odds near 85%", "summary": "BEA data show November PCE inflation at 3.8% year over year, down from 3.9% in October, while core PCE rose to 3.4%, its highest in three years. The Fed raised rates to 4.00%–4.25% in early December, nearly all policymakers see at least two more hikes in 2027, and CME FedWatch puts the chance of a January quarter-point hike at about 85%."}
+    },
+    {
+      "sources": [
+        {"name": "USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"}
+      ],
+      "zh": {"title": "美國第三季GDP年化增長4.3%", "summary": "報導指出，美國第三季GDP按年率計算增長4.3%。同時，11月的通膨數據顯示基礎物價壓力仍在，市場持續押注聯準會明年加息。"},
+      "ja": {"title": "米国7〜9月期GDP、年率4.3%増", "summary": "報道によると、米国の7〜9月期GDPは年率換算で4.3%増加しました。11月のインフレ指標では基調的な物価圧力が示され、FRBの利上げ観測は続いています。"},
+      "en": {"title": "US Q3 GDP grows at 4.3% annualized pace", "summary": "US GDP grew at an annualized 4.3% in the third quarter, according to a report that also noted underlying price pressure in November inflation data, keeping bets on Fed hikes alive."}
+    },
+    {
+      "sources": [
+        {"name": "Le Temps", "url": "https://www.letemps.ch/en/economy/finance/european-central-bank-raises-rates-one-last-time-in-2026"}
+      ],
+      "zh": {"title": "歐洲央行加息25個基點　存款利率升至2.75%", "summary": "歐洲央行12月17日將三大政策利率上調25個基點，存款利率升至2.75%，為繼6月、9月後今年第三次加息。央行將2027年通膨預測由2.5%上調至3.1%，並將2026年經濟增長預測上調0.2個百分點至1.1%。拉加德將於2月卸任、出任世界經濟論壇主席，繼任者為帕布羅·埃爾南德斯·德科斯。"},
+      "ja": {"title": "ECB、25bp利上げ　預金金利は2.75%に", "summary": "ECBは12月17日に主要3政策金利を0.25%引き上げ、預金ファシリティ金利は2.75%となりました。6月、9月に続く今年3回目の利上げです。2027年のインフレ見通しは2.5%から3.1%へ上方修正されました。ラガルド総裁は2月に退任して世界経済フォーラムのトップに就く予定で、後任はパブロ・エルナンデス・デ・コス氏とされています。"},
+      "en": {"title": "ECB raises rates 25 bp; deposit rate to 2.75%", "summary": "The ECB on Dec. 17 raised its three key rates by 25 basis points, lifting the deposit rate to 2.75% after hikes in June and September. It raised its 2027 inflation forecast to 3.1% from 2.5% and its 2026 growth forecast to 1.1%. Lagarde leaves in February to head the World Economic Forum; her successor is named as Pablo Hernández de Cos."}
+    },
+    {
+      "sources": [
+        {"name": "China Daily", "url": "https://www.chinadaily.com.cn/a/202612/22/WS6b29d884e4b03ebf851a3b55.html"}
+      ],
+      "zh": {"title": "中國前11個月人民幣貸款增加11.64兆元", "summary": "中國人民銀行數據顯示，1至11月人民幣貸款增加11.64兆元，貸款餘額283.55兆元，年增4.6%。社會融資規模存量餘額為470.67兆元，年增7%；M2年增7.1%。11月新增企業貸款加權平均利率約2.9%，較上年低約20個基點。"},
+      "ja": {"title": "中国の1〜11月人民元貸出は11.64兆元増", "summary": "中国人民銀行の統計によると、1〜11月の人民元貸出は11.64兆元増加し、残高は283.55兆元（前年比4.6%増）となりました。社会融資規模の残高は470.67兆元（前年比7%増）、M2は前年比7.1%増です。11月の企業向け新規貸出金利は加重平均で約2.9%と、前年より約20ベーシスポイント低くなりました。"},
+      "en": {"title": "China's yuan loans rise 11.64 trillion yuan in January–November", "summary": "According to the PBOC, yuan loans rose 11.64 trillion yuan from January to November, with the outstanding balance at 283.55 trillion (up 4.6%). Total social financing stock reached 470.67 trillion yuan (up 7%), and M2 grew 7.1%. The weighted average rate on new corporate loans in November was about 2.9%, roughly 20 basis points lower than a year earlier."}
+    },
+    {
+      "sources": [
+        {"name": "ABC7 (AP)", "url": "https://abc7.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/"}
+      ],
+      "zh": {"title": "美中貿易休戰延長六個月　至2027年7月10日", "summary": "美中同意將貿易休戰延長六個月，期限至2027年7月10日，雙方將維持較低關稅並放寬部分出口限制。原定1月10日到期的休戰因此延後。此項延長在特朗普與習近平會晤一周後宣布，特朗普表示「雙方將避免進一步升級」。中國商務部確認延長。"},
+      "ja": {"title": "米中、貿易休戦を2027年7月10日まで6か月延長", "summary": "米中は貿易休戦を6か月延長し、2027年7月10日までとすることで合意しました。双方は関税を低水準に保ち、多くの輸出制限を緩和します。元の休戦は1月10日に期限を迎える予定でした。トランプ大統領は「双方は今後の段階的な激化を避ける」と述べ、中国商務省も延長を確認しています。"},
+      "en": {"title": "US and China extend trade truce six months to July 10, 2027", "summary": "The US and China agreed to extend their trade truce by six months, to July 10, 2027, keeping tariffs low and easing many export restrictions. The truce had been set to expire Jan. 10. Trump said \"both sides will avoid further escalation,\" and China's Commerce Ministry confirmed the extension."}
+    },
+    {
+      "sources": [
+        {"name": "ABC7 (AP)", "url": "https://abc7.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/"}
+      ],
+      "zh": {"title": "美國國會通過先進晶片對華出口限制法案　北京警告反制", "summary": "美國國會通過一項兩黨法案，限制先進電腦晶片輸往中國等國家。特朗普對NBC表示計劃簽署，但同一篇報導後文又稱他未明確表態，並表示美國仍會對外銷售晶片，只是「水準會略低」。中國外交部發言人郭嘉昆稱該法案「嚴重損害雙邊關係」，北京已警告可能採取反制措施。"},
+      "ja": {"title": "米議会、先端半導体の対中輸出規制法案を可決　中国が反発", "summary": "米議会は先端コンピュータ半導体の中国など向け輸出を制限する超党派法案を可決しました。トランプ大統領はNBCに署名する意向を示したと伝えられましたが、記事後半では署名の有無を明確にしていないとされています。中国外交部の郭嘉昆報道官は法案が「両国関係を深刻に損なう」と非難し、北京は対抗措置の可能性を警告しました。"},
+      "en": {"title": "Congress passes bipartisan bill curbing advanced chip exports; China objects", "summary": "Congress passed a bipartisan bill restricting exports of advanced computer chips to countries including China. Trump told NBC he planned to sign it, though the same report later says he gave no clear indication, and said chip sales abroad would continue \"at a little bit lower level.\" China's Foreign Ministry said the bill \"seriously undermines bilateral relations,\" and Beijing has warned of possible countermeasures."}
+    },
+    {
+      "sources": [
+        {"name": "Nation Thailand (Reuters)", "url": "https://www.nationthailand.com/news/world/40075037"},
+        {"name": "Khaleej Times", "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"}
+      ],
+      "zh": {"title": "布蘭特原油約90.8美元　中東風險溢價降溫", "summary": "12月24日，布蘭特原油約為每桶90.80美元，WTI原油下跌0.36美元至80.93美元。特朗普表示美國對伊朗「目前沒有立即行動計畫」，降低了市場為供應保障支付的風險溢價。美國原油庫存在截至12月18日當週增加82.8萬桶，市場亦預期2027年全球石油將供過於求。布蘭特原油今年預計上漲48%。"},
+      "ja": {"title": "ブレント90.80ドル前後　中東リスクプレミアムが後退", "summary": "12月24日、ブレント先物は90.80ドル前後、WTI先物は36セント安の80.93ドルで取引を終えました。トランプ大統領がイランへの「当面の軍事行動計画はない」と述べ、供給リスクのプレミアムが縮小しました。米国の原油在庫は前週比82.8万バレル増加し、2027年の世界的な供給過剰観測も重しとなりました。ブレントの2026年の上昇率は48%とされています。"},
+      "en": {"title": "Brent near $90.80, WTI $80.93 as Iran risk premium fades", "summary": "Brent was around $90.80 a barrel on Dec. 24, and WTI fell 36 cents to $80.93. Trump said the US had \"no immediate plan\" for new action against Iran, reducing the risk premium traders paid for supply protection. US crude stocks rose 828,000 barrels in the week to Dec. 18, and expectations of a 2027 global surplus also weighed. Brent is on track for a 48% gain in 2026."}
+    },
+    {
+      "sources": [
+        {"name": "Nation Thailand (Reuters)", "url": "https://www.nationthailand.com/news/world/40075037"},
+        {"name": "Khaleej Times", "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"}
+      ],
+      "zh": {"title": "阿曼海域油輪遇襲　胡塞武裝稱打擊沙特能源設施", "summary": "英國海事貿易行動中心（UKMTO）表示，12月24日阿曼附近海域的油輪與拖船遭擊中，其中一起造成多人傷亡。胡塞武裝聲稱襲擊了沙特阿拉伯吉贊港、Uthmaniyah天然氣廠及利雅德的沙特阿美設施。霍爾木茲海峽附近的航運襲擊仍在持續。"},
+      "ja": {"title": "オマーン沖でタンカー攻撃、フーシ派はサウジ施設を攻撃と主張", "summary": "英国海上貿易作戦機関（UKMTO）によると、12月24日にオマーン沖でタンカーと曳船が攻撃を受け、うち1件では複数の死傷者が出ました。フーシ派はサウジアラビアのジャザン港、ウスマニヤ・ガス施設、リヤドのサウジアラムコ施設を攻撃したと主張しています。ホルムズ海峡周辺での海運への攻撃は続いています。"},
+      "en": {"title": "Tanker and tug struck off Oman; Houthis claim attacks on Saudi energy sites", "summary": "According to UKMTO, a tanker and a tug were hit off Oman on Dec. 24, with one strike causing multiple casualties. The Houthis said they attacked Saudi Arabia's Jazan port, the Uthmaniyah gas plant and Aramco facilities in Riyadh. Attacks on shipping around the Strait of Hormuz continued, according to the report."}
+    },
+    {
+      "sources": [
+        {"name": "USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"}
+      ],
+      "zh": {"title": "現貨黃金約3,646美元　白金漲逾3%", "summary": "12月24日，黃金上漲0.37%至每盎司3,646.49美元，白銀上漲1.44%至43.11美元，白金上漲約3.3%至約1,396美元。美元走軟，以及金價跌至3,580美元附近後的買盤支撐金價。但1月加息機率約85%，加上10年期美債收益率接近5%，持有不生息黃金的機會成本偏高。"},
+      "ja": {"title": "金3,646ドル前後　プラチナは3%超高", "summary": "12月24日、金は0.37%高の1オンス3,646.49ドル、銀は1.44%高の43.11ドル、プラチナは約3.3%高の約1,396ドルとなりました。ドル安と3,580ドル付近での押し目買いが支えとなった一方、1月利上げの確率が約85%とされ、米10年債利回りも約5%と、利息を生まない金の魅力は抑えられました。"},
+      "en": {"title": "Gold near $3,646; platinum up about 3%", "summary": "On Dec. 24, gold rose 0.37% to $3,646.49 an ounce, silver gained 1.44% to $43.11 and platinum rose about 3.3% to roughly $1,396. A weaker dollar and buying after a dip toward $3,580 supported prices, but an 85% chance of a January Fed hike and a 10-year Treasury yield near 5% raised the opportunity cost of holding non-yielding gold."}
+    }
+  ]
+}
