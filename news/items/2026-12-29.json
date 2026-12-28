@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}],
+      "zh": {"title": "美股周一收跌　标普500跌0.16%、纳指跌0.38%", "summary": "12月28日（周一）美股三大指数收低。标普500指数收于7,418.97点，下跌0.16%；道琼斯工业指数收于50,481.92点，下跌0.11%；纳斯达克综合指数收于25,090.63点，下跌0.38%。对美国打击古巴以及AI芯片出口管制法案的担忧是主要拖累。投资者同时关注周三将公布的美联储会议纪要。"},
+      "ja": {"title": "米主要3指数が続落　キューバ攻撃と半導体規制が重荷", "summary": "12月28日（月）の米株式市場で主要3指数は下落しました。S&P500種は0.16%安の7,418.97、ダウ工業株30種平均は0.11%安の50,481.92、ナスダック総合は0.38%安の25,090.63で終了しました。米国によるキューバ攻撃と、AI半導体の輸出規制法案をめぐる不透明感が売り材料となりました。"},
+      "en": {"title": "US stocks slip as Cuba strike and chip-curb worries weigh", "summary": "On Monday, Dec. 28, the S&P 500 fell 0.16% to 7,418.97, the Dow lost 0.11% to 50,481.92 and the Nasdaq Composite dropped 0.38% to 25,090.63. Worries over a US strike on Cuba and an uncertain outlook for an AI chip export-control bill were the main drags. Investors also awaited Wednesday's release of Federal Reserve minutes."}
+    },
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}],
+      "zh": {"title": "美军打击古巴哈瓦那军事设施　航空股下跌", "summary": "美国打击了哈瓦那的一处军事设施和造船厂，特朗普称目的是消除古巴的无人机和导弹项目。美国联邦航空管理局禁止美国航空公司进入古巴领空，美国航空当日取消了两国间的全部航班。美国航空、达美、联合和捷蓝盘初跌幅均超过2%，皇家加勒比游轮开盘时一度下跌近4%。"},
+      "ja": {"title": "米軍がハバナの施設を攻撃、航空株とクルーズ株が下落", "summary": "米国はハバナの軍事施設と造船所を攻撃しました。トランプ大統領は、キューバの攻撃型ドローンとミサイル計画の排除が目的だと述べています。米連邦航空局（FAA）は米国の航空会社によるキューバ領空への進入を禁止し、アメリカン航空は両国間の全便を取り消しました。米大手航空株は寄り付きで2%超下落し、ロイヤル・カリビアンも一時約4%安となりました。"},
+      "en": {"title": "US strikes Havana military site; airlines and cruise stocks fall", "summary": "The US struck a military facility and shipyard in Havana, with Trump saying the aim was to eliminate Cuba's offensive drone and missile program. The FAA barred US airlines from Cuban airspace, and American Airlines canceled all flights between the two countries that day. American, Delta, United and JetBlue each fell more than 2% in early trading, while Royal Caribbean dropped nearly 4% at the open."}
+    },
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}],
+      "zh": {"title": "特朗普称不签署芯片出口法案　芯片股盘中走弱", "summary": "特朗普表示不会签署加强对华AI芯片出口管制的法案，并称该法案会损害美中关系；报道称该法案仍将在无其签署的情况下成为法律。美光盘中下跌约3%，SK海力士约4%，英伟达约2%，英伟达开盘时市值蒸发约750亿美元，随后跌幅部分收窄。"},
+      "ja": {"title": "トランプ氏、対中AI半導体規制法に署名せず　半導体株が下落", "summary": "トランプ大統領は、対中AI半導体輸出規制を強める法案に署名しない考えを示し、米中関係を損なうと述べました。報道によると、法案は大統領の署名がなくても成立する見通しです。マイクロン（約3%安）、SKハイニックス（約4%安）、エヌビディア（約2%安）が取引中に下落し、エヌビディアは寄り付き時点で約750億ドルの時価総額を失いました。"},
+      "en": {"title": "Trump says he won't sign chip-export bill; chip stocks slide", "summary": "Trump said he would not sign the AI chip export-control bill, which he said harms US-China relations, though the bill is still set to become law without his signature. Micron fell about 3% and SK Hynix about 4% in intraday trading, and Nvidia dropped about 2%, costing roughly $75 billion in market value at the open. Losses later pared."}
+    },
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}],
+      "zh": {"title": "稀土股逆势走强　USA Rare Earth涨约9%", "summary": "同一交易日，稀土相关股与芯片股、航空股的走势形成对比。USA Rare Earth盘中上涨约9%，MP Materials上涨超过4%。"},
+      "ja": {"title": "レアアース関連株が上昇　USAレア・アース約9%高", "summary": "同日、レアアース関連株は半導体株や航空株と対照的に上昇しました。USA Rare Earthは取引中に約9%高、MP Materialsは4%超上昇しました。"},
+      "en": {"title": "Rare earth stocks rise: USA Rare Earth up about 9%", "summary": "In the same session, rare earth shares bucked the declines in chip and airline stocks. USA Rare Earth rose about 9% in trading and MP Materials gained more than 4%."}
+    },
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}],
+      "zh": {"title": "莫德纳盘中跌近8%　比特币约4.87万美元", "summary": "莫德纳盘中下跌近8%，但今年以来股价仍上涨近700%。比特币下跌约1.8%至约4.87万美元，年内跌幅约45%。"},
+      "ja": {"title": "モデルナは約8%安、ビットコインは約4.87万ドル", "summary": "モデルナは取引中に約8%下落しましたが、今年に入ってからの上昇率は約700%に上ります。ビットコインは約1.8%安の約4万8,700ドルとなり、年初来では約45%下落しています。"},
+      "en": {"title": "Moderna falls nearly 8% intraday; bitcoin near $48,700", "summary": "Moderna fell nearly 8% in trading, though it remains up nearly 700% this year. Bitcoin slipped about 1.8% to roughly $48,700 and is down about 45% year to date."}
+    },
+    {
+      "sources": [{"name": "Zaikei (財経新聞)", "url": "https://www.zaikei.co.jp/article/20261228/884709.html"}],
+      "zh": {"title": "日经225收跌297点　跌破6万点", "summary": "12月28日，日经225指数收于59,947.27点，下跌297.77点（约0.49%）。美国半导体出口管制法案的不确定性压制半导体相关股，半导体设备与存储芯片股领跌，爱德万测试、东京电子、SoftBank集团等下跌，TOPIX则上涨。美国市场12月25日休市，海外线索有限，年末参与者稀少，成交金额约5.12万亿日元。"},
+      "ja": {"title": "日経平均は297円安、6万円を割り込む", "summary": "12月28日の日経平均株価は297.77円安の59,947.27円で終了し、約0.49%下落しました。米国の半導体輸出規制法案への不透明感から半導体関連株が売られ、半導体製造装置やメモリ関連株が下げを主導しました。アドバンテスト、東京エレクトロン、ソフトバンクグループなどが下落した一方、東証株価指数（TOPIX）は上昇しました。売買代金は約5兆1,176億円でした。"},
+      "en": {"title": "Nikkei 225 slips below 60,000 on chip-curb worries", "summary": "The Nikkei 225 closed at 59,947.27 on Dec. 28, down 297.77 points (about 0.49%), falling below 60,000. Uncertainty over the US chip export-control bill weighed on semiconductor stocks, with chip-equipment and memory names leading the decline, including Advantest, Tokyo Electron and SoftBank Group. The TOPIX rose. Trading value was about 5.12 trillion yen, with thin year-end participation and few overseas cues after the US Christmas closure."}
+    }
+  ]
+}
