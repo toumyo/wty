@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "美股三大指數小幅收跌 科技股再度拖累", "summary": "12月29日（週二）標普500指數下跌0.34%，連續第二個交易日收跌；那斯達克綜合指數下跌0.61%，道瓊斯工業平均指數下跌0.05%，幾乎持平。大型高估值科技股為主要拖累。標普500指數50日均線跌破200日均線，為2025年4月以來首次，部分交易員視為看跌訊號。"},
+      "ja": {"title": "米主要3指数は小幅安 ハイテク株が再び重荷", "summary": "12月29日（火）、S&P500は0.34%安と2営業日連続で下落し、ナスダック総合は0.61%安、ダウ工業株30種平均は0.05%安でほぼ横ばいでした。大型の高PER科技株が相場の重しとなりました。S&P500の50日移動平均線が200日移動平均線を下回ったのは2025年4月以来初めてで、一部の投資家はこれを弱気のサインとみています。"},
+      "en": {"title": "US stocks slip as big tech drags indexes lower", "summary": "On Tuesday, Dec. 29, the S&P 500 fell 0.34% for its second straight loss, the Nasdaq Composite dropped 0.61%, and the Dow Jones Industrial Average edged down 0.05%. Large, high-valuation tech stocks were among the biggest drags. The S&P 500's 50-day average fell below its 200-day average for the first time since April 2025, a pattern some traders read as bearish."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "美光跌4.5%，記憶體晶片股承壓", "summary": "美光科技（Micron）下跌4.54%，半導體ETF SMH下跌1.70%，輝達（NVIDIA）下跌1.23%。市場擔憂中國長鑫存儲（CXMT）的技術進展將加劇記憶體晶片競爭。"},
+      "ja": {"title": "マイクロン4.5%安、メモリ半導体株に売り", "summary": "マイクロン・テクノロジーは4.54%下落し、半導体ETF（SMH）は1.70%、エヌビディアは1.23%下げました。中国の長鑫存儲（CXMT）との競争激化への懸念が背景とされています。"},
+      "en": {"title": "Micron falls 4.5% as memory chip stocks slide", "summary": "Micron fell 4.54%, the SMH chip ETF lost 1.70%, and Nvidia dropped 1.23%. Concern over competition from China's CXMT weighed on memory-chip names."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "Alphabet跌1.6%，披露網路入侵事件", "summary": "Alphabet（GOOGL）下跌1.59%。公司此前披露遭遇網路入侵，有程式碼遭複製，涉及其兩款Gemini AI模型。"},
+      "ja": {"title": "アルファベット1.6%安、サイバー侵入を公表", "summary": "アルファベット（GOOGL）は1.59%下落しました。同社はサイバー侵入によりGeminiの2つのAIモデルのコードが複製されたことを公表しています。"},
+      "en": {"title": "Alphabet slips 1.6% after disclosing cyber intrusion", "summary": "Alphabet (GOOGL) fell 1.59% after disclosing a cyber intrusion that copied code from two of its Gemini AI models."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "美國10年期公債殖利率升至5.07%，7年期國債拍賣偏弱", "summary": "12月29日，10年期美債殖利率報5.068%，高於前一日收盤的5.036%；30年期為5.506%。440億美元的7年期國債拍賣殖利率為4.985%，投標倍數僅2.30倍，為2021年12月以來同期限最低水準。"},
+      "ja": {"title": "米10年債利回り5.07%に上昇、7年債入札は低調", "summary": "12月29日の取引中、10年債利回りは5.068%と前日終値の5.036%から上昇しました。30年債は5.506%。440億ドルの7年債入札は利回り4.985%、応札倍率2.30倍で、2021年12月以来の低水準です。"},
+      "en": {"title": "10-year Treasury yield rises to 5.07%; weak 7-year auction", "summary": "The 10-year Treasury yield was 5.068% on Dec. 29, up from 5.036% at Monday's close; the 30-year was 5.506%. A $44 billion seven-year note auction cleared at 4.985% with a 2.30 bid-to-cover, the lowest for that tenor since December 2021."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "WTI原油在80美元附近震盪", "summary": "12月29日美東時間早盤，WTI二月期貨報每桶79.84美元，與前一日結算價79.89美元基本持平，盤中曾觸及81.18美元。"},
+      "ja": {"title": "WTI原油、80ドル近辺で推移", "summary": "12月29日午前の米東部時間、WTI2月限は1バレル79.84ドルで、前日の決済価格79.89ドルとほぼ同水準でした。取引中には81.18ドルまで上昇する場面もありました。"},
+      "en": {"title": "WTI crude hovers near $80", "summary": "Early on Dec. 29 (ET), February WTI traded at $79.84 a barrel, roughly flat from Monday's $79.89 settlement, after touching as high as $81.18."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "Moderna勝訴，Arbutus股價重挫18%", "summary": "上訴法院裁定支持Moderna。Arbutus Biopharma（ABUS）下跌18.21%，Moderna（MRNA）則上漲6.89%。"},
+      "ja": {"title": "モデルナ勝訴、アーバスは18%安", "summary": "控訴裁判所がモデルナに有利な判断を示しました。アーバス・バイオファーマ（ABUS）は18.21%下落し、モデルナ（MRNA）は6.89%上昇しました。"},
+      "en": {"title": "Moderna wins appeal; Arbutus shares sink 18%", "summary": "An appeals court ruled for Moderna. Arbutus Biopharma (ABUS) fell 18.21%, while Moderna (MRNA) rose 6.89%."}
+    },
+    {
+      "sources": [{"name": "財経オンライン（ザイ）", "url": "https://www.zaikei.co.jp/article/20261229/884921.html"}, {"name": "CRYPTO TIMES", "url": "https://crypto-times.jp/news-nikkei-808-yen-60755-close-1229/"}],
+      "zh": {"title": "日經225指數收漲808點，重回6萬點上方", "summary": "12月29日，日經225指數收於60,755.81點，上漲808.54點（+1.35%），結束三個交易日的下跌，並以當日最高點收盤。TOPIX收於3,956.62點，上漲1.02%。美國半導體股反彈，帶動東京股市買盤。"},
+      "ja": {"title": "日経平均、808円高の6万755円で引け 6万円台を回復", "summary": "日経平均株価は前日比808.54円（1.35%）高の60,755.81円で引けました。3営業日ぶりの反発で、高値引けです。TOPIXは1.02%高の3,956.62。米国の半導体株の反発が買いを誘いました。"},
+      "en": {"title": "Nikkei 225 closes above 60,000 after 808-point gain", "summary": "The Nikkei 225 closed at 60,755.81, up 808.54 points (+1.35%). It was the index's first gain after three sessions of declines, and it closed at its high of the day. TOPIX rose 1.02% to 3,956.62. A rebound in U.S. chip stocks drove buying."}
+    },
+    {
+      "sources": [{"name": "CRYPTO TIMES", "url": "https://crypto-times.jp/news-nikkei-808-yen-60755-close-1229/"}, {"name": "財経オンライン（ザイ）", "url": "https://www.zaikei.co.jp/article/20261229/884932.html"}],
+      "zh": {"title": "Advantest與東京電子撐起指數，合計貢獻約303日圓", "summary": "Advantest（6857）上漲3.3%至27,200日圓，東京電子（8035）上漲2.9%至8,220日圓。兩者合計推動日經225指數上漲約303日圓，約佔當日漲幅的四成。東證主板逾1,000檔個股上漲，約佔全市場七成。"},
+      "ja": {"title": "アドバンテスト・東エレクが指数を押し上げ、寄与は約303円", "summary": "アドバンテスト（6857）は3.3%高の27,200円、東京エレクトロン（8035）は2.9%高の8,220円でした。両社で日経平均の上昇分の約4割、303円分に相当します。プライム市場では1,000銘柄超、約7割が上昇しました。"},
+      "en": {"title": "Advantest and Tokyo Electron lift Nikkei by about 303 yen", "summary": "Advantest (6857) rose 3.3% to 27,200 yen and Tokyo Electron (8035) rose 2.9% to 8,220 yen. Together they accounted for about 303 yen, or roughly 40%, of the index's gain. Over 1,000 Prime-market stocks, about 70% of the market, advanced."}
+    },
+    {
+      "sources": [{"name": "財経オンライン（ザイ）", "url": "https://www.zaikei.co.jp/article/20261229/884932.html"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"}],
+      "zh": {"title": "日圓在1美元兌162日圓附近徘徊，市場關注干預", "summary": "12月29日日圓在1美元兌162日圓附近交易。今年7月日圓跌破163時，日美曾聯手干預，買入超過15兆日圓（約960億美元）。日本財務大臣片山皋月承諾將果斷應對，但分析人士認為日本的干預能力已不如以往。"},
+      "ja": {"title": "円は1ドル=162円近辺、介入警戒続く", "summary": "12月29日、円は1ドル=162円近辺で推移しました。7月に1ドル=163円を割り込んだ際には、日米協調で15兆円超（約960億ドル）の円買い介入が行われました。片山財務相は断固とした対応を約束していますが、アナリストは介入余地は以前より小さいとみています。"},
+      "en": {"title": "Yen near 162 per dollar; intervention risk in focus", "summary": "The yen traded near 162 per dollar on Dec. 29. After it fell below 163 in July, Japan and the U.S. coordinated purchases of more than 15 trillion yen (about $96 billion). Finance Minister Satsuki Katayama has pledged decisive action, though analysts say Japan is less well positioned to intervene than before."}
+    },
+    {
+      "sources": [{"name": "Business Today", "url": "https://www.businesstoday.com.my/2026/12/18/breaking-bank-of-japan-raises-interest-rates-to-31-year-high/"}],
+      "zh": {"title": "日本央行12月加息至1.5%，為1995年以來最高", "summary": "日本央行於12月18日將政策利率上調25個基點至1.5%，為1995年以來最高水準。表決以7比2通過，鴿派委員淺田統與佐藤綾乃反對加息。市場關注植田和男總裁會後記者會上對2027年加息節奏的指引。"},
+      "ja": {"title": "日銀、政策金利を1.5%に引き上げ 1995年以来の高水準", "summary": "日銀は12月18日、政策金利を0.25%引き上げて1.5%としました。1995年以来の高水準です。決定は7対2で、ハト派の浅田統委員と佐藤綾乃委員が反対しました。市場は2027年の利上げペースに関する植田総裁の発言に注目しています。"},
+      "en": {"title": "BOJ raises rates to 1.5%, highest since 1995", "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on Dec. 18, the highest since 1995, by a 7–2 vote. Dovish members Toichiro Asada and Ayano Sato dissented. Markets are watching for signals on the pace of hikes in 2027."}
+    },
+    {
+      "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"}, {"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "聯準會12月加息至4%–4.25%，會議紀要週三公布", "summary": "聯準會於12月9日加息25個基點，將聯邦基金利率目標區間升至4.00%–4.25%。據報導，官員預期至少還將有兩次加息。12月會議紀要定於12月30日（週三）公布。"},
+      "ja": {"title": "FRB、12月に0.25%利上げ 政策金利4.00〜4.25%、議事要旨は30日", "summary": "FRBは12月9日に0.25%利上げし、政策金利の誘導目標レンジを4.00〜4.25%としました。報道によると、少なくとも追加で2回の利上げが示唆されています。12月会合の議事要旨は12月30日（水）に公表予定です。"},
+      "en": {"title": "Fed hiked to 4.00–4.25% in December; minutes due Wednesday", "summary": "The Fed raised its target range by a quarter point to 4.00%–4.25% on Dec. 9 and signaled at least two more increases, according to reports. Minutes from the December meeting are due Wednesday, Dec. 30."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"}],
+      "zh": {"title": "11月PCE物價年增3.8%，核心PCE升至3.4%", "summary": "美國11月個人消費支出（PCE）物價指數年增3.8%，低於10月修正後的3.9%。核心PCE年增3.4%，為2023年11月以來最高。11月個人消費支出月增0.4%，個人所得月增0.3%。"},
+      "ja": {"title": "11月PCE物価は前年比3.8%、コアは3.4%で2023年11月以来の高水準", "summary": "米国の11月PCE物価指数は前年同月比3.8%で、10月の改定値3.9%から低下しました。コアPCEは3.4%と上昇し、2023年11月以来の高水準です。個人消費支出は前月比0.4%増、個人所得は0.3%増でした。"},
+      "en": {"title": "November PCE inflation 3.8%; core rises to 3.4%", "summary": "U.S. headline PCE prices rose 3.8% year on year in November, down from a revised 3.9% in October. Core PCE rose to 3.4%, the highest since November 2023. Consumer spending rose 0.4% month on month and personal income 0.3%."}
+    },
+    {
+      "sources": [{"name": "Euronews", "url": "https://euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"}],
+      "zh": {"title": "歐洲央行12月加息25個基點，存款利率升至2.75%", "summary": "歐洲央行於12月17日加息25個基點，存款便利利率升至2.75%，為2025年初以來最高，也是今年第三次加息。拉加德表示理事會「籠罩在不確定性的雲霧之中」，並指出11月預測發布後能源價格仍持續上漲。"},
+      "ja": {"title": "ECB、12月に0.25%利上げ 預金ファシリティ金利は2.75%", "summary": "ECBは12月17日に政策金利を0.25%引き上げ、預金ファシリティ金利を2.75%としました。2025年初め以来の高水準で、今年3回目の利上げです。ラガルド総裁は理事会が「不確実性の雲に覆われている」と述べ、11月の見通し公表後もエネルギー価格が上昇したと指摘しました。"},
+      "en": {"title": "ECB hikes 25 bp to 2.75% deposit rate, third hike of 2026", "summary": "The ECB raised its deposit facility rate by 25 basis points to 2.75% on Dec. 17, its highest since early 2025 and its third increase this year. Lagarde said the Governing Council is \"under a cloud of uncertainty,\" and that energy prices kept rising after the November projections."}
+    },
+    {
+      "sources": [{"name": "FXStreet", "url": "https://fxstreet.com/news/china-signals-further-monetary-easing-at-central-economic-work-conference-202612101025"}],
+      "zh": {"title": "中國中央經濟工作會議釋出寬鬆信號，將降息並下調準備金率", "summary": "新華社報導，中國將運用降息和降準來保持流動性充裕，並加大財政支持力度。政策層承諾保持人民幣匯率在合理、均衡水平上基本穩定。具體幅度與時間尚未公布。"},
+      "ja": {"title": "中国、中央経済工作会議で利下げと預金準備率引き下げを示唆", "summary": "新華社の報道によると、中国は利下げと預金準備率（RRR）の引き下げにより流動性を十分に保つ方針です。財政支出の強化も打ち出し、人民元は合理的かつ均衡のとれた水準で基本的に安定させるとしています。具体的な幅や時期は示されていません。"},
+      "en": {"title": "China signals rate and reserve-ratio cuts at economic work conference", "summary": "Xinhua reported that China will use interest rate cuts and reserve requirement ratio reductions to keep liquidity ample, and will deliver stronger fiscal support. Policymakers pledged to keep the yuan broadly stable at a reasonable and balanced level. No sizes or timing were given."}
+    },
+    {
+      "sources": [{"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],
+      "zh": {"title": "古巴局勢與晶片出口限制擔憂，拖累市場情緒", "summary": "12月29日的市場報導指出，美國對古巴的軍事行動，以及對半導體出口限制的擔憂，壓抑了投資人情緒。"},
+      "ja": {"title": "キューバ情勢と半導体輸出規制への懸念、相場心理を圧迫", "summary": "12月29日の米株市場の解説では、米国によるキューバへの軍事行動と、半導体輸出規制への懸念が投資家心理の重しとして挙げられました。"},
+      "en": {"title": "Cuba strikes and chip export curbs weigh on sentiment", "summary": "Market coverage on Dec. 29 cited U.S. strikes on Cuba and worries over chip export limits as weights on investor sentiment."}
+    }
+  ]
+}
