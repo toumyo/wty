@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "sources": [{"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"}, {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"}],
+      "zh": {"title": "美股三大指數齊跌 道指跌1%", "summary": "12月30日（週三）道瓊工業指數收於49,962.51點，下跌1%；標普500指數收於7,331.44點，下跌0.8%，為連續第三個交易日走低；納斯達克綜合指數收於24,729.82點，下跌0.8%。年末交投清淡。"},
+      "ja": {"title": "米国株3指数そろって下落 ダウは1%安", "summary": "12月30日（水）のダウ平均は1%安の49,962.51ドル、S&P500種指数は0.8%安の7,331.44、ナスダック総合指数は0.8%安の24,729.82で取引を終えた。S&P500は3営業日続落。年末の薄商いの中で売りが広がった。"},
+      "en": {"title": "Dow falls 1%; S&P 500 posts third straight loss", "summary": "The Dow closed down 1% at 49,962.51 on Wednesday, December 30. The S&P 500 fell 0.8% to 7,331.44 for its third straight losing session, and the Nasdaq Composite lost 0.8% to 24,729.82. Trading was thin, as is typical at year-end."}
+    },
+    {
+      "sources": [{"name": "TLDR", "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni"}, {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"}],
+      "zh": {"title": "科技股領跌 輝達跌2.5%、Meta跌2.3%", "summary": "美股下跌主要由科技與人工智慧相關股票拖累，標普500約86%的成分股收跌。輝達下跌2.5%，Meta下跌2.3%，蘋果下跌1%，Alphabet下跌約1.2%。同日美國國債殖利率普遍回落，油價亦下跌。"},
+      "ja": {"title": "ハイテク株が下落を主導 エヌビディア2.5%安、メタ2.3%安", "summary": "米株の下落はハイテク・AI関連株が主導し、S&P500構成銘柄の約86%が下落で終えた。エヌビディアは2.5%安、メタは2.3%安、アップルは1%安、アルファベットは約1.2%安。米国債利回りは概ね低下し、原油価格も下落した。"},
+      "en": {"title": "Tech leads the sell-off as Nvidia slips 2.5%", "summary": "Technology and AI stocks led the decline, with about 86% of S&P 500 companies closing lower. Nvidia fell 2.5%, Meta 2.3%, Apple 1% and Alphabet about 1.2%. Treasury yields mostly eased and oil prices fell."}
+    },
+    {
+      "sources": [{"name": "TLDR", "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni"}, {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"}, {"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes"}],
+      "zh": {"title": "聯準會會議紀要偏鷹 官員擔憂通膨與加息風險", "summary": "聯準會12月會議紀要顯示，官員認為通膨仍然偏高，並提示關稅、能源成本與AI數據中心建設帶來的風險；部分官員支持加息半個百分點。CME FedWatch數據顯示，市場預期1月加息的機率約85%。紀要公布後，股市跌幅一度擴大。"},
+      "ja": {"title": "FRB議事要旨、インフレと利上げリスクに警戒感", "summary": "12月開催のFOMC議事要旨では、インフレが依然高いとの見方が示され、関税・エネルギーコスト・AIデータセンター投資に伴うリスクも指摘された。一部の参加者は0.5%ポイントの利上げを支持したという。CMEのFedWatchによると、1月に利上げが行われる確率は約85%。議事要旨の発表後、株価の下落が拡大した。"},
+      "en": {"title": "Fed minutes flag persistent inflation and possible hikes", "summary": "Minutes from the December FOMC meeting showed officials see inflation as elevated and flagged risks from tariffs, energy costs and AI data-center buildouts. Some officials backed a half-point rate increase. CME FedWatch put the chance of a January hike at about 85%, and stocks deepened their losses after the release."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"}, {"name": "U.S. House Clerk", "url": "https://clerk.house.gov/Votes/2026382"}],
+      "zh": {"title": "美國對華AI晶片出口限制法案通過 半導體股走弱", "summary": "美國眾議院12月21日以331比0通過「出口管制現代化法」（S. 6088），禁止核發向中國出售最強大AI晶片的許可，並針對晶片製造設備。總統表示不會簽署，但不會阻止其成為法律，該法將於1月1日生效。12月28日盤前，輝達與AMD各跌約2.5%，美光跌3.3%。"},
+      "ja": {"title": "対中AIチップ輸出規制法が成立へ 半導体株に売り", "summary": "米下院は12月21日、「輸出管制近代化法」（S.6088）を331対0で可決した。最先端AIチップの対中輸出ライセンス付与を禁じ、半導体製造装置も対象とする。トランプ大統領は署名しないが成立を阻止しない考えを示し、1月1日に施行される。12月28日のプレマーケットではエヌビディアとAMDが約2.5%安、マイクロンが3.3%安となった。"},
+      "en": {"title": "US export bill targets AI chip sales to China; chip stocks slide", "summary": "The House passed the Export Controls Modernization Act (S. 6088) 331-0 on December 21. It bars licenses for sales of the most powerful AI chips to China and targets chipmaking equipment. The President said he would not sign it but would not block it from becoming law, and it takes effect January 1. In premarket trading on December 28, Nvidia and AMD fell about 2.5% each and Micron fell 3.3%."}
+    },
+    {
+      "sources": [{"name": "TLDR", "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni"}],
+      "zh": {"title": "Snap大漲5.7% 同意支付約3.5億美元和解", "summary": "Snap同意支付約3.5億美元，與多個州就其功能影響未成年人沉迷的指控達成和解，股價上漲5.7%。網絡安全股同日走強，Okta上漲4.8%，CrowdStrike上漲3.4%。"},
+      "ja": {"title": "スナップ5.7%高、約3.5億ドルの和解に合意 サイバー株も上昇", "summary": "スナップは、未成年者の依存を助長する機能をめぐる複数の州の訴えについて約3.5億ドルを支払い和解することに合意し、株価は5.7%上昇した。同日、サイバーセキュリティ株も買われ、オクタは4.8%高、クラウドストライクは3.4%高となった。"},
+      "en": {"title": "Snap jumps 5.7% after agreeing to pay about $350 million", "summary": "Snap agreed to pay about $350 million to settle state claims over features alleged to harm children through addictive design, and its shares rose 5.7%. Cybersecurity stocks also rallied, with Okta up 4.8% and CrowdStrike up 3.4%."}
+    },
+    {
+      "sources": [{"name": "ATPAGES", "url": "https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/"}, {"name": "OANDA Japan", "url": "https://www.oanda.jp/lab-education/market_news/mn_1051278_202612301752/"}],
+      "zh": {"title": "日經平均收於61,060.46點 年度漲幅創歷史新高", "summary": "12月30日（大納會）日經平均收於61,060.46日圓，上漲0.50%，年末收盤首度站上6萬點。全年漲幅為10,720.98日圓，超過2025年的10,444.94日圓，連續第二年刷新年度漲幅紀錄。TOPIX收於3,981.45點，上漲0.63%。"},
+      "ja": {"title": "日経平均が61,060.46円で大納会 年間上昇幅は過去最大", "summary": "12月30日の日経平均株価は前日比304.65円（0.50%）高の61,060.46円で取引を終えた。年末の終値として初めて6万円台に乗せた。年間上昇幅は10,720.98円で、2025年（10,444.94円）を上回り、2年連続で過去最大を更新した。TOPIXは0.63%高の3,981.45。"},
+      "en": {"title": "Nikkei closes 2026 at 61,060.46 with record annual gain", "summary": "The Nikkei 225 closed at 61,060.46 on December 30, the final trading day of the year, up 0.50%. It finished above 60,000 on a year-end close for the first time. Its 2026 gain of 10,720.98 yen topped 2025's 10,444.94 yen, a record for a second straight year. The TOPIX rose 0.63% to 3,981.45."}
+    },
+    {
+      "sources": [{"name": "ATPAGES", "url": "https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/"}, {"name": "OANDA Japan", "url": "https://www.oanda.jp/lab-education/market_news/mn_1051278_202612301752/"}],
+      "zh": {"title": "日股個股分化 迅銷、瑞可利推升指數 東京電子拖累", "summary": "日經平均開盤後因美股半導體股走弱一度下跌逾200日圓，午後回升收漲。推升指數的主要是迅銷（優衣庫）、瑞可利與鎧俠，分別貢獻約31.55、29.33、25.27日圓；東京威力科創下跌，拖累約42.48日圓。海運股上漲4.34%，為板塊首位。"},
+      "ja": {"title": "日本株は銘柄で明暗 ファーストリテイリングとリクルートが押し上げ、東京エレクトロンが重荷", "summary": "寄り付き後、米国の半導体株安を受けて一時200円超下落したが、午後に持ち直した。寄与度はファーストリテイリング（+31.55円）、リクルートHD（+29.33円）、キオクシアHD（+25.27円）がプラス、東京エレクトロン（-42.48円）が最大のマイナスだった。業種では海運業が4.34%高で首位。"},
+      "en": {"title": "Fast Retailing and Recruit lift Japanese shares; Tokyo Electron weighs", "summary": "The Nikkei fell more than 200 yen after the open following weakness in US chip stocks, then recovered into the close. Fast Retailing (+31.55 yen), Recruit (+29.33 yen) and Kioxia (+25.27 yen) added the most to the index, while Tokyo Electron cost it about 42.48 yen. Marine transport was the top sector, up 4.34%."}
+    },
+    {
+      "sources": [{"name": "ATPAGES", "url": "https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/"}],
+      "zh": {"title": "日本電氣股價創26年新高 報道指網絡攻擊憂慮推動買盤", "summary": "NEC（6701）收於6,198日圓，上漲2.99%，股價創26年來新高。日本經濟新聞報道稱，市場對網絡攻擊的擔憂是買盤的背景。"},
+      "ja": {"title": "NEC、26年ぶり高値 サイバー攻撃懸念で買い", "summary": "NEC（6701）は前日比2.99%高の6,198円で、26年ぶりの高値を付けた。日本経済新聞の報道として、サイバー攻撃への懸念が背景にあるとされている。"},
+      "en": {"title": "NEC hits 26-year high on cyberattack concerns", "summary": "NEC (6701) rose 2.99% to 6,198 yen, its highest level in 26 years. Nikkei reported that concerns about cyberattacks were behind the move."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"}],
+      "zh": {"title": "日本央行加息至1.5% 為1995年以來最高政策利率", "summary": "日本銀行12月18日將政策利率由1.25%上調至1.50%，為約31年來最高水準。表決以7比2通過，反對者主張維持利率不變。日銀表示，基礎通膨已大致達到2%目標，價格上漲壓力正明顯擴散至消費者物價。11月全國CPI同比上漲2.5%。"},
+      "ja": {"title": "日銀、政策金利を1.5%へ引き上げ 約31年ぶりの高水準", "summary": "日本銀行は12月18日、政策金利を1.25%から1.50%に引き上げることを決めた。1995年以来の高水準となる。決定は7対2の賛成多数で、2人の審議委員は据え置きを主張した。日銀は基調的な物価上昇率が概ね2%に達し、価格上昇圧力が消費者物価に明確に広がっているとしている。11月の全国CPIは前年比2.5%上昇。"},
+      "en": {"title": "Bank of Japan raises policy rate to 1.5%, highest since 1995", "summary": "On December 18 the BOJ raised its policy rate from 1.25% to 1.50%, the highest in about 31 years. The decision passed 7-2, with two members voting to hold. The bank said underlying inflation is generally at its 2% target and that price pressures are clearly spreading to consumer prices. November nationwide CPI rose 2.5% from a year earlier."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"}],
+      "zh": {"title": "歐洲央行加息25個基點至2.75% 上調2027年通膨預測", "summary": "歐洲央行12月17日將存款便利利率上調0.25個百分點至2.75%，為今年第三次加息。工作人員將2027年整體通膨預測由2.5%上調至3.1%。央行未就後續利率路徑作出承諾，將逐次會議決定。"},
+      "ja": {"title": "ECB、利上げで預金ファシリティ金利2.75%に 2027年の物価見通しを上方修正", "summary": "ECBは12月17日、預金ファシリティ金利を0.25%ポイント引き上げ2.75%とした。今年3回目の利上げ。2027年のヘッドライン・インフレ見通しは2.5%から3.1%に上方修正された。今後の金利経路は事前に約束せず、会合ごとに判断するとしている。"},
+      "en": {"title": "ECB hikes 25bp to 2.75%, lifts 2027 inflation forecast to 3.1%", "summary": "On December 17 the ECB raised its deposit facility rate by 25 basis points to 2.75%, its third hike this year. Staff raised their 2027 headline inflation projection from 2.5% to 3.1%. The ECB is not pre-committing to a rate path and will decide at each meeting."}
+    },
+    {
+      "sources": [{"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes"}],
+      "zh": {"title": "黃金跌至五週低點 現貨金約3,528美元", "summary": "12月30日早盤，現貨黃金報每盎司3,528.40美元，下跌0.39%，為五週來低點；現貨白銀下跌1.28%，報約40.55美元。市場等待聯準會會議紀要，美元走強與美債殖利率上升構成壓力。"},
+      "ja": {"title": "金価格が5週間ぶり安値、スポットは3,528ドル台", "summary": "12月30日早朝、スポット金は1オンス3,528.40ドルで0.39%安となり、5週間ぶりの安値を付けた。スポット銀は1.28%安の約40.55ドル。FOMC議事要旨の発表を控え、ドル高と米長期金利の上昇が重しとなった。"},
+      "en": {"title": "Gold slides to five-week low near $3,528 an ounce", "summary": "Spot gold traded at $3,528.40 an ounce early on December 30, down 0.39% and at a five-week low. Spot silver fell 1.28% to about $40.55. Gold was pressured by a stronger dollar and higher yields ahead of the Fed minutes."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"}, {"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes"}],
+      "zh": {"title": "原油走低 WTI約76美元、布蘭特約85美元", "summary": "12月30日，WTI原油報約76.7至76.9美元，布蘭特原油約85.2美元，均明顯下跌。EIA數據顯示，美國原油庫存增幅約500萬桶，低於市場預期的850萬桶。"},
+      "ja": {"title": "原油安 WTIは約76ドル、ブレントは約85ドル", "summary": "12月30日、WTIは約76.7～76.9ドル、ブレントは約85.2ドルと、いずれも大きく下落した。EIAのデータでは米原油在庫の増加幅が500万バレルと、市場予想の850万バレルを下回った。"},
+      "en": {"title": "Oil falls; WTI near $76.7, Brent near $85.2", "summary": "WTI traded near $76.7 to $76.9 a barrel and Brent near $85.2 on December 30, both sharply lower. EIA data showed a 5.0 million barrel build in US crude inventories, smaller than the 8.5 million barrel industry estimate."}
+    },
+    {
+      "sources": [{"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes"}],
+      "zh": {"title": "美元指數逼近22個月高點 10年期美債殖利率約5.09%", "summary": "12月30日早盤，美元指數約106.93，為近22個月來高點；10年期美國國債殖利率約5.085%。市場預期聯準會1月可能再次加息。"},
+      "ja": {"title": "ドル指数、約22カ月ぶり高値圏 米10年債利回りは約5.09%", "summary": "12月30日早朝、ドル指数は約106.93と約22カ月ぶりの高水準。米10年債利回りは約5.085%。市場は1月の利上げ観測を強めている。"},
+      "en": {"title": "Dollar index near 22-month high; 10-year yield about 5.09%", "summary": "Early on December 30 the dollar index was near 106.93, its highest in almost 22 months, and the 10-year Treasury yield was about 5.085%. Markets are weighing a further Fed rate hike in January."}
+    },
+    {
+      "sources": [{"name": "BusinessToday (Malaysia)", "url": "https://www.businesstoday.com.my/2026/12/22/pboc-to-maintain-loose-policy-stance-in-2027/"}],
+      "zh": {"title": "中國LPR連續19個月不變 1年期3.00%、5年期3.50%", "summary": "中國人民銀行公布的貸款市場報價利率（LPR）維持不變，1年期為3.00%，5年期為3.50%，已連續19個月未調整。有媒體報道稱，央行將在2027年維持「適度寬鬆」的貨幣政策。"},
+      "ja": {"title": "中国LPR 19カ月連続据え置き 1年物3.00%、5年物3.50%", "summary": "中国の貸出市場報価金利（LPR）は1年物3.00%、5年物3.50%で据え置かれ、19カ月連続で変更がない。媒体の報道によると、2027年も「適度に緩和的」な金融政策を維持する方針とされる。"},
+      "en": {"title": "China holds LPR at 3.00% and 3.50% for 19th straight month", "summary": "China's one-year and five-year loan prime rates were left unchanged at 3.00% and 3.50%, the 19th consecutive month without a change. Media reports say the PBOC plans to keep a moderately loose stance into 2027."}
+    },
+    {
+      "sources": [{"name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes"}],
+      "zh": {"title": "美國10月房價下跌0.6%", "summary": "美國10月房價下跌0.6%。有報道將房價走弱與借貸成本上升聯繫起來。"},
+      "ja": {"title": "米住宅価格、10月は0.6%下落", "summary": "米国の住宅価格は10月に0.6%下落した。報道は借入コストの上昇との関連を指摘している。"},
+      "en": {"title": "US house prices fall 0.6% in October", "summary": "US house prices fell 0.6% in October. The report links the decline to higher borrowing costs."}
+    }
+  ]
+}
