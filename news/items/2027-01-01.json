@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}, {"name": "Invezz", "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"}],
+      "zh": {"title": "美股三大指數收跌 年內仍全數上漲", "summary": "12月31日（週四）道瓊工業指數約收於49,520點，下跌0.9%；標普500指數收於7,265.61點，下跌0.9%；納斯達克綜合指數收於24,493.17點，下跌0.96%。三大指數已連續四個交易日下跌，但2026年全年道指、標普500與納指分別仍上漲約3%、6.1%與5.4%。"},
+      "ja": {"title": "米3指数そろって反落 年間では全て上昇", "summary": "12月31日（木）のダウ平均は約49,520ドルと0.9%安、S&P500種指数は7,265.61と0.9%安、ナスダック総合指数は24,493.17と0.96%安で終えた。3指数とも4営業日続落。ただ2026年通年ではダウが約3%、S&P500が6.1%、ナスダックが5.4%それぞれ上昇した。"},
+      "en": {"title": "Dow, S&P 500 and Nasdaq slip, but all three gain for 2026", "summary": "The Dow closed near 49,520 on Thursday, December 31, down about 0.9%. The S&P 500 fell 0.90% to 7,265.61 and the Nasdaq Composite lost 0.96% to 24,493.17. All three indexes fell for a fourth straight session, but they still finished 2026 up about 3%, 6.1% and 5.4%."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}],
+      "zh": {"title": "油價大漲 布蘭特單日升逾7%", "summary": "市場擔憂美國可能再度對伊朗發動攻擊，12月31日布蘭特原油3月合約收於90.33美元，上漲7.13%；WTI原油2月合約收於80.87美元，上漲5.91%。2026年全年布蘭特上漲約48%，WTI上漲近41%。標普500十一大板塊中，只有能源板塊收漲。"},
+      "ja": {"title": "原油急騰 ブレントは一日で7%超高", "summary": "米国がイランへの新たな攻撃を検討しているとの観測から原油が急伸した。ブレント3月限は7.13%高の90.33ドル、WTI2月限は5.91%高の80.87ドルで終えた。2026年通年ではブレントが約48%、WTIが約41%上昇。S&P500種の業種別では、エネルギーのみが上昇した。"},
+      "en": {"title": "Oil jumps more than 6% on fears of new US strikes on Iran", "summary": "Brent (March) settled at $90.33, up 7.13%, and US crude (February) at $80.87, up 5.91%, as traders weighed the possibility of new US attacks on Iran. For 2026, Brent rose about 48% and US crude nearly 41%. Energy was the only S&P 500 sector to finish higher."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}],
+      "zh": {"title": "霍爾木茲海峽有七艘船觸雷", "summary": "伊朗軍方表示，12月31日凌晨至當日，霍爾木茲海峽附近有七艘船隻觸及水雷。聯合海事資訊中心統計，12月份共有22艘船隻在該海峽遇襲。伊朗外長阿拉格齊在Telegram發文稱「不要威脅我們」。"},
+      "ja": {"title": "ホルムズ海峡で船舶7隻が機雷に接触か", "summary": "イラン軍は、12月31日（木）未明から当日にかけてホルムズ海峡付近で7隻の船舶が機雷に接触したと発表した。合同海事情報センターによると、12月中に同海峡で襲撃を受けた船舶は計22隻。アラグチ外相はTelegramに「我々を脅すな」と投稿した。"},
+      "en": {"title": "Seven ships reportedly hit mines near the Strait of Hormuz", "summary": "Iran's army said seven ships hit naval mines near the Strait of Hormuz overnight into Thursday, December 31. The Joint Maritime Information Center counted 22 vessels struck in the strait during December. Foreign Minister Abbas Araghchi posted \"Do not threaten us\" on Telegram."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}, {"name": "Invezz", "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"}],
+      "zh": {"title": "美國10年期公債殖利率升至5.21%", "summary": "12月31日10年期美債殖利率升至5.21%，高於前一交易日的5.06%，為年末水準自1999年以來最高，2025年底則為4.18%。能源成本上升加劇通膨擔憂，並降低市場對聯準會降息的預期。"},
+      "ja": {"title": "米10年債利回り5.21%に上昇 年末水準で1999年以来の高さ", "summary": "12月31日の10年物国債利回りは5.21%と、前日の5.06%から上昇した。年末時点の水準としては1999年以来の高さで、2025年末の4.18%から大きく上がった。エネルギー価格の上昇でインフレ懸念が強まり、FRBの利下げ期待が後退したとされる。"},
+      "en": {"title": "10-year Treasury yield rises to 5.21%, highest year-end level since 1999", "summary": "The 10-year yield rose to 5.21% from 5.06% the previous session, its highest year-end level since 1999 and up from 4.18% at the end of 2025. Higher energy costs revived inflation worries and reduced expectations for Fed rate cuts."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}, {"name": "Invezz", "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"}],
+      "zh": {"title": "特朗普宣布1月1日起對精煉銅課徵15%關稅", "summary": "特朗普宣布自2027年1月1日起對精煉銅進口課徵15%關稅，並於2028年1月升至30%。受此消息提振，Comex銅期貨上漲10.06%，Freeport-McMoRan上漲12.53%，Hudbay Minerals上漲13.05%，Ivanhoe Electric上漲16.67%。"},
+      "ja": {"title": "精製銅の輸入に1月1日から15%関税", "summary": "トランプ大統領は、精製銅の輸入に2027年1月1日から15%の関税を課すと発表した。2028年1月には30%に引き上げられる。コメックス銅先物は10.06%高となり、フリーポート・マクモランは12.53%、ハドベイ・ミネラルズは13.05%、アイバンホー・エレクトリックは16.67%上昇した。"},
+      "en": {"title": "15% tariff on refined copper imports starts January 1", "summary": "Trump announced a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% in January 2028. Comex copper futures rose 10.06%, and copper miners rallied: Freeport-McMoRan gained 12.53%, Hudbay Minerals 13.05% and Ivanhoe Electric 16.67%."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}],
+      "zh": {"title": "航空與郵輪股大跌 JetBlue下跌13%", "summary": "12月31日，JetBlue下跌13.13%，Frontier下跌10.29%，Norwegian Cruise Line下跌5.06%，United下跌4.21%，Carnival下跌4.00%。同日油價大漲。"},
+      "ja": {"title": "航空・クルーズ株が急落 ジェットブルーは13%安", "summary": "12月31日、ジェットブルーは13.13%安、フロンティア航空は10.29%安、ノルウェージャン・クルーズ・ラインは5.06%安、ユナイテッド航空は4.21%安、カーニバルは4.00%安で終えた。同じ日に原油は大きく上昇した。"},
+      "en": {"title": "Airline and cruise stocks sell off; JetBlue down 13%", "summary": "On December 31, JetBlue fell 13.13%, Frontier 10.29%, Norwegian Cruise Line 5.06%, United 4.21% and Carnival 4.00%. Oil prices rose sharply the same day."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}, {"name": "Invezz", "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"}],
+      "zh": {"title": "半導體股收低 美光跌2.61%、輝達跌1.33%", "summary": "12月31日，美光下跌2.61%，博通下跌1.74%，AMD下跌1.41%，輝達下跌1.33%。市場在即將生效的美國對華AI晶片出口限制法案前走弱。費城半導體指數2026年全年上漲約31%，但第四季下跌約27%。"},
+      "ja": {"title": "半導体株が軟調 マイクロンは2.61%安", "summary": "12月31日、マイクロンは2.61%安、ブロードコムは1.74%安、AMDは1.41%安、エヌビディアは1.33%安で終えた。対中AIチップ輸出規制法の施行を前に、半導体株は弱含んだ。フィラデルフィア半導体指数は2026年に約31%上昇したが、第4四半期は約27%下落した。"},
+      "en": {"title": "Chip stocks slip ahead of China AI export law", "summary": "On December 31, Micron fell 2.61%, Broadcom 1.74%, AMD 1.41% and Nvidia 1.33%, as chip stocks weakened ahead of the China AI chip export law. The Philadelphia Semiconductor Index gained about 31% in 2026 after falling about 27% in the fourth quarter."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}],
+      "zh": {"title": "Anthropic股價收跌5.65% 收於144.70美元", "summary": "Anthropic（ANT）12月31日收跌5.65%，收於144.70美元。報道稱，自1月5日起最多可出售3.03億股。"},
+      "ja": {"title": "Anthropic株が5.65%安 144.70ドルで終了", "summary": "Anthropic（ANT）は12月31日に5.65%安の144.70ドルで終えた。報道によると、1月5日以降に最大3億300万株が売却可能になる。"},
+      "en": {"title": "Anthropic shares fall 5.65% to $144.70", "summary": "Anthropic (ANT) closed down 5.65% at $144.70 on December 31. According to the report, up to 303 million more shares can be sold from January 5."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}],
+      "zh": {"title": "初請失業金人數增至18.8萬人", "summary": "截至12月26日當週，美國初請失業救濟金人數為18.8萬人，高於前一週修正後的18.2萬人，但低於經濟學家預期的19萬人。續請人數減少1,000人至163.7萬人。"},
+      "ja": {"title": "米新規失業保険申請は18.8万件 予想をやや下回る", "summary": "12月26日までの週の新規失業保険申請件数は18.8万件となり、前週の修正値18.2万件から増加した。ただし市場予想の19万件は下回った。継続受給者数は1,000人減の163.7万人。"},
+      "en": {"title": "Jobless claims rise to 188,000, slightly below forecasts", "summary": "Initial jobless claims rose to 188,000 for the week ended December 26, from a revised 182,000, but came in below the 190,000 economists expected. Continuing claims fell by 1,000 to 1.637 million."}
+    },
+    {
+      "sources": [{"name": "Weekly Japan Economics", "url": "https://weeklyjapaneconomics.substack.com/p/japans-market-gained-a-record-10721"}],
+      "zh": {"title": "日經225 2026年上漲21.3% 為史上最大點數漲幅", "summary": "日經225指數於12月30日收於61,060.46點，全年上漲約10,721點（21.3%），為該指數歷史上最大的年度點數漲幅，也是首次在年末收於6萬點以上。TOPIX以3,981.45點收盤，全年上漲16.8%，年末收盤創歷史新高。"},
+      "ja": {"title": "日経平均2026年は過去最大の上昇幅 TOPIXは年末最高値", "summary": "日経平均株価は12月30日の大納会で61,060.46円で終えた。年間の上昇幅は約10,721円（21.3%）で、年間の値幅としては過去最大。年末終値で初めて6万円を超えた。TOPIXは3,981.45で終わり、年間上昇率は16.8%、年末終値として過去最高となった。"},
+      "en": {"title": "Nikkei 225 ends 2026 up 21.3%, its biggest annual point gain", "summary": "The Nikkei 225 closed 2026 at 61,060.46 on December 30, up about 10,721 points (21.3%) for the year, the largest annual point gain in its history. It closed a year above 60,000 for the first time. The TOPIX finished at 3,981.45, up 16.8% for the year, with a record year-end close."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}, {"name": "Invezz", "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"}],
+      "zh": {"title": "2026年個股年度回顧：Moderna漲逾750%、輝達跌約28%", "summary": "2026年全年，Moderna上漲逾750%，Fortinet股價接近三倍，Apple上漲約24%。輝達下跌約28%，Fair Isaac下跌約65%，為標普500全年跌幅最大的股票。標普500資訊科技板塊全年上漲約7%，但第四季下跌逾16%。"},
+      "ja": {"title": "2026年の個別株回顧 モデルナは750%超高、エヌビディアは約28%安", "summary": "2026年通年では、モデルナが750%超上昇し、フォーティネットは約3倍になった。アップルは約24%高。一方、エヌビディアは約28%安、フェアアイザックは約65%安で、S&P500種で年間の下落率が最大だった。S&P500情報技術セクターは年間で約7%高となったが、第4四半期は16%超下落した。"},
+      "en": {"title": "2026 in review: Moderna up over 750%, Nvidia down about 28%", "summary": "For 2026, Moderna rose more than 750% and Fortinet nearly tripled, while Apple gained about 24%. Nvidia fell about 28% and Fair Isaac about 65%, the largest annual drop in the S&P 500. The S&P 500 IT sector gained about 7% for the year but fell more than 16% in the fourth quarter."}
+    },
+    {
+      "sources": [{"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"}, {"name": "The Bay Area Brief", "url": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"}],
+      "zh": {"title": "美股1月4日恢復交易 關注就業數據與1月FOMC", "summary": "美股1月1日休市，下一個交易日為1月4日（週一）。市場將關注1月就業數據、第四季財報，以及聯準會1月26至27日的會議。12月會議紀要顯示，多數官員預期將有進一步升息。"},
+      "ja": {"title": "米株は1月4日に再開 1月の雇用統計とFOMCに注目", "summary": "米株式市場は1月1日が休場で、次の取引は1月4日（月）。投資家は1月の雇用統計、第4四半期決算、1月26〜27日の連邦公開市場委員会（FOMC）に注目している。12月の議事要旨では、多くの当局者が今後の利上げを見込んでいることが示された。"},
+      "en": {"title": "US stocks reopen January 4; jobs data and January Fed meeting in focus", "summary": "US stock markets were closed on January 1 and reopen Monday, January 4. Traders are watching January jobs data, fourth-quarter earnings and the Fed's January 26–27 meeting. December's minutes showed most officials expect further rate increases."}
+    },
+    {
+      "sources": [{"name": "Invezz", "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"}],
+      "zh": {"title": "縮短的假期週 道指與標普500各跌逾2%", "summary": "在假期縮短的一週內，道瓊工業指數與標普500指數各下跌超過2%，納斯達克綜合指數下跌約3%。"},
+      "ja": {"title": "短縮された週の米株 ダウとS&P500は2%超安", "summary": "休暇で短縮された一週間で、ダウ平均とS&P500種指数はそれぞれ2%以上下落し、ナスダック総合指数は約3%下落した。"},
+      "en": {"title": "Holiday-shortened week: Dow and S&P 500 each down over 2%", "summary": "In the holiday-shortened week, the Dow and S&P 500 each fell more than 2%, and the Nasdaq Composite lost about 3%."}
+    }
+  ]
+}
