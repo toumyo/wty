@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "sources": [{"name": "ABC News", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"}],
+      "zh": {"title": "美股12月30日小幅收跌，科技股拖累", "summary": "12月30日道指下跌1%至49,962.51点，标普500指数下跌0.8%至7,331.44点，纳斯达克综合指数下跌0.8%至24,729.82点。科技股带动抛售，成交量清淡，英伟达下跌2.5%。"},
+      "ja": {"title": "米株、12月30日は小安い ハイテク株が重荷", "summary": "12月30日のダウ平均は1%安の49,962.51ドル、S&P500種は0.8%安の7,331.44、ナスダック総合は0.8%安の24,729.82で引けた。ハイテク株中心に売られ、出来高は少なかった。エヌビディアは2.5%下落した。"},
+      "en": {"title": "US stocks edge lower on Dec 30 as tech weighs", "summary": "On Dec 30 the Dow fell 1% to 49,962.51, the S&P 500 slipped 0.8% to 7,331.44 and the Nasdaq Composite lost 0.8% to 24,729.82. Selling was led by technology stocks on light volume, and Nvidia fell 2.5%."}
+    },
+    {
+      "sources": [
+        {"name": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"},
+        {"name": "The Bay Area Brief", "url": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"}
+      ],
+      "zh": {"title": "美股2026年最后交易日连跌四日，全年仍录得上涨", "summary": "12月31日标普500指数下跌0.9%至7,265.61点，道指下跌0.88%至49,520.78点，纳斯达克综合指数下跌0.96%至24,493.17点，为连续第四个交易日下跌。全年来看，标普500指数上涨约6.1%，纳斯达克上涨5.4%，道指上涨约3%。"},
+      "ja": {"title": "米株、2026年最終日も4日続落 年間では上昇", "summary": "12月31日のS&P500種は0.9%安の7,265.61で、4営業日続落した。ダウ平均は0.88%安の49,520.78、ナスダック総合は0.96%安の24,493.17。年間では、S&P500種が約6.1%、ナスダックが5.4%、ダウ平均が約3%の上昇となった。"},
+      "en": {"title": "US stocks end 2026 with a fourth straight loss, still up for the year", "summary": "On Dec 31 the S&P 500 fell 0.9% to 7,265.61, the Dow slipped 0.88% to 49,520.78 and the Nasdaq Composite lost 0.96% to 24,493.17, the fourth straight losing session. For 2026 the S&P 500 gained about 6.1%, the Nasdaq 5.4% and the Dow about 3%."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"}],
+      "zh": {"title": "美联储纪要：几乎所有官员认为仍需加息", "summary": "美联储12月8至9日会议的纪要于12月30日公布。会议将联邦基金利率上调0.25个百分点至4.00%–4.25%，12名投票委员全部支持。纪要显示，几乎所有官员认为进一步加息可能是合适的。12月利率预测中，2027年的中位数为4.6%，高于9月的4.1%，18名官员中有17人预计2027年底利率将高于当前区间。"},
+      "ja": {"title": "FRB議事要旨、ほぼ全員が追加利上げを支持", "summary": "12月8〜9日のFOMC議事要旨が12月30日に公表された。政策金利は0.25%ポイント引き上げられ4.00〜4.25%となり、投票メンバー12人全員が賛成した。議事要旨では、ほぼ全ての参加者が追加利上げが適切になりうると判断したことが示された。12月時点の2027年の金利見通しの中央値は4.6%で、9月の4.1%から上方修正された。"},
+      "en": {"title": "Fed minutes: almost all officials see more rate hikes ahead", "summary": "Minutes of the Dec 8–9 FOMC, released Dec 30, show the Fed raised rates by 25 basis points to 4.00%–4.25% with all 12 voting members in favor. Almost all officials judged further increases likely appropriate. The December median projection for 2027 is 4.6%, up from 4.1% in September, and 17 of 18 officials expect the rate to end 2027 above the current range."}
+    },
+    {
+      "sources": [{"name": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"}],
+      "zh": {"title": "美债收益率大幅上升，半导体股走弱", "summary": "12月31日10年期美债收益率上升15个基点至5.21%，2年期升至4.98%，30年期升至5.59%。费城半导体指数下跌1.6%，美光科技下跌2.6%。"},
+      "ja": {"title": "米長期金利が上昇、半導体株は下落", "summary": "12月31日、10年物米国債利回りは15bp上昇の5.21%、2年物は4.98%、30年物は5.59%となった。フィラデルフィア半導体指数は1.6%安、マイクロン・テクノロジーは2.6%安。"},
+      "en": {"title": "US yields jump and chip stocks slide on Dec 31", "summary": "On Dec 31 the 10-year Treasury yield rose 15 basis points to 5.21%, the 2-year to 4.98% and the 30-year to 5.59%. The PHLX Semiconductor index fell 1.6%, and Micron Technology dropped 2.6%."}
+    },
+    {
+      "sources": [
+        {"name": "Here Rock Hill", "url": "https://www.hererockhill.com/2027/01/01/us-stocks-end-2026-fourth-straight-decline/"},
+        {"name": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"}
+      ],
+      "zh": {"title": "布伦特原油涨逾7%，美伊军事行动传闻推升油价", "summary": "12月31日布伦特原油上涨7.1%，收于每桶90.33美元，原因是有报道称特朗普政府正在讨论对伊朗采取新的军事行动。能源股走强，雪佛龙上涨1.29%，埃克森美孚上涨1.19%；航空股则因燃料成本上升下跌，捷蓝航空下跌13.13%，Frontier Group下跌10.29%。"},
+      "ja": {"title": "ブレント原油、7%超高 対イラン軍事行動の報道で", "summary": "12月31日のブレント原油は7.1%高の1バレル90.33ドルで引けた。トランプ政権がイランへの新たな軍事行動を協議しているとの報道が材料となった。エネルギー株は上昇し、シェブロンは1.29%高、エクソンモービルは1.19%高。一方、燃料費の上昇を受けて航空株は売られ、ジェットブルーは13.13%安、Frontier Groupは10.29%安となった。"},
+      "en": {"title": "Brent jumps over 7% as reports of possible US military action on Iran lift oil", "summary": "Brent crude settled 7.1% higher at $90.33 a barrel on Dec 31, after reports that the Trump administration was discussing new military action against Iran. Energy stocks rose (Chevron +1.29%, Exxon Mobil +1.19%), while airlines fell on fuel costs, with JetBlue down 13.13% and Frontier Group down 10.29%."}
+    },
+    {
+      "sources": [{"name": "CNA（中央社）", "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx"}],
+      "zh": {"title": "日经225指数12月30日收于61,060点，年末收盘首次突破6万点", "summary": "12月30日（大纳会）日经225指数上涨304.65点（0.5%），收于61,060.46点，为年末收盘首次站上6万点。2026年全年上涨21.3%，涨幅超过1万点，为历史上最大的年度点数涨幅。"},
+      "ja": {"title": "日経平均、大納会で6万1060円 年末終値で初の6万円超え", "summary": "12月30日の日経平均株価は304.65円（0.5%）高の61,060.46円で大納会を終えた。年末終値として初めて6万円を超えた。年間上昇率は21.3%、上昇幅は1万円を超え、年間の上げ幅としては過去最大。"},
+      "en": {"title": "Nikkei 225 closes 2026 session at 61,060, first year-end close above 60,000", "summary": "On Dec 30, the last trading day of 2026, the Nikkei 225 rose 304.65 points (0.5%) to 61,060.46, its first year-end close above 60,000. The index gained 21.3% for the year, with a point gain of more than 10,000, the largest annual point gain on record."}
+    },
+    {
+      "sources": [{"name": "CNA（中央社）", "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx"}],
+      "zh": {"title": "TOPIX同日创年末收盘新高，全年上涨16.8%", "summary": "TOPIX上涨24.83点（0.63%），收于3,981.45点，同样创下年末收盘的历史新高。全年涨幅为16.8%。"},
+      "ja": {"title": "TOPIX、年末終値で過去最高を更新 年間16.8%高", "summary": "TOPIXは24.83ポイント（0.63%）高の3,981.45で引けた。年末終値として過去最高を記録し、年間上昇率は16.8%。"},
+      "en": {"title": "TOPIX hits record year-end close, up 16.8% for 2026", "summary": "The TOPIX rose 24.83 points (0.63%) to 3,981.45 on Dec 30, a record year-end close. The index gained 16.8% over 2026."}
+    },
+    {
+      "sources": [{"name": "CNA（中央社）", "url": "https://www.cna.com.tw/news/afe/202612300271.aspx"}, {"name": "CNA（中央社）", "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx"}],
+      "zh": {"title": "AI与芯片股带动日股全年上涨，铠侠全年大涨151%", "summary": "2026年日本股市的上涨主要由人工智能相关股票带动。铠侠（Kioxia）全年上涨151%，一度成为日本市值最高的上市公司；软银集团、Advantest、东京电子等也是领涨股。分析师警告，若下半年延续上半年的涨速，市场可能形成泡沫。"},
+      "ja": {"title": "AI・半導体株が年間の上昇を主導、キオクシアは151%高", "summary": "2026年の日本株はAI関連株に支えられた。キオクシアは年間で151%上昇し、一時、国内上場企業で時価総額首位となった。ソフトバンクグループ、アドバンテスト、東京エレクトロンも上昇を主導した。三井住友DSアセットマネジメントの市川氏は、下半期も同じペースが続けば市場がバブルを形成しかねないと指摘した。"},
+      "en": {"title": "AI and chip stocks drove Japan's 2026 rally; Kioxia up 151% for the year", "summary": "AI-related shares led Japan's 2026 gains. Kioxia rose 151% for the year and at one point became Japan's most valuable listed company, while SoftBank Group, Advantest and Tokyo Electron also led. An analyst at Mitsui Sumitomo DS Asset Management warned the market could form a bubble if the pace continued in the second half."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"}],
+      "zh": {"title": "日本央行12月18日加息至1.5%，为31年来高点", "summary": "日本银行12月18日将政策利率由1.25%上调至1.5%，自12月21日起实施，为31年来最高水平。表决以7比2通过，浅田统一郎与佐藤绫乃主张维持1.25%。央行表示，企业间价格的上涨压力正明显向消费者物价扩散。下次利率决议定于2027年1月22日，届时同时公布季度展望报告。"},
+      "ja": {"title": "日銀、12月18日に1.5%へ利上げ 31年ぶりの高水準", "summary": "日本銀行は12月18日、政策金利を1.25%から1.5%に引き上げた（12月21日から適用）。採決は7対2で、浅田統一郎委員と佐藤綾野委員が据え置きを主張した。日銀は、企業間の価格上昇圧力が消費者物価に明確に波及していると指摘した。次回の金融政策決定会合は2027年1月22日で、展望レポートも公表される。"},
+      "en": {"title": "BOJ raises rate to 1.5%, a 31-year high, on a 7–2 vote", "summary": "The BOJ raised its policy rate from 1.25% to 1.5% on Dec 18, effective Dec 21, the highest level in 31 years. The vote was 7–2, with Toichiro Asada and Ayano Sato favoring a hold. The bank said upward price pressure at the business-to-business level is “clearly spreading” to consumer prices. The next decision is on Jan 22, 2027, alongside the quarterly Outlook Report."}
+    },
+    {
+      "sources": [{"name": "StockAnalysis", "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"}],
+      "zh": {"title": "日本11月CPI升至2.5%，核心指标亦见加速", "summary": "日本11月消费者物价指数（CPI）同比上涨2.5%，高于10月的2.3%；剔除生鲜食品后上涨2.6%。日本银行在12月决议中表示，基础物价上涨率大体已达到2%的目标水平。"},
+      "ja": {"title": "日本の11月CPI上昇率、2.5%に加速", "summary": "11月の消費者物価指数（CPI）は前年同月比2.5%上昇し、10月の2.3%から加速した。生鮮食品を除くと2.6%上昇。日銀は12月の決定で、基調的な物価上昇率はおおむね2%目標の水準にあるとの認識を示した。"},
+      "en": {"title": "Japan's November CPI rises to 2.5%", "summary": "Japan's consumer price index rose 2.5% year on year in November, up from 2.3% in October. Excluding fresh food, the index rose 2.6%. In its December decision the BOJ said underlying inflation is generally at its 2% target."}
+    },
+    {
+      "sources": [{"name": "Nation Thailand", "url": "https://www.nationthailand.com/business/economy/40075170"}],
+      "zh": {"title": "日元兑美元逼近163，政府再度警告将采取行动", "summary": "12月28日东京午后交易中，日元兑美元跌至162.78，为7月以来最弱水平。7月日元曾短暂触及163.99，随后日美联合干预。财务大臣片山皋月表示，将“在必要时毫不犹豫地采取果断措施”。分析人士认为，此次走弱主要受美元整体强势驱动，新的单独干预效果可能不及当时的联合行动。"},
+      "ja": {"title": "円相場、162円78銭 介入警戒が高まる", "summary": "12月28日の東京午後取引で、円は対ドルで162.78円まで下落し、7月以来の円安水準となった。7月には163.99円を付けた後、日米協調介入が実施された。片山さつき財務相は「必要なときはちゅうちょなく断固たる措置を取る」と述べた。アナリストは、今回の円安はドル全体の強さによるところが大きく、単独介入の効果は協調介入ほどではないかもしれないと指摘する。"},
+      "en": {"title": "Yen nears 163 per dollar as officials warn of action", "summary": "On Dec 28 the yen weakened to 162.78 per dollar in afternoon Tokyo trading, its weakest since July, when it briefly touched 163.99 before Japan and the US intervened jointly. Finance Minister Satsuki Katayama said Japan would “take decisive measures without hesitation whenever necessary.” Strategists say the move mostly reflects broad dollar strength, so new intervention may be less effective than the joint action."}
+    },
+    {
+      "sources": [{"name": "Euronews", "url": "https://euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"}],
+      "zh": {"title": "欧洲央行12月17日加息25个基点，存款利率升至2.75%", "summary": "欧洲央行12月17日将三项基准利率上调25个基点，存款便利利率升至2.75%，为2025年初以来最高，也是2026年第三次加息（此前为6月和9月）。欧元区11月总体通胀放缓至3.7%，但能源价格仍比一年前高17.9%。拉加德表示，理事会“正处于一片不确定性的阴云之下”。她将于2月7日卸任。"},
+      "ja": {"title": "ECB、12月17日に0.25%利上げ 預金ファシリティ金利は2.75%", "summary": "ECBは12月17日、主要政策金利を0.25%ポイント引き上げ、預金ファシリティ金利は2.75%となった。2025年初め以来の高水準で、2026年の利上げは6月、9月に続く3回目。ユーロ圏の総合インフレ率は11月に3.7%へ低下したが、エネルギー価格は前年比17.9%高い。ラガルド総裁は理事会が「不確実性の雲の下にある」と述べ、2月7日に退任する。"},
+      "en": {"title": "ECB raises deposit rate to 2.75% in its third hike of 2026", "summary": "On Dec 17 the ECB raised its three key rates by 25 basis points, lifting the deposit facility rate to 2.75%, its highest since early 2025. Headline euro-area inflation eased to 3.7% in November, but energy prices were still 17.9% higher than a year earlier. Lagarde said the Governing Council is “really under a cloud of uncertainty”; she steps down on Feb 7."}
+    },
+    {
+      "sources": [{"name": "Business Today", "url": "https://www.businesstoday.com.my/2026/12/22/pboc-to-maintain-loose-policy-stance-in-2027/"}],
+      "zh": {"title": "中国央行维持LPR不变，2027年仍保持“适度宽松”", "summary": "12月中国人民银行维持贷款市场报价利率（LPR）不变，1年期3.00%、5年期3.50%，已连续19个月未变。央行表示，2027年的货币政策将保持“适度宽松”。分析人士认为，若国内需求持续疲弱，未来可能降息或降低存款准备金率，但政策将更多依赖定向措施。"},
+      "ja": {"title": "中国人民銀行、LPRを19か月連続で据え置き 2027年も緩和姿勢", "summary": "12月、中国人民銀行はLPRを据え置いた。1年物は3.00%、5年物は3.50%で、19か月連続の据え置きとなる。同行は2027年も「適度に緩和的」な金融政策を維持するとしている。国内需要が弱い場合、利下げや預金準備率の引き下げの余地があるとの見方もある。"},
+      "en": {"title": "PBOC holds LPRs for a 19th month and keeps an “appropriately loose” stance for 2027", "summary": "In December the PBOC left its loan prime rates unchanged for the 19th straight month, at 3.00% for one year and 3.50% for five years. It said monetary policy in 2027 will remain “appropriately loose.” Analysts say further rate or reserve requirement cuts are possible if domestic demand stays weak, with Beijing relying more on targeted measures."}
+    },
+    {
+      "sources": [{"name": "CNA（中央社）", "url": "https://www.cna.com.tw/news/afe/202612300271.aspx"}],
+      "zh": {"title": "韩国KOSPI全年上涨22.9%，收于5,177.80点", "summary": "12月30日KOSPI收于5,177.80点，全年涨幅为22.9%。上半年受半导体和AI基础设施需求推动，涨幅约101%；下半年因高油价、央行加息及对AI投资回报的担忧而大幅回落，11月23日盘中触及4,586.80点，12月回升至5,000点附近。"},
+      "ja": {"title": "KOSPI、2026年は22.9%高で年を終える", "summary": "12月30日のKOSPIは5,177.80で引けた。年間上昇率は22.9%。上半期は半導体とAIインフラ需要に支えられ約101%上昇したが、下半期は原油高、中央銀行の利上げ、AI投資の収益性への懸念から急落した。11月23日に場中4,586.80を付けた後、12月は5,000付近まで持ち直した。"},
+      "en": {"title": "KOSPI ends 2026 up 22.9% at 5,177.80 after a volatile second half", "summary": "The KOSPI closed Dec 30 at 5,177.80, up 22.9% for 2026. It rose about 101% in the first half on chip and AI-infrastructure demand, then fell sharply in the second half on high oil prices, central bank hikes and doubts about AI investment returns. It bottomed intraday at 4,586.80 on Nov 23 and recovered to around 5,000 in December."}
+    }
+  ]
+}
